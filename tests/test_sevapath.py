@@ -7,6 +7,7 @@ import threading
 import unittest
 import urllib.request
 
+from app.chat_engine import answer_chat_query
 from app.data_loader import load_jurisdictions, load_services_dataset, write_client_bundle
 from app.engine import recommend_services, search_services
 from app.privacy import inspect_and_sanitize_text
@@ -160,6 +161,65 @@ class TestHTTPServerIntegration(unittest.TestCase):
             rec = json.loads(resp.read().decode("utf-8"))
             self.assertEqual(rec["status"], "matched")
             self.assertEqual(rec["recommendations"][0]["service"]["id"], "pm-kisan")
+
+        chat_req = urllib.request.Request(
+            f"{base}/api/chat",
+            data=json.dumps({"message": "What documents do I need for Gruha Lakshmi?"}).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with opener.open(chat_req) as resp:
+            self.assertEqual(resp.status, 200)
+            chat = json.loads(resp.read().decode("utf-8"))
+            self.assertEqual(chat["status"], "ok")
+            self.assertEqual(chat["intent"], "required_documents")
+            self.assertEqual(chat["cards"][0]["schemeId"], "gruha-lakshmi")
+
+
+class TestChatEngine(unittest.TestCase):
+    def test_specific_field_lookups_and_age_match(self) -> None:
+        docs_res = answer_chat_query({"message": "What documents do I need for Gruha Lakshmi?"})
+        self.assertEqual(docs_res["intent"], "required_documents")
+        self.assertEqual(docs_res["cards"][0]["schemeId"], "gruha-lakshmi")
+        self.assertTrue(any("Ration Card" in b for b in docs_res["cards"][0]["bullets"]))
+
+        elig_res = answer_chat_query({"message": "Am I eligible for PM-KISAN?"})
+        self.assertEqual(elig_res["intent"], "eligibility")
+        self.assertEqual(elig_res["cards"][0]["schemeId"], "pm-kisan")
+
+        senior_health = answer_chat_query({"message": "I am 72 years old, is there any health scheme?"})
+        ids = [c["schemeId"] for c in senior_health["cards"]]
+        self.assertIn("ab-pm-jay", ids)
+
+        bus_res = answer_chat_query({"message": "Free bus for women in Karnataka"})
+        self.assertEqual(bus_res["cards"][0]["schemeId"], "shakti-bus-travel")
+
+        yn_res = answer_chat_query({"message": "How to apply for Yuva Nidhi?"})
+        self.assertEqual(yn_res["intent"], "application_process")
+        self.assertEqual(yn_res["cards"][0]["schemeId"], "yuva-nidhi")
+
+    def test_follow_up_context_resolution(self) -> None:
+        follow = answer_chat_query(
+            {"message": "what is the official website for it?", "lastSchemeId": "pm-kisan"}
+        )
+        self.assertEqual(follow["status"], "ok")
+        self.assertEqual(follow["intent"], "official_sources")
+        self.assertEqual(follow["cards"][0]["schemeId"], "pm-kisan")
+        self.assertEqual(follow["cards"][0]["officialSources"][0]["url"], "https://pmkisan.gov.in")
+
+    def test_unknown_scheme_returns_honest_fallback(self) -> None:
+        res = answer_chat_query({"message": "Tell me about Mars Colonization Grant"})
+        self.assertEqual(res["status"], "not_found")
+        self.assertEqual(res["cards"], [])
+        self.assertGreaterEqual(len(res["fallbackLinks"]), 2)
+
+    def test_sensitive_id_redaction_in_chat(self) -> None:
+        res = answer_chat_query(
+            {"message": "My Aadhaar is 1234 5678 9012, what documents for Gruha Lakshmi?"}
+        )
+        self.assertIsNotNone(res["privacyWarning"])
+        self.assertEqual(res["cards"][0]["schemeId"], "gruha-lakshmi")
+        self.assertNotIn("1234 5678 9012", json.dumps(res))
 
 
 if __name__ == "__main__":

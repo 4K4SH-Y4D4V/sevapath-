@@ -12,6 +12,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from app.ai_grounding import get_ai_status, maybe_enhance_summary
+from app.chat_engine import answer_chat_query
 from app.data_loader import get_service_by_id, load_jurisdictions, load_services_dataset, write_client_bundle
 from app.engine import recommend_services, search_services
 
@@ -161,7 +162,7 @@ class SevaPathHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urlparse(self.path)
-        if parsed.path not in {"/api/recommend", "/recommend"}:
+        if parsed.path not in {"/api/recommend", "/recommend", "/api/chat", "/chat"}:
             self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
             return
 
@@ -184,6 +185,11 @@ class SevaPathHandler(BaseHTTPRequestHandler):
 
         if not isinstance(payload, dict):
             self._send_json(HTTPStatus.BAD_REQUEST, {"error": "JSON object expected"})
+            return
+
+        if parsed.path in {"/api/chat", "/chat"}:
+            chat_result = answer_chat_query(payload)
+            self._send_json(HTTPStatus.OK, chat_result)
             return
 
         result = recommend_services(payload)

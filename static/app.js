@@ -1276,6 +1276,28 @@
     }
 
     applyI18n();
+
+    // Expose safe integration hooks for SevaPath Chat Widget
+    window.SevaPathBridge = {
+      getAllServices: () => state.allServices,
+      getJurisdictionId: () => state.jurisdictionId,
+      getLanguage: () => state.lang,
+      isInChecklist,
+      addToChecklist: (id) => {
+        if (isInChecklist(id)) return;
+        const svc = state.servicesCache[id] || state.allServices.find((s) => s.id === id);
+        if (svc) {
+          toggleChecklistService(svc);
+          if (state.activeView === "directory") loadDirectory();
+          if (state.activeView === "checklist") renderChecklist();
+        }
+      },
+      openDetails: (id) => openSchemeModal(id),
+      fetchWithFallback,
+      sanitizeLocalPrivacy,
+      escapeHtml,
+      bi
+    };
   }
 
   document.addEventListener("DOMContentLoaded", init);

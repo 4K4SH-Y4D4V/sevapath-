@@ -526,6 +526,60 @@
     </div>
   </div>
 
+  <!-- Floating Ask SevaPath Chat Widget (Arctic Blue Frosted Glass) -->
+  <button
+    type="button"
+    id="chatFabBtn"
+    class="chat-fab no-print"
+    aria-haspopup="dialog"
+    aria-expanded="false"
+    aria-controls="chatDrawer"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M21 11.5C21 16.19 16.97 20 12 20C10.52 20 9.13 19.66 7.9 19.06L3 20.5L4.33 16.47C3.48 15.05 3 13.34 3 11.5C3 6.81 7.03 3 12 3C16.97 3 21 6.81 21 11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="9" cy="11.5" r="1.2" fill="currentColor"/>
+      <circle cx="12" cy="11.5" r="1.2" fill="currentColor"/>
+      <circle cx="15" cy="11.5" r="1.2" fill="currentColor"/>
+    </svg>
+    <span>Ask SevaPath</span>
+  </button>
+
+  <aside
+    id="chatDrawer"
+    class="chat-drawer hidden no-print"
+    role="dialog"
+    aria-label="SevaPath Assistant Chatbot"
+  >
+    <div class="chat-drawer-header">
+      <div>
+        <strong class="chat-drawer-title">SevaPath Assistant</strong>
+        <span class="chat-drawer-sub">Scheme-grounded • Official citations only</span>
+      </div>
+      <div class="chat-header-actions">
+        <button type="button" id="chatClearBtn" class="btn btn-ghost btn-sm">Clear Chat</button>
+        <button type="button" id="chatCloseBtn" class="btn btn-ghost btn-sm" aria-label="Close chat">✕</button>
+      </div>
+    </div>
+
+    <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+    <div class="chat-privacy-bar">
+      Never enter Aadhaar numbers, PAN, or bank details. Sensitive numbers are redacted automatically.
+    </div>
+
+    <form id="chatForm" class="chat-input-form">
+      <label for="chatInput" class="sr-only">Ask about a scheme</label>
+      <input
+        type="text"
+        id="chatInput"
+        class="chat-text-input"
+        placeholder="Ask about eligibility, documents, age limits, or portals..."
+        autocomplete="off"
+      />
+      <button type="submit" class="btn btn-primary btn-sm chat-send-btn">Ask</button>
+    </form>
+  </aside>
+
   <footer class="site-footer no-print">
     <div class="container footer-inner">
       <div>
@@ -542,5 +596,6 @@
   <script src="/schemes_bundle.js"></script>
   <script src="/i18n.js"></script>
   <script src="/app.js"></script>
+  <script src="/chat.js"></script>
 </body>
 </html>
