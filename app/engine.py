@@ -23,6 +23,7 @@ ROLE_TO_CATEGORIES = {
     "woman_head": ["women_family", "food_security", "utilities"],
     "senior": ["senior_pension", "healthcare"],
     "job_seeker": ["youth_employment"],
+    "farmer_vendor": ["agriculture_farmers", "utilities", "food_security"],
     "person_with_disability": ["disability", "civic_documents"],
     "tenant": ["utilities"],
 }
@@ -31,6 +32,7 @@ SITUATION_TO_CATEGORIES = {
     "early_childhood": ["early_childhood"],
     "women_family": ["women_family"],
     "education": ["education", "civic_documents"],
+    "agriculture_farmers": ["agriculture_farmers"],
     "senior_pension": ["senior_pension"],
     "healthcare": ["healthcare"],
     "utilities": ["utilities"],
@@ -88,6 +90,7 @@ def search_services(
     category: str = "",
     verification_status: str = "",
     life_stage: str = "",
+    government_level: str = "",
 ) -> dict[str, Any]:
     """Filter services for the searchable service directory."""
     jurisdictions = load_jurisdictions()
@@ -102,12 +105,25 @@ def search_services(
 
     filtered: list[dict[str, Any]] = []
     for svc in services:
-        if category and category != "all" and svc.get("category") != category:
-            continue
-        if verification_status and verification_status != "all" and svc.get("verificationStatus") != verification_status:
-            continue
+        if category and category != "all":
+            if category == "karnataka_guarantees":
+                if svc.get("id") not in {"gruha-lakshmi", "gruha-jyothi", "shakti-bus-travel", "yuva-nidhi", "anna-bhagya-ahara"}:
+                    continue
+            elif svc.get("category") != category:
+                continue
+        if verification_status and verification_status != "all":
+            if verification_status == "needs_verification":
+                if svc.get("verificationStatus") not in {"needs_verification", "verify_current_rules_before_public_display"}:
+                    continue
+            elif svc.get("verificationStatus") != verification_status:
+                continue
         if life_stage and life_stage != "all" and life_stage not in svc.get("lifeStages", []):
             continue
+        if government_level and government_level != "all":
+            if government_level == "Central" and svc.get("governmentLevel") != "Central":
+                continue
+            if government_level == "Karnataka" and svc.get("governmentLevel") == "Central":
+                continue
 
         if tokens:
             searchable = " ".join(
@@ -117,6 +133,7 @@ def search_services(
                     svc.get("title", {}).get("kn", ""),
                     svc.get("summary", {}).get("en", ""),
                     svc.get("benefitHighlight", {}).get("en", ""),
+                    svc.get("issuingDepartment", ""),
                     " ".join(svc.get("matchingRules", {}).get("tags", [])),
                 ]
             ).lower()

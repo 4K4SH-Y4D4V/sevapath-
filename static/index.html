@@ -5,31 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SevaPath — Public-Service Navigation Assistant</title>
   <meta name="description" content="Independent civic navigator turning your life stage and situation into source-cited public service steps across Central India and Karnataka." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <!-- Subtle Arctic Ambient Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-sky"></div>
+    <div class="ambient-orb orb-glacier"></div>
+  </div>
+
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
 
   <!-- Civic Boundary Bar -->
   <div class="civic-topbar" role="region" aria-label="Civic information notice">
     <div class="container civic-topbar-inner">
       <p class="civic-notice-text" data-i18n="topNotice">
-        Independent civic guidance tool (not a government website). Pilot data for India (Central) &amp; Karnataka — final eligibility is always decided by the issuing authority.
+        Independent civic guidance tool (not a government website). Covers Central India &amp; Karnataka schemes — final eligibility is always decided by the issuing authority.
       </p>
-      <span class="status-pill-top" data-i18n="demoBadge">Pilot Demo</span>
+      <span class="status-pill-top" data-i18n="demoBadge">Pilot Dataset • 25 Schemes</span>
     </div>
   </div>
 
-  <!-- Editorial Header -->
+  <!-- Frosted Glass Header -->
   <header class="site-header">
     <div class="container header-inner">
       <button type="button" class="brand-btn" id="brandHomeBtn" aria-label="SevaPath Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
-            <rect x="1.5" y="1.5" width="27" height="27" rx="6" fill="#16263B" />
-            <path d="M8.5 20.5L15 8.5L21.5 20.5" stroke="#FBF8F3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M11 16.5H19" stroke="#0F6E6E" stroke-width="2" stroke-linecap="round" />
-            <circle cx="15" cy="9" r="2" fill="#D97706" />
+        <span class="emblem-badge" aria-hidden="true" title="Ashoka Lion Capital Motif">
+          <!-- Crisp Ashoka Lion Capital Vector Motif -->
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="30" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="1.5"/>
+            <!-- Center & Side Lion Heads -->
+            <path d="M27 17C27 13.5 29.2 11 32 11C34.8 11 37 13.5 37 17V24H27V17Z" fill="#0f2942"/>
+            <path d="M20 19C20 16.5 21.8 14.5 24 14.5C25.5 14.5 26.5 15.8 26.5 18V24H20V19Z" fill="#0f2942" opacity="0.88"/>
+            <path d="M44 19C44 16.5 42.2 14.5 40 14.5C38.5 14.5 37.5 15.8 37.5 18V24H44V19Z" fill="#0f2942" opacity="0.88"/>
+            <!-- Abacus Band with Dharmachakra -->
+            <rect x="18" y="25" width="28" height="7" rx="1.5" fill="#0284c7"/>
+            <circle cx="32" cy="28.5" r="2.6" fill="#ffffff"/>
+            <circle cx="32" cy="28.5" r="1.1" fill="#0f2942"/>
+            <!-- Bell Lotus Base -->
+            <path d="M20 33H44L47 41H17L20 33Z" fill="#0f2942"/>
+            <path d="M23 33V41M29 33V41M35 33V41M41 33V41" stroke="#eef6fc" stroke-width="1.2" stroke-linecap="round"/>
+            <rect x="15" y="42.5" width="34" height="3.2" rx="1.5" fill="#0284c7"/>
+            <!-- Motto Bar -->
+            <path d="M22 49H42" stroke="#0f2942" stroke-width="1.8" stroke-linecap="round"/>
           </svg>
         </span>
         <span>
@@ -64,63 +85,156 @@
   <main id="main-content" class="container main-container" tabindex="-1">
     <div id="globalAlert" class="alert-banner hidden" role="status" aria-live="polite"></div>
 
-    <!-- VIEW 1: EDITORIAL HOME -->
+    <!-- VIEW 1: OVERVIEW -->
     <section id="view-home" class="view-section" aria-labelledby="homeHeroTitle">
-      <div class="hero-split">
-        <div class="hero-copy">
+      <div class="hero-card glass-panel">
+        <!-- Small Corner Portrait & Civic Emblem Badge -->
+        <div class="hero-top-row">
           <div class="hero-eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
             <span id="heroJurisdictionLabel">Karnataka + Central India (Pilot)</span>
           </div>
+
+          <div class="hero-corner-badge glass-card" title="Civic Reference • Central & State Schemes">
+            <span class="corner-emblem" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M27 13C27 9.5 29.2 7 32 7C34.8 7 37 9.5 37 13V21H27V13Z" fill="#0f2942"/>
+                <path d="M19 15.5C19 12.8 21 10.8 23.2 10.8C24.8 10.8 26 12.2 26 14.5V21H19V15.5Z" fill="#0f2942" opacity="0.88"/>
+                <path d="M45 15.5C45 12.8 43 10.8 40.8 10.8C39.2 10.8 38 12.2 38 14.5V21H45V15.5Z" fill="#0f2942" opacity="0.88"/>
+                <rect x="17" y="22.5" width="30" height="7.5" rx="1.5" fill="#0284c7"/>
+                <circle cx="32" cy="26.2" r="2.8" fill="#ffffff"/>
+                <path d="M19 31.5H45L48.5 40.5H15.5L19 31.5Z" fill="#0f2942"/>
+                <rect x="13" y="42" width="38" height="3.5" rx="1.5" fill="#0284c7"/>
+              </svg>
+            </span>
+            <img
+              id="heroShowcaseImg"
+              src="/assets/pm-modi.jpg"
+              alt="Prime Minister Narendra Modi"
+              class="corner-avatar-img"
+              width="48"
+              height="48"
+            />
+          </div>
+        </div>
+
+        <div class="hero-copy">
           <h1 id="homeHeroTitle" class="hero-title" data-i18n="heroTitle">
             Public services explained clearly, across every stage of life.
           </h1>
           <p class="hero-subtitle" data-i18n="heroSubtitle">
-            From infant immunization and teen IDs to defence &amp; civil service age cutoffs, family welfare, and senior pensions — get plain-language steps backed by official portals, with zero accounts or sensitive data stored.
+            Search Central India and Karnataka schemes in seconds — from PM-KISAN, PMUY, and student scholarships to Karnataka Guarantees, driving licences, and senior pensions — with official portal links and zero login required.
           </p>
 
+          <!-- Hero Instant Smart Search -->
+          <form id="heroSearchForm" class="hero-search-form" role="search">
+            <label for="heroSearchInput" class="sr-only" data-i18n="heroSearchPlaceholder">Search schemes</label>
+            <input
+              type="search"
+              id="heroSearchInput"
+              class="hero-search-input"
+              placeholder="Search any scheme or need (e.g., scholarship, electricity, farmer, bus pass, polio)..."
+              data-i18n-placeholder="heroSearchPlaceholder"
+            />
+            <button type="submit" class="btn btn-primary hero-search-btn" data-i18n="heroSearchBtn">Search Schemes</button>
+          </form>
+
+          <div class="hero-popular-row">
+            <span class="example-caption" data-i18n="heroPopularLabel">Popular:</span>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="scholarship">scholarship</button>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="electricity">electricity</button>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="farmer">farmer</button>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="bus pass">bus pass</button>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="polio">polio</button>
+            <button type="button" class="chip-btn hero-quick-tag" data-q="CDS">CDS</button>
+          </div>
+
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary btn-lg" id="startGuidedBtn">
-              <span data-i18n="ctaFindServices">Find services for me</span>
+            <button type="button" class="btn btn-secondary" id="startGuidedBtn">
+              <span data-i18n="ctaFindServices">Open Guided Finder</span>
               <span aria-hidden="true">→</span>
             </button>
-            <button type="button" class="btn btn-secondary btn-lg" id="browseDirectoryBtn" data-i18n="ctaBrowseDirectory">
-              Explore all 20 services
+            <button type="button" class="btn btn-ghost" id="browseDirectoryBtn" data-i18n="ctaBrowseDirectory">
+              Browse All 25 Services
             </button>
           </div>
         </div>
-
-        <figure class="hero-figure">
-          <img
-            src="/images/hero-civic.jpg"
-            alt="Editorial illustration of citizens of different ages consulting an advisor at a sunlit community help desk"
-            class="hero-img"
-            width="800"
-            height="450"
-          />
-          <figcaption class="figure-caption" data-i18n="heroImgCaption">
-            Original editorial illustration • Guidance for every generation
-          </figcaption>
-        </figure>
       </div>
 
+      <!-- Trust Commitments -->
       <div class="trust-strip" aria-label="Trust commitments">
-        <div class="trust-cell">
+        <div class="trust-cell glass-card">
           <h2 class="pillar-title" data-i18n="pillar1Title">Every claim cited</h2>
-          <p class="pillar-desc" data-i18n="pillar1Desc">Official portal URL, department, and verification date beside every rule — or marked “Needs verification”.</p>
+          <p class="pillar-desc" data-i18n="pillar1Desc">Official portal URL, department, and verification date beside every rule — or marked “Verify current rules”.</p>
         </div>
-        <div class="trust-cell">
+        <div class="trust-cell glass-card">
           <h2 class="pillar-title" data-i18n="pillar2Title">Zero sensitive IDs</h2>
-          <p class="pillar-desc" data-i18n="pillar2Desc">Never asks for Aadhaar numbers, PAN, or bank accounts. Checklist stays in this browser tab only.</p>
+          <p class="pillar-desc" data-i18n="pillar2Desc">Never asks for Aadhaar numbers, PAN, or bank accounts. Checklist stays in this browser session only.</p>
         </div>
-        <div class="trust-cell">
+        <div class="trust-cell glass-card">
           <h2 class="pillar-title" data-i18n="pillar3Title">Honest boundaries</h2>
           <p class="pillar-desc" data-i18n="pillar3Desc">Prepares you for official portals and citizen centres; never guarantees approval or submits forms.</p>
         </div>
       </div>
 
-      <!-- Life-Stage Pathways with Original Editorial Artwork -->
-      <section class="lifestage-section" aria-labelledby="lifeStageHeading">
+      <!-- Quick Category Cards with Live Counts -->
+      <section class="lifestage-section glass-panel" aria-labelledby="quickCatHeading">
+        <div class="lifestage-header">
+          <div>
+            <h2 id="quickCatHeading" class="section-heading" data-i18n="quickCatHeading">Explore by Popular Category</h2>
+            <p class="muted-text" data-i18n="quickCatSub">Jump directly to verified Central and Karnataka schemes.</p>
+          </div>
+        </div>
+        <div class="quick-cat-grid" id="quickCatGrid">
+          <button type="button" class="stage-card quick-cat-card" data-cat="education">
+            <div class="stage-card-top">
+              <span class="stage-age">Central &amp; State</span>
+              <span class="cat-count-pill" data-count-cat="education">--</span>
+            </div>
+            <strong class="stage-title" data-i18n="qcStudentsTitle">Students &amp; Scholarships</strong>
+            <span class="stage-desc" data-i18n="qcStudentsDesc">PM-USP CSSS, Karnataka SSP scholarships &amp; youth allowances.</span>
+          </button>
+
+          <button type="button" class="stage-card quick-cat-card" data-cat="women_family">
+            <div class="stage-card-top">
+              <span class="stage-age">Central &amp; State</span>
+              <span class="cat-count-pill" data-count-cat="women_family">--</span>
+            </div>
+            <strong class="stage-title" data-i18n="qcWomenTitle">Women &amp; Family</strong>
+            <span class="stage-desc" data-i18n="qcWomenDesc">PMUY Ujjwala LPG, Gruha Lakshmi, Shakti bus &amp; Sukanya Samriddhi.</span>
+          </button>
+
+          <button type="button" class="stage-card quick-cat-card" data-cat="agriculture_farmers">
+            <div class="stage-card-top">
+              <span class="stage-age">Central</span>
+              <span class="cat-count-pill" data-count-cat="agriculture_farmers">--</span>
+            </div>
+            <strong class="stage-title" data-i18n="qcFarmersTitle">Farmers &amp; Small Business</strong>
+            <span class="stage-desc" data-i18n="qcFarmersDesc">PM-KISAN ₹6,000/yr &amp; PM SVANidhi street vendor loans.</span>
+          </button>
+
+          <button type="button" class="stage-card quick-cat-card" data-cat="healthcare">
+            <div class="stage-card-top">
+              <span class="stage-age">Central &amp; State</span>
+              <span class="cat-count-pill" data-count-cat="healthcare">--</span>
+            </div>
+            <strong class="stage-title" data-i18n="qcHealthTitle">Healthcare &amp; Seniors</strong>
+            <span class="stage-desc" data-i18n="qcHealthDesc">AB PM-JAY ₹5L cover, AB-ArK, Sandhya Suraksha &amp; Atal Pension.</span>
+          </button>
+
+          <button type="button" class="stage-card quick-cat-card" data-cat="karnataka_guarantees">
+            <div class="stage-card-top">
+              <span class="stage-age">Karnataka</span>
+              <span class="cat-count-pill" data-count-cat="karnataka_guarantees">5</span>
+            </div>
+            <strong class="stage-title" data-i18n="qcKarnatakaTitle">Karnataka Guarantee Schemes</strong>
+            <span class="stage-desc" data-i18n="qcKarnatakaDesc">Anna Bhagya, Shakti, Gruha Jyothi, Gruha Lakshmi &amp; Yuva Nidhi.</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Life-Stage Pathways -->
+      <section class="lifestage-section glass-panel" aria-labelledby="lifeStageHeading">
         <div class="lifestage-header">
           <div>
             <h2 id="lifeStageHeading" class="section-heading" data-i18n="lifeStageHeading">Navigate by life stage &amp; age milestone</h2>
@@ -136,61 +250,55 @@
         </div>
 
         <div class="lifestage-grid">
-          <button type="button" class="stage-card" data-stage="0_5">
-            <span class="stage-age">0–5</span>
+          <button type="button" class="stage-card stage-filter-card" data-stage="0_5">
+            <div class="stage-card-top">
+              <span class="stage-age">0–5</span>
+              <span class="cat-count-pill" data-count-stage="0_5">--</span>
+            </div>
             <strong class="stage-title" data-i18n="ls0_5Title">0–5 yrs • Early Childhood</strong>
             <span class="stage-desc" data-i18n="ls0_5Desc">Pulse Polio, U-WIN immunization, Baal Aadhaar &amp; Sukanya Samriddhi.</span>
           </button>
 
-          <button type="button" class="stage-card" data-stage="6_17">
-            <span class="stage-age">6–17</span>
+          <button type="button" class="stage-card stage-filter-card" data-stage="6_17">
+            <div class="stage-card-top">
+              <span class="stage-age">6–17</span>
+              <span class="cat-count-pill" data-count-stage="6_17">--</span>
+            </div>
             <strong class="stage-title" data-i18n="ls6_17Title">6–17 yrs • School &amp; Teen</strong>
             <span class="stage-desc" data-i18n="ls6_17Desc">Age 5 &amp; 15 biometric updates, SSP scholarships &amp; 16+ learner rules.</span>
           </button>
 
-          <button type="button" class="stage-card" data-stage="18_25">
-            <span class="stage-age">18–25</span>
+          <button type="button" class="stage-card stage-filter-card" data-stage="18_25">
+            <div class="stage-card-top">
+              <span class="stage-age">18–25</span>
+              <span class="cat-count-pill" data-count-stage="18_25">--</span>
+            </div>
             <strong class="stage-title" data-i18n="ls18_25Title">18–25 yrs • Adult IDs &amp; Careers</strong>
-            <span class="stage-desc" data-i18n="ls18_25Desc">Driving Licence, Voter ID, PAN, UPSC CDS (19–25) &amp; SSC/UPSC.</span>
+            <span class="stage-desc" data-i18n="ls18_25Desc">Driving Licence, Voter ID, PAN, PM-USP CSSS, UPSC CDS &amp; SSC.</span>
           </button>
 
-          <button type="button" class="stage-card" data-stage="26_59">
-            <span class="stage-age">26–59</span>
+          <button type="button" class="stage-card stage-filter-card" data-stage="26_59">
+            <div class="stage-card-top">
+              <span class="stage-age">26–59</span>
+              <span class="cat-count-pill" data-count-stage="26_59">--</span>
+            </div>
             <strong class="stage-title" data-i18n="ls26_59Title">26–59 yrs • Jobs &amp; Household</strong>
-            <span class="stage-desc" data-i18n="ls26_59Desc">UPSC CSE (21–32+), SSC CGL, Atal Pension (18–40), Gruha Lakshmi &amp; Jyothi.</span>
+            <span class="stage-desc" data-i18n="ls26_59Desc">PM-KISAN, PM SVANidhi, UPSC CSE, Atal Pension, Gruha Lakshmi &amp; Jyothi.</span>
           </button>
 
-          <button type="button" class="stage-card" data-stage="60_plus">
-            <span class="stage-age">60+</span>
+          <button type="button" class="stage-card stage-filter-card" data-stage="60_plus">
+            <div class="stage-card-top">
+              <span class="stage-age">60+</span>
+              <span class="cat-count-pill" data-count-stage="60_plus">--</span>
+            </div>
             <strong class="stage-title" data-i18n="ls60Title">60+ yrs • Senior Citizens</strong>
-            <span class="stage-desc" data-i18n="ls60Desc">Sandhya Suraksha pension (65+), AB-ArK hospital care &amp; disability support.</span>
+            <span class="stage-desc" data-i18n="ls60Desc">Sandhya Suraksha pension (65+), AB PM-JAY / AB-ArK &amp; disability support.</span>
           </button>
         </div>
       </section>
-
-      <div class="how-it-works">
-        <h2 class="section-heading" data-i18n="howTitle">How SevaPath works</h2>
-        <div class="steps-grid">
-          <article class="info-card">
-            <span class="step-num">01</span>
-            <h3 data-i18n="how1Title">Describe or select</h3>
-            <p data-i18n="how1Desc">Use plain words or quick filters. If details are missing, SevaPath asks a short follow-up instead of guessing.</p>
-          </article>
-          <article class="info-card">
-            <span class="step-num">02</span>
-            <h3 data-i18n="how2Title">Verify every rule</h3>
-            <p data-i18n="how2Desc">Inspect source links, fees, age cutoffs, and gaps before visiting a portal or citizen centre.</p>
-          </article>
-          <article class="info-card">
-            <span class="step-num">03</span>
-            <h3 data-i18n="how3Title">Save &amp; print</h3>
-            <p data-i18n="how3Desc">Build a session-only document checklist, print a clean copy, or start over with one click.</p>
-          </article>
-        </div>
-      </div>
     </section>
 
-    <!-- VIEW 2: GUIDED INTAKE + RECOMMENDATIONS -->
+    <!-- VIEW 2: GUIDED FINDER -->
     <section id="view-intake" class="view-section hidden" aria-labelledby="intakeHeading">
       <nav class="progress-bar-wrap" aria-label="Guided flow progress">
         <ol class="progress-steps">
@@ -230,15 +338,16 @@
                 id="situationQuery"
                 rows="3"
                 class="text-input"
-                placeholder="Example: I am 22 looking for central defence jobs like CDS, or my baby needs polio drops."
+                placeholder="Example: I am a small farmer needing PM-KISAN, or a college student looking for scholarships."
                 data-i18n-placeholder="queryPlaceholder"
               ></textarea>
               <div class="example-prompts" aria-label="Sample situations">
                 <span class="example-caption" data-i18n="tryExample">Try an example:</span>
+                <button type="button" class="chip-btn sample-prompt" data-sample="farmer">Farmer &amp; Street Vendor</button>
                 <button type="button" class="chip-btn sample-prompt" data-sample="child">0–5 yr Polio &amp; Sukanya</button>
                 <button type="button" class="chip-btn sample-prompt" data-sample="teen">Age 18 Driving Licence &amp; PAN</button>
-                <button type="button" class="chip-btn sample-prompt" data-sample="jobs">Age 22 CDS &amp; UPSC/SSC Jobs</button>
-                <button type="button" class="chip-btn sample-prompt" data-sample="senior">68-yr Senior Pension &amp; Health</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="jobs">Age 22 CDS &amp; UPSC/SSC</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="guarantees">Karnataka Guarantees</button>
                 <button type="button" class="chip-btn sample-prompt" data-sample="vague">Unclear (“I need help”)</button>
               </div>
             </div>
@@ -268,6 +377,7 @@
                   <option value="" data-i18n="optAny">Unsure / Any</option>
                   <option value="parent_child" data-i18n="roleParent">Parent / Young child (0–5 yrs)</option>
                   <option value="student" data-i18n="roleStudent">Student (School / College)</option>
+                  <option value="farmer_vendor" data-i18n="roleFarmerVendor">Farmer / Street vendor / Small business</option>
                   <option value="job_seeker" data-i18n="roleJobSeeker">Job seeker / Exam aspirant</option>
                   <option value="woman_head" data-i18n="roleWomanHead">Woman head of household</option>
                   <option value="senior" data-i18n="roleSenior">Senior citizen</option>
@@ -304,29 +414,24 @@
           <div class="empty-placeholder card">
             <h2 class="card-title" data-i18n="resultsPlaceholderTitle">Guidance appears here</h2>
             <p class="muted-text" data-i18n="resultsPlaceholderDesc">
-              Enter a situation on the left or try one of the sample prompts to see cited Central &amp; Karnataka services with eligibility reasoning.
+              Enter a situation on the left or try one of the sample prompts to see cited Central &amp; Karnataka schemes with eligibility reasoning.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- VIEW 3: SERVICE DETAIL -->
-    <section id="view-detail" class="view-section hidden" aria-labelledby="detailTitle">
-      <div id="detailContent"></div>
-    </section>
-
-    <!-- VIEW 4: SERVICE DIRECTORY -->
+    <!-- VIEW 3: SERVICE DIRECTORY -->
     <section id="view-directory" class="view-section hidden" aria-labelledby="directoryTitle">
       <div class="directory-header card">
         <div class="panel-header-row">
           <div>
             <h1 id="directoryTitle" class="page-title" data-i18n="dirTitle">Service Directory</h1>
             <p class="muted-text" data-i18n="dirSubtitle">
-              Browse and filter verified Central India &amp; Karnataka services by age stage, category, or verification status.
+              Filter all Central India &amp; Karnataka schemes instantly by keyword, government level, category, or age stage.
             </p>
           </div>
-          <span class="scope-tag" id="directoryCountTag">20 services</span>
+          <span class="scope-tag" id="directoryCountTag">25 services</span>
         </div>
 
         <div class="directory-filters">
@@ -336,11 +441,35 @@
               type="search"
               id="directorySearch"
               class="text-input"
-              placeholder="Search by scheme, ID, exam, or age (e.g., polio, driving, cds, upsc, pension)..."
+              placeholder="Search by scheme, department, ID, or benefit (e.g., PM-KISAN, scholarship, electricity, farmer)..."
               data-i18n-placeholder="dirSearchPlaceholder"
             />
           </div>
-          <div class="filter-row-3">
+          <div class="filter-row-4">
+            <label for="directoryGovLevel" class="sr-only">Government level</label>
+            <select id="directoryGovLevel" class="select-input">
+              <option value="all" data-i18n="govAll">All Govt Levels</option>
+              <option value="Central" data-i18n="govCentral">Central Government</option>
+              <option value="Karnataka" data-i18n="govKarnataka">State — Karnataka</option>
+            </select>
+
+            <label for="directoryCategory" class="sr-only">Category</label>
+            <select id="directoryCategory" class="select-input">
+              <option value="all" data-i18n="catAll">All categories</option>
+              <option value="karnataka_guarantees" data-i18n="catGuarantees">Karnataka Guarantee Schemes</option>
+              <option value="agriculture_farmers" data-i18n="catFarmers">Farmers &amp; Small Business</option>
+              <option value="education" data-i18n="catEducation">Students &amp; Scholarships</option>
+              <option value="women_family" data-i18n="catWomen">Women &amp; Family</option>
+              <option value="healthcare" data-i18n="catHealth">Healthcare</option>
+              <option value="early_childhood" data-i18n="catEarly">Early Childhood &amp; Child Savings</option>
+              <option value="civic_documents" data-i18n="catDocs">Civic IDs &amp; Certificates</option>
+              <option value="youth_employment" data-i18n="catYouth">Jobs, Youth &amp; Competitive Exams</option>
+              <option value="senior_pension" data-i18n="catSenior">Pensions &amp; Retirement</option>
+              <option value="utilities" data-i18n="catUtilities">Electricity &amp; Utilities</option>
+              <option value="food_security" data-i18n="catFood">Food Security &amp; Ration Card</option>
+              <option value="disability" data-i18n="catDisability">Disability Support</option>
+            </select>
+
             <label for="directoryStage" class="sr-only">Age stage</label>
             <select id="directoryStage" class="select-input">
               <option value="all" data-i18n="stageAll">All age stages</option>
@@ -351,27 +480,12 @@
               <option value="60_plus" data-i18n="stage60_plus">60+ yrs (Senior)</option>
             </select>
 
-            <label for="directoryCategory" class="sr-only">Category</label>
-            <select id="directoryCategory" class="select-input">
-              <option value="all" data-i18n="catAll">All categories</option>
-              <option value="early_childhood" data-i18n="catEarly">Early Childhood &amp; Child Savings</option>
-              <option value="civic_documents" data-i18n="catDocs">Civic IDs &amp; Certificates</option>
-              <option value="youth_employment" data-i18n="catYouth">Jobs, Youth &amp; Competitive Exams</option>
-              <option value="education" data-i18n="catEducation">Education &amp; Scholarships</option>
-              <option value="women_family" data-i18n="catWomen">Women &amp; Family</option>
-              <option value="senior_pension" data-i18n="catSenior">Pensions &amp; Retirement</option>
-              <option value="healthcare" data-i18n="catHealth">Healthcare</option>
-              <option value="utilities" data-i18n="catUtilities">Electricity &amp; Utilities</option>
-              <option value="food_security" data-i18n="catFood">Food Security &amp; Ration Card</option>
-              <option value="disability" data-i18n="catDisability">Disability Support</option>
-            </select>
-
             <label for="directoryVerification" class="sr-only">Verification status</label>
             <select id="directoryVerification" class="select-input">
               <option value="all" data-i18n="verAll">All verification statuses</option>
               <option value="verified" data-i18n="verVerified">Verified</option>
               <option value="partially_verified" data-i18n="verPartial">Partially Verified</option>
-              <option value="needs_verification" data-i18n="verNeeds">Needs Verification</option>
+              <option value="needs_verification" data-i18n="verNeeds">Verify Current Rules</option>
             </select>
           </div>
         </div>
@@ -380,14 +494,14 @@
       <div id="directoryGrid" class="directory-grid" aria-live="polite"></div>
     </section>
 
-    <!-- VIEW 5: SESSION CHECKLIST -->
+    <!-- VIEW 4: SESSION CHECKLIST -->
     <section id="view-checklist" class="view-section hidden" aria-labelledby="checklistTitle">
       <div class="checklist-header card no-print">
         <div class="panel-header-row">
           <div>
             <h1 id="checklistTitle" class="page-title" data-i18n="chkTitle">Session Checklist</h1>
             <p class="muted-text" data-i18n="chkSubtitle">
-              Stored only in this browser session (no login required). Print a clean copy or clear everything anytime.
+              Stored only in this browser session (no login required). Tick documents you already have, print a clean summary, or start over.
             </p>
           </div>
           <div class="checklist-actions">
@@ -400,6 +514,17 @@
       <div id="checklistBody"></div>
     </section>
   </main>
+
+  <!-- Accessible Full Scheme Detail Modal -->
+  <div id="schemeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalSchemeTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div id="modalHeaderBadges" class="badge-row"></div>
+        <button type="button" class="btn btn-ghost btn-sm" id="modalCloseBtn" aria-label="Close details">✕ <span data-i18n="closeModal">Close</span></button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
 
   <footer class="site-footer no-print">
     <div class="container footer-inner">
@@ -414,6 +539,7 @@
     </div>
   </footer>
 
+  <script src="/schemes_bundle.js"></script>
   <script src="/i18n.js"></script>
   <script src="/app.js"></script>
 </body>

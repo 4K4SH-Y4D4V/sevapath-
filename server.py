@@ -12,7 +12,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from app.ai_grounding import get_ai_status, maybe_enhance_summary
-from app.data_loader import get_service_by_id, load_jurisdictions, load_services_dataset
+from app.data_loader import get_service_by_id, load_jurisdictions, load_services_dataset, write_client_bundle
 from app.engine import recommend_services, search_services
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -43,12 +43,23 @@ class SevaPathHandler(BaseHTTPRequestHandler):
         # Suppress noisy default stderr request logging; avoid logging user query bodies.
         pass
 
+    def _send_cors_headers(self) -> None:
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+
+    def do_OPTIONS(self) -> None:
+        self.send_response(HTTPStatus.NO_CONTENT)
+        self._send_cors_headers()
+        self.end_headers()
+
     def _send_json(self, status: int, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
+        self._send_cors_headers()
         self.end_headers()
         self.wfile.write(body)
 
@@ -82,7 +93,8 @@ class SevaPathHandler(BaseHTTPRequestHandler):
         path = parsed.path
         params = parse_qs(parsed.query)
 
-        if path == "/api/health":
+        if path in {"/api/health", "/health"}:
+            custom_hero = (STATIC_DIR / "assets" / "pm-modi.jpg").exists()
             self._send_json(
                 HTTPStatus.OK,
                 {
@@ -90,26 +102,29 @@ class SevaPathHandler(BaseHTTPRequestHandler):
                     "app": "SevaPath",
                     "ai": get_ai_status(),
                     "isDemoData": True,
+                    "hasCustomHeroPhoto": custom_hero,
                 },
             )
             return
 
-        if path == "/api/jurisdictions":
+        if path in {"/api/jurisdictions", "/jurisdictions"}:
             self._send_json(HTTPStatus.OK, {"jurisdictions": load_jurisdictions()})
             return
 
-        if path == "/api/services":
+        if path in {"/api/services", "/schemes"}:
             jurisdiction_id = params.get("jurisdiction", ["karnataka-in"])[0]
             q = params.get("q", [""])[0]
             category = params.get("category", ["all"])[0]
             verification = params.get("verification", ["all"])[0]
             life_stage = params.get("lifeStage", ["all"])[0]
+            gov_level = params.get("governmentLevel", ["all"])[0]
             result = search_services(
                 jurisdiction_id=jurisdiction_id,
                 query=q,
                 category=category,
                 verification_status=verification,
                 life_stage=life_stage,
+                government_level=gov_level,
             )
             self._send_json(HTTPStatus.OK, result)
             return
@@ -146,7 +161,7 @@ class SevaPathHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urlparse(self.path)
-        if parsed.path != "/api/recommend":
+        if parsed.path not in {"/api/recommend", "/recommend"}:
             self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
             return
 
@@ -197,6 +212,7 @@ def create_server(host: str = "127.0.0.1", port: int = 8080) -> ThreadingHTTPSer
 
 def main() -> None:
     _load_dotenv()
+    write_client_bundle()
     host = os.environ.get("SEVAPATH_HOST", "127.0.0.1")
     port = int(os.environ.get("SEVAPATH_PORT", "8080"))
     server = create_server(host=host, port=port)

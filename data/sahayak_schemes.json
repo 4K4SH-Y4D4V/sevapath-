@@ -1,0 +1,384 @@
+{
+  "dataset_name": "sahayak_schemes",
+  "version": "1.0",
+  "last_verified": "2026-12-04",
+  "schemes": [
+    {
+      "scheme_id": "pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "scheme_name_hi": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN)",
+      "scheme_name_kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN)",
+      "government_level": "Central",
+      "jurisdiction_id": "india-central",
+      "category": "agriculture_farmers",
+      "life_stages": ["18_25", "26_59", "60_plus"],
+      "issuing_department": "Department of Agriculture & Farmers Welfare, Ministry of Agriculture & Farmers Welfare, Govt. of India",
+      "overview": "Central sector income-support scheme providing direct financial assistance to landholding farmer families across India to support agricultural inputs and household needs.",
+      "overview_hi": "देश भर के भूमिधारक किसान परिवारों को कृषि व घरेलू जरूरतों के लिए प्रत्यक्ष वित्तीय सहायता देने वाली केंद्रीय योजना।",
+      "overview_kn": "ದೇಶಾದ್ಯಂತ ಭೂಹಿಡುವಳಿ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ಕೃಷಿ ವೆಚ್ಚ ಮತ್ತು ಕುಟುಂಬದ ಅಗತ್ಯಗಳಿಗಾಗಿ ನೇರ ಆರ್ಥಿಕ ನೆರವು ನೀಡುವ ಕೇಂದ್ರ ಯೋಜನೆ.",
+      "benefits": "₹6,000 per year transferred in three equal 4-monthly installments of ₹2,000 each via Direct Benefit Transfer (DBT).",
+      "benefits_hi": "DBT द्वारा प्रति वर्ष ₹6,000 (हर 4 माह में ₹2,000 की तीन समान किश्तों में)।",
+      "benefits_kn": "DBT ಮೂಲಕ ವರ್ಷಕ್ಕೆ ₹6,000 (ಪ್ರತಿ 4 ತಿಂಗಳಿಗೊಮ್ಮೆ ₹2,000 ರಂತೆ 3 ಕಂತುಗಳಲ್ಲಿ).",
+      "eligibility_criteria": [
+        "All landholding farmer families having cultivable land in their names as per state/UT land records.",
+        "Family is defined as husband, wife, and minor children.",
+        "Excludes institutional landholders, serving/retired government officers (except Group D/MTS), MPs/MLAs/constitutional post holders, pensioners drawing ₹10,000+/month (except Group D/MTS), income-tax payers, and registered professionals (doctors, engineers, CAs, lawyers, architects)."
+      ],
+      "age_income_requirements": "Age: Adult landholder (18+); Income/Tax Exclusion: Must NOT be an income-tax payer in the last assessment year or draw ₹10,000+/month pension (non-Group D).",
+      "required_documents": [
+        "Aadhaar Card (mandatory for e-KYC)",
+        "Land Ownership Records (Khasra / Khatauni / RTC / Pahani)",
+        "Aadhaar-seeded Bank Account Passbook",
+        "Active Mobile Number linked with Aadhaar"
+      ],
+      "application_process": [
+        "Visit pmkisan.gov.in and open 'Farmers Corner' -> 'New Farmer Registration'.",
+        "Choose Rural or Urban registration, enter Aadhaar number, mobile number, and state, and verify via OTP.",
+        "Enter personal, bank, and land record details, upload supporting documents, and complete e-KYC."
+      ],
+      "official_sources": [
+        {
+          "title": "PM-KISAN Official Portal",
+          "url": "https://pmkisan.gov.in",
+          "organization": "Ministry of Agriculture & Farmers Welfare, Govt. of India"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display",
+      "tags": ["farmer", "kisan", "pm-kisan", "agriculture", "land", "6000", "rural", "crop", "dbt"]
+    },
+    {
+      "scheme_id": "pmuy",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+      "scheme_name_hi": "प्रधानमंत्री उज्ज्वला योजना (PMUY)",
+      "scheme_name_kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ (PMUY)",
+      "government_level": "Central",
+      "jurisdiction_id": "india-central",
+      "category": "women_family",
+      "life_stages": ["18_25", "26_59", "60_plus"],
+      "issuing_department": "Ministry of Petroleum & Natural Gas, Government of India",
+      "overview": "Flagship clean-cooking fuel initiative providing deposit-free LPG gas connections to adult women from economically disadvantaged households.",
+      "overview_hi": "आर्थिक रूप से वंचित परिवारों की वयस्क महिलाओं को निःशुल्क जमा-रहित LPG गैस कनेक्शन प्रदान करने की केंद्रीय योजना।",
+      "overview_kn": "ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ಕುಟುಂಬಗಳ ವಯಸ್ಕ ಮಹಿಳೆಯರಿಗೆ ಉಚಿತ ಎಲ್‌ಪಿಜಿ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಒದಗಿಸುವ ಕೇಂದ್ರ ಯೋಜನೆ.",
+      "benefits": "Deposit-free LPG connection for eligible poor/deprived households (check current refill subsidy and first-cylinder terms on pmuy.gov.in).",
+      "benefits_hi": "पात्र वंचित परिवारों के लिए जमा-मुक्त LPG कनेक्शन (नवीनतम रीफिल सब्सिडी विवरण pmuy.gov.in पर देखें)।",
+      "benefits_kn": "ಅರ್ಹ ಬಡ ಕುಟುಂಬಗಳಿಗೆ ಠೇವಣಿ-ರಹಿತ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ (ಪ್ರಸ್ತುತ ಸಬ್ಸಿಡಿ ವಿವರಗಳನ್ನು pmuy.gov.in ನಲ್ಲಿ ನೋಡಿ).",
+      "eligibility_criteria": [
+        "Applicant must be an adult woman aged 18 years or above.",
+        "There must be no existing LPG connection from any Oil Marketing Company (OMC) in the same household.",
+        "Applicant must belong to an eligible poor/deprived category (SC/ST, PMAY-Gramin, AAY, Most Backward Classes, SECC/deprivation criteria, or poor household as per latest PMUY guidelines)."
+      ],
+      "age_income_requirements": "Age: Minimum 18 years (adult woman); Household Criteria: Poor / deprived / AAY / BPL household with no existing LPG connection.",
+      "required_documents": [
+        "Signed PMUY KYC Application Form",
+        "Aadhaar Card of Applicant (and adult family members)",
+        "Ration Card / Family Composition Document (or Migrant Self-Declaration Annexure-I)",
+        "Address Proof (if different from Aadhaar)",
+        "Bank Account Passbook / IFSC details for subsidy DBT"
+      ],
+      "application_process": [
+        "Visit pmuy.gov.in and select 'Apply for New PMUY Connection' (choose Indane, Bharatgas, or HP Gas).",
+        "Submit electronic KYC and upload required proofs, or submit the physical KYC form at your nearest LPG distributor."
+      ],
+      "official_sources": [
+        {
+          "title": "Pradhan Mantri Ujjwala Yojana Official Portal",
+          "url": "https://www.pmuy.gov.in",
+          "organization": "Ministry of Petroleum & Natural Gas, Govt. of India"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display",
+      "tags": ["lpg", "gas", "cylinder", "ujjwala", "pmuy", "cooking", "women", "bpl", "kitchen"]
+    },
+    {
+      "scheme_id": "ab-pm-jay",
+      "scheme_name": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+      "scheme_name_hi": "आयुष्मान भारत – प्रधानमंत्री जन आरोग्य योजना (AB PM-JAY)",
+      "scheme_name_kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ – ಪ್ರಧಾನ ಮಂತ್ರಿ ಜನ ಆರೋಗ್ಯ ಯೋಜನೆ (AB PM-JAY)",
+      "government_level": "Central",
+      "jurisdiction_id": "india-central",
+      "category": "healthcare",
+      "life_stages": ["0_5", "6_17", "18_25", "26_59", "60_plus"],
+      "issuing_department": "National Health Authority (NHA), Ministry of Health & Family Welfare, Govt. of India",
+      "overview": "World's largest publicly funded health assurance scheme providing cashless secondary and tertiary hospitalization coverage at empanelled public and private hospitals across India.",
+      "overview_hi": "पात्र परिवारों को देश भर के सूचीबद्ध सरकारी व निजी अस्पतालों में कैशलेस अस्पताल उपचार कवरेज देने वाली राष्ट्रीय स्वास्थ्य योजना।",
+      "overview_kn": "ದೇಶಾದ್ಯಂತ ನೋಂದಾಯಿತ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ ನೀಡುವ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ವಿಮಾ ಯೋಜನೆ.",
+      "benefits": "Up to ₹5,00,000 per eligible family per year for cashless secondary & tertiary hospitalization (plus senior citizen 70+ expansion — verify rules on beneficiary.nha.gov.in).",
+      "benefits_hi": "पात्र परिवार को ₹5,00,000/वर्ष तक कैशलेस अस्पताल उपचार (70+ वरिष्ठ नागरिक विस्तार नियम पोर्टल पर जांचें)।",
+      "benefits_kn": "ಅರ್ಹ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ₹5,00,000 ವರೆಗೆ ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ.",
+      "eligibility_criteria": [
+        "Families included in eligible SECC 2011 deprivation/occupational categories or state-integrated ration card schemes (e.g., AB-ArK in Karnataka).",
+        "Senior citizens aged 70+ may qualify for Ayushman Vaya Vandana coverage — verify current rules directly on beneficiary.nha.gov.in.",
+        "No cap on family size or member age for eligible families."
+      ],
+      "age_income_requirements": "Age: All ages for eligible families (and dedicated 70+ senior card option); Income/Eligibility: SECC / BPL / state-integrated criteria (confirm on NHA portal).",
+      "required_documents": [
+        "Aadhaar Card (for e-KYC)",
+        "Ration Card / State Family ID / PM Letter",
+        "Active Mobile Number for OTP verification"
+      ],
+      "application_process": [
+        "Check eligibility and generate your Ayushman Card online at beneficiary.nha.gov.in.",
+        "Alternatively, visit a Common Service Centre (CSC) or the Ayushman Mitra desk at any empanelled hospital.",
+        "Present your Ayushman Card at an empanelled hospital for cashless admission."
+      ],
+      "official_sources": [
+        {
+          "title": "NHA Beneficiary Portal (Check Eligibility & Card)",
+          "url": "https://beneficiary.nha.gov.in",
+          "organization": "National Health Authority (NHA)"
+        },
+        {
+          "title": "Official AB PM-JAY Portal",
+          "url": "https://pmjay.gov.in",
+          "organization": "National Health Authority, Govt. of India"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display",
+      "tags": ["health", "hospital", "ayushman", "pmjay", "pm-jay", "medical", "insurance", "5 lakh", "senior", "70+"]
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "scheme_name": "PM SVANidhi (Street Vendor Micro-Credit Scheme)",
+      "scheme_name_hi": "पीएम स्वनिधि (स्ट्रीट वेंडर सूक्ष्म ऋण योजना)",
+      "scheme_name_kn": "ಪಿಎಂ ಸ್ವನಿಧಿ (ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳ ಸಾಲ ಯೋಜನೆ)",
+      "government_level": "Central",
+      "jurisdiction_id": "india-central",
+      "category": "agriculture_farmers",
+      "life_stages": ["18_25", "26_59", "60_plus"],
+      "issuing_department": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "overview": "Collateral-free working capital micro-credit facility empowering urban and peri-urban street vendors to restart and grow their livelihoods with interest subsidy and digital incentives.",
+      "overview_hi": "शहरी व अर्ध-शहरी स्ट्रीट वेंडरों को बिना गारंटी कार्यशील पूंजी ऋण, ब्याज सब्सिडी और डिजिटल कैशबैक देने वाली योजना।",
+      "overview_kn": "ನಗರ ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಭದ್ರತೆ-ರಹಿತ ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲ ಮತ್ತು ಬಡ್ಡಿ ಸಹಾಯಧನ ನೀಡುವ ಕೇಂದ್ರ ಯೋಜನೆ.",
+      "benefits": "Progressive collateral-free loans (1st tranche up to ₹15,000, 2nd up to ₹25,000, 3rd up to ₹50,000 — verify current tranche caps on portal), 7% annual interest subsidy, and UPI cashback incentives.",
+      "benefits_hi": "बिना गारंटी क्रमबद्ध ऋण (पहली किश्त ₹15,000 तक, दूसरी ₹25,000, तीसरी ₹50,000), 7% ब्याज सब्सिडी व UPI कैशबैक।",
+      "benefits_kn": "ಭದ್ರತೆ-ರಹಿತ ಹಂತ ಹಂತದ ಸಾಲ (₹15,000 / ₹25,000 / ₹50,000), 7% ಬಡ್ಡಿ ಸಹಾಯಧನ ಮತ್ತು UPI ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್.",
+      "eligibility_criteria": [
+        "Urban street vendors holding a Certificate of Vending (CoV) or ID card issued by Urban Local Bodies (ULBs).",
+        "Vendors identified in the ULB survey but awaiting CoV/ID card.",
+        "Left-out/new or peri-urban vendors vending within ULB limits who hold a Letter of Recommendation (LoR) from the ULB or Town Vending Committee (TVC)."
+      ],
+      "age_income_requirements": "Age: Adult street vendor (18+); Category: Urban/peri-urban street vendor with CoV, Survey ID, or ULB/TVC Letter of Recommendation.",
+      "required_documents": [
+        "Certificate of Vending (CoV) / Vendor ID / Survey Reference Number / ULB Letter of Recommendation (LoR)",
+        "Aadhaar Card (linked to mobile number for e-KYC)",
+        "Voter ID / PAN / Driving Licence (KYC)",
+        "Bank Passbook / Account Statement"
+      ],
+      "application_process": [
+        "Visit pmsvanidhi.mohua.gov.in and select 'Apply Loan' with your Aadhaar-linked mobile number.",
+        "Choose your vendor category, enter your SRN or LoR details, complete Aadhaar e-KYC, and select a nearby lender.",
+        "Alternatively apply through local bank branches, MFIs, or Common Service Centres (CSCs)."
+      ],
+      "official_sources": [
+        {
+          "title": "PM SVANidhi Official Portal",
+          "url": "https://pmsvanidhi.mohua.gov.in",
+          "organization": "Ministry of Housing and Urban Affairs (MoHUA)"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display",
+      "tags": ["street vendor", "svanidhi", "pm svanidhi", "small business", "loan", "microcredit", "hawker", "shop", "business"]
+    },
+    {
+      "scheme_id": "pm-usp-csss",
+      "scheme_name": "PM-USP Central Sector Scheme of Scholarship (CSSS)",
+      "scheme_name_hi": "PM-USP केंद्रीय क्षेत्र कॉलेज व विश्वविद्यालय छात्रवृत्ति (CSSS)",
+      "scheme_name_kn": "PM-USP ಕೇಂದ್ರ ವಲಯ ಕಾಲೇಜು ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯ ವಿದ್ಯಾರ್ಥಿವೇತನ (CSSS)",
+      "government_level": "Central",
+      "jurisdiction_id": "india-central",
+      "category": "education",
+      "life_stages": ["18_25"],
+      "issuing_department": "Department of Higher Education, Ministry of Education, Government of India",
+      "overview": "Merit-cum-means central scholarship supporting meritorious Class 12 graduates from low/middle-income families pursuing full-time undergraduate and postgraduate degrees.",
+      "overview_hi": "कम व मध्यम आय वाले परिवारों के मेधावी 12वीं उत्तीर्ण छात्रों को पूर्णकालिक स्नातक व स्नातकोत्तर डिग्री हेतु केंद्रीय छात्रवृत्ति।",
+      "overview_kn": "ಕಡಿಮೆ/ಮಧ್ಯಮ ಆದಾಯದ ಕುಟುಂಬಗಳ ಪ್ರತಿಭಾವಂತ 12ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪೂರ್ಣಕಾಲಿಕ ಪದವಿ/ಸ್ನಾತಕೋತ್ತರ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+      "benefits": "Annual scholarship assistance for UG and PG students processed via Direct Benefit Transfer (DBT) through the National Scholarship Portal (NSP).",
+      "benefits_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) द्वारा UG और PG छात्रों को वार्षिक DBT छात्रवृत्ति सहायता।",
+      "benefits_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (NSP) ಮೂಲಕ UG ಮತ್ತು PG ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಾರ್ಷಿಕ DBT ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+      "eligibility_criteria": [
+        "Must score above the 80th percentile in the relevant stream (Science, Commerce, or Arts) in Class 12 from State Board / CBSE / ICSE.",
+        "Annual gross family income from all sources must not exceed ₹4.5 Lakh per annum.",
+        "Must be enrolled in a regular/full-time UG or PG degree at a recognized institution (distance/correspondence/diploma and gap-year students are excluded).",
+        "Must not be receiving any other scholarship or fee reimbursement."
+      ],
+      "age_income_requirements": "Age: Typical college entry age (generally 18–25); Family Income Limit: Maximum ₹4.5 Lakh per annum from all sources.",
+      "required_documents": [
+        "NSP 14-digit One-Time Registration (OTR) ID",
+        "Class 12 Marks Card & Board Pass Certificate",
+        "Annual Family Income Certificate (fresh applicants)",
+        "Aadhaar Card & Aadhaar-seeded Student Bank Passbook",
+        "Current Year College Admission / Fee Receipt & Category/PwD Certificate (if applicable)"
+      ],
+      "application_process": [
+        "Visit scholarships.gov.in and complete One-Time Registration (OTR) using Aadhaar.",
+        "Log in, select 'PM-USP Central Sector Scheme of Scholarship for College and University Students', and submit your fresh/renewal application.",
+        "Print the submitted form for institutional verification at your college."
+      ],
+      "official_sources": [
+        {
+          "title": "National Scholarship Portal (NSP)",
+          "url": "https://scholarships.gov.in",
+          "organization": "Department of Higher Education, Ministry of Education"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display",
+      "tags": ["scholarship", "pm-usp", "csss", "college", "university", "nsp", "merit", "student", "degree", "4.5 lakh"]
+    },
+    {
+      "scheme_id": "anna-bhagya-ahara",
+      "scheme_name": "Karnataka Anna Bhagya & Ration Card Services (Ahara)",
+      "government_level": "State — Karnataka",
+      "jurisdiction_id": "karnataka-in",
+      "category": "food_security",
+      "issuing_department": "Department of Food, Civil Supplies and Consumer Affairs, Government of Karnataka",
+      "overview": "Food security entitlements under Anna Bhagya for eligible BPL/Antyodaya ration card holders, plus ration card status & e-KYC services on Karnataka's Ahara portal.",
+      "benefits": "Monthly food-grain entitlement (no separate application required if holding a valid BPL/AAY ration card).",
+      "eligibility_criteria": [
+        "Permanent resident of Karnataka holding an active Priority Household (BPL) or Antyodaya Anna Yojana (AAY) ration card.",
+        "Aadhaar biometric e-KYC for listed household members must be completed."
+      ],
+      "age_income_requirements": "Age: All household members; Income/Card: BPL / Antyodaya (AAY) eligibility as per Karnataka Food & Civil Supplies norms.",
+      "required_documents": [
+        "Existing Karnataka Ration Card (BPL / AAY)",
+        "Aadhaar Cards of all family members (for PDS e-KYC)"
+      ],
+      "application_process": [
+        "Verify card status and member e-KYC on ahara.karnataka.gov.in -> E-Services -> Ration Card.",
+        "Complete pending biometric e-KYC at your local Fair Price Shop (PDS)."
+      ],
+      "official_sources": [
+        {
+          "title": "Ahara Karnataka Official Portal",
+          "url": "https://ahara.karnataka.gov.in",
+          "organization": "Dept. of Food, Civil Supplies & Consumer Affairs"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display"
+    },
+    {
+      "scheme_id": "shakti-bus-travel",
+      "scheme_name": "Karnataka Shakti Free Bus Travel Scheme",
+      "government_level": "State — Karnataka",
+      "jurisdiction_id": "karnataka-in",
+      "category": "women_family",
+      "issuing_department": "Transport Department, Government of Karnataka",
+      "overview": "Zero-ticket free bus travel for women and transgender residents of Karnataka on non-luxury state road transport buses within Karnataka.",
+      "benefits": "Free travel on KSRTC, BMTC, NWKRTC & KKRTC ordinary and express non-AC buses within Karnataka.",
+      "eligibility_criteria": [
+        "Women (including girl students aged 6+) and transgender persons domiciled in Karnataka.",
+        "No income limit applies; valid within Karnataka borders on non-AC/non-luxury state buses only."
+      ],
+      "age_income_requirements": "Age: 6+ years; Income: No income limit.",
+      "required_documents": [
+        "Valid Government Photo ID showing Karnataka residential address (Aadhaar, Voter ID, Driving Licence, or Shakti Smart Card)"
+      ],
+      "application_process": [
+        "Carry a valid Karnataka address photo ID while boarding an eligible KSRTC/BMTC/NWKRTC/KKRTC bus.",
+        "Present ID to the conductor to receive a zero-value Shakti ticket."
+      ],
+      "official_sources": [
+        {
+          "title": "Seva Sindhu Portal",
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "organization": "Transport Department, Government of Karnataka"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "scheme_id": "gruha-jyothi",
+      "scheme_name": "Karnataka Gruha Jyothi Domestic Electricity Subsidy",
+      "government_level": "State — Karnataka",
+      "jurisdiction_id": "karnataka-in",
+      "category": "utilities",
+      "issuing_department": "Energy Department, Government of Karnataka",
+      "overview": "Subsidized/free domestic electricity up to 200 units per month (subject to average historical consumption rules) for Karnataka households, including tenants.",
+      "benefits": "Up to 200 units/month domestic electricity subsidy applied directly in monthly ESCOM billing.",
+      "eligibility_criteria": [
+        "Residential household in Karnataka with an active domestic electricity meter (commercial/industrial excluded).",
+        "Both homeowners and tenants are eligible."
+      ],
+      "age_income_requirements": "Age: Adult applicant (18+); Income: No income ceiling; consumption capped at 200 units/month per historical formula.",
+      "required_documents": [
+        "Electricity Bill Account ID / RR Number & ESCOM Name (BESCOM, MESCOM, CESC, HESCOM, GESCOM)",
+        "Aadhaar Card & Active Mobile Number (plus Tenancy Proof if renting)"
+      ],
+      "application_process": [
+        "Note your Account ID from your latest domestic electricity bill.",
+        "Register on sevasindhugs.karnataka.gov.in (or Bangalore One / Karnataka One / Grama One) and link Aadhaar to your Account ID."
+      ],
+      "official_sources": [
+        {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "organization": "Energy Department, Government of Karnataka"
+        }
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "scheme_id": "gruha-lakshmi",
+      "scheme_name": "Karnataka Gruha Lakshmi Monthly Assistance",
+      "government_level": "State — Karnataka",
+      "jurisdiction_id": "karnataka-in",
+      "category": "women_family",
+      "issuing_department": "Department of Women and Child Development, Government of Karnataka",
+      "overview": "Monthly financial assistance of ₹2,000 for the woman head of eligible households listed on a Karnataka ration card.",
+      "benefits": "₹2,000 per month transferred directly via DBT to the beneficiary's Aadhaar-seeded bank account.",
+      "eligibility_criteria": [
+        "Woman resident of Karnataka listed as head of family on an Antyodaya, BPL, or APL ration card (one woman per household).",
+        "Excludes government employees and households where the applicant or spouse pays Income Tax or files GST returns."
+      ],
+      "age_income_requirements": "Age: Adult woman head of household (18+); Tax Exclusion: Applicant and spouse must not be Income Tax payers or GST filers.",
+      "required_documents": [
+        "Karnataka Ration Card (AAY / BPL / APL) listing woman as family head",
+        "Aadhaar Card of Applicant & Spouse",
+        "Aadhaar-seeded Bank Passbook & Active Mobile Number"
+      ],
+      "application_process": [
+        "Verify family-head listing on your Karnataka Ration Card.",
+        "Apply via sevasindhuservices.karnataka.gov.in or visit Grama One / Karnataka One / Bangalore One / Bapuji Seva Kendra."
+      ],
+      "official_sources": [
+        {
+          "title": "Seva Sindhu Guarantee Services Portal",
+          "url": "https://sevasindhuservices.karnataka.gov.in",
+          "organization": "Dept. of Women & Child Development, Govt. of Karnataka"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display"
+    },
+    {
+      "scheme_id": "yuva-nidhi",
+      "scheme_name": "Karnataka Yuva Nidhi Unemployment Assistance",
+      "government_level": "State — Karnataka",
+      "jurisdiction_id": "karnataka-in",
+      "category": "youth_employment",
+      "issuing_department": "Department of Skill Development, Entrepreneurship & Livelihood, Govt. of Karnataka",
+      "overview": "Monthly financial support for eligible unemployed Karnataka graduates and diploma holders who are not pursuing higher education.",
+      "benefits": "Monthly allowance via DBT for eligible unemployed graduates and diploma holders (confirm current cohort cutoff on Seva Sindhu).",
+      "eligibility_criteria": [
+        "Karnataka domicile who has passed a recognized Degree (UG/PG) or Diploma course.",
+        "Must be currently unemployed and not pursuing higher studies, self-employed, or receiving similar allowances."
+      ],
+      "age_income_requirements": "Age: Youth / recent graduates (18–40 typical); Cohort rules: Confirm active passing-year cutoff on Seva Sindhu.",
+      "required_documents": [
+        "Degree / Diploma Passing Certificate & Marks Cards (plus SSLC/PUC)",
+        "Karnataka Domicile Proof & Aadhaar Card",
+        "Aadhaar-seeded Bank Passbook & Monthly Unemployment Self-Declaration"
+      ],
+      "application_process": [
+        "Verify cohort passing-year rules on sevasindhugs.karnataka.gov.in.",
+        "Submit application online on Seva Sindhu or via Grama One / Karnataka One and submit periodic employment self-declarations."
+      ],
+      "official_sources": [
+        {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "organization": "Government of Karnataka"
+        }
+      ],
+      "verification_status": "verify_current_rules_before_public_display"
+    }
+  ]
+}

@@ -6,44 +6,20 @@ SevaPath is an independent civic-tech application that turns a citizen's life st
 
 ## Key Features
 
-- **All-India Central + Karnataka State Datasets (20 Services):**
-  - **0–5 yrs (Early Childhood):** Pulse Polio & U-WIN Immunization, Baal Aadhaar, Sukanya Samriddhi Yojana (up to age 10).
-  - **6–17 yrs & 18+ Civic Milestones:** Aadhaar Mandatory Biometric Updates (Age 5 & 15), PAN Card (Form 49A / instant e-PAN), Parivahan Driving Licence (16+ gearless ≤50cc w/ consent; 18+ LMV/MCWG), Voter ID (Form 6, 18+), SSP Scholarships.
-  - **20–60 yrs (Jobs, Recruitment & Household):** UPSC CDS (19–24 / 19–25 strict age limits), UPSC CSE (21–32 Gen / 35 OBC / 37 SC-ST, ₹100 fee), SSC CGL & CHSL (18–27 / 18–30 / 18–32), Atal Pension Yojana & PM-SYM (18–40), Yuva Nidhi, Gruha Lakshmi, Gruha Jyothi, Anna Bhagya & Ahara, AB-ArK Health.
-  - **60+ yrs & Accessibility:** Sandhya Suraksha Senior Citizen Pension (65+), Disability Pension, Nadakacheri Caste & Income Certificates.
-- **Trilingual Support (`EN` | `हिन्दी` | `ಕನ್ನಡ`):** Complete UI and dataset translations in English, Hindi, and Kannada, with clear translation notices.
-- **Guided Intake + Life-Stage Pathways:** Conversational input, quick-select areas, age-bracket matching, and short follow-up clarification prompts when input is vague or ambiguous.
-- **Per-Claim Source Grounding:** Every eligibility claim, document, fee, deadline, and step links to an official portal with a verification date — or is clearly marked **Needs verification**.
-- **Privacy Guardrails & Session-Only Checklist:** Detects and redacts Aadhaar-like numbers, PAN, IFSC, and long account numbers in memory; saves checklists in `sessionStorage` only with clean print support.
-
-## Project Structure
-
-```text
-sevapath/
-├── server.py                   # Python ThreadingHTTPServer (API + static frontend)
-├── .env.example                # Optional environment configuration
-├── app/
-│   ├── data_loader.py          # Merges Central & State service JSON datasets
-│   ├── privacy.py              # Sensitive identifier detection & in-memory redaction
-│   ├── engine.py               # Grounded matching, age-window guardrails & clarifications
-│   └── ai_grounding.py         # Optional server-side AI overview grounded in retrieved data
-├── data/
-│   ├── jurisdictions.json      # All India, Karnataka + Central, and Outside Scope configs
-│   ├── central_services.json   # 10 All-India Central schemes & recruitment exams (EN/HI/KN)
-│   └── services.json           # 10 Karnataka state pilot services (EN/HI/KN)
-├── static/
-│   ├── index.html              # Editorial split-hero, life-stage grid, intake, directory, checklist
-│   ├── styles.css              # Warm ivory / navy / teal / saffron editorial styling + print CSS
-│   ├── i18n.js                 # English, Hindi, and Kannada UI dictionaries
-│   ├── app.js                  # Client state, intake flow, detail view, directory, checklist
-│   └── images/                 # Original editorial civic illustrations
-└── tests/
-    └── test_sevapath.py        # Grounding, trilingual, age-rule, privacy, and HTTP tests
-```
+- **Merged 25-Scheme Dataset (`sahayak_schemes.json` + Central + Karnataka):**
+  - **Central Schemes from `sahayak_schemes.json`:** PM-KISAN, PMUY (Ujjwala), AB PM-JAY, PM SVANidhi, PM-USP CSSS.
+  - **Karnataka Guarantee Schemes:** Anna Bhagya & Ahara, Shakti Free Bus Travel, Gruha Jyothi, Gruha Lakshmi, Yuva Nidhi.
+  - **All Life Stages (`0–5` to `60+`):** Pulse Polio & U-WIN, Sukanya Samriddhi Yojana, Baal Aadhaar & Age 5/15 Biometric Updates, PAN Card, Parivahan Driving Licence (16+/18+), Voter ID (Form 6), UPSC CDS (19–25), UPSC CSE (21–32+), SSC CGL/CHSL, Atal Pension / PM-SYM, Sandhya Suraksha Pension, SSP Scholarships, AB-ArK, Disability Pension, and Nadakacheri Certificates.
+- **Zero Connection Errors (Live API + Resilient Offline Bundle):**
+  - `server.py` exposes CORS-enabled endpoints (`/api/health`, `/health`, `/api/services`, `/schemes`, `/api/recommend`, `/recommend`).
+  - `static/schemes_bundle.js` bundles the merged dataset locally so the Overview search, Service Directory, Guided Finder, Detail Modal, and Checklist work 100% standalone even if the backend server is unreachable.
+- **Redesigned Overview, Scheme Cards & Full Detail Modal:**
+  - Hero instant smart search bar + popular search tags + Quick Category cards with live scheme counts + Life-Stage cards.
+  - Every card displays Government Level (`Central` vs `State — Karnataka`), Category, Issuing Department, clickable Official Source portal pills, Benefits, **View Full Details**, and **Add to Checklist**.
+  - Full Detail Modal shows Overview & Benefits, Eligibility Criteria, Age & Income Requirements, Required Documents with interactive checkboxes, Step-by-Step Application Process, clickable Official Source Portals, and Verification Status notices (`verify_current_rules_before_public_display`).
+- **Trilingual (`EN` | `हिन्दी` | `ಕನ್ನಡ`) & Session-Only Privacy:** Redacts Aadhaar/PAN/bank numbers in memory and persists checklists only in `sessionStorage` with Print & Combined Documents view.
 
 ## Setup & Running Locally
-
-**Requirements:** Python 3.10+ (uses only the Python standard library — no `npm install` or `pip install` needed).
 
 ```powershell
 cd C:\Users\akash\.gemini\antigravity\scratch\sevapath
