@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SevaPath — Public-Service Navigation Assistant</title>
+  <meta name="description" content="Independent civic navigator turning your life stage and situation into source-cited public service steps across Central India and Karnataka." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Civic Boundary Bar -->
+  <div class="civic-topbar" role="region" aria-label="Civic information notice">
+    <div class="container civic-topbar-inner">
+      <p class="civic-notice-text" data-i18n="topNotice">
+        Independent civic guidance tool (not a government website). Pilot data for India (Central) &amp; Karnataka — final eligibility is always decided by the issuing authority.
+      </p>
+      <span class="status-pill-top" data-i18n="demoBadge">Pilot Demo</span>
+    </div>
+  </div>
+
+  <!-- Editorial Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand-btn" id="brandHomeBtn" aria-label="SevaPath Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+            <rect x="1.5" y="1.5" width="27" height="27" rx="6" fill="#16263B" />
+            <path d="M8.5 20.5L15 8.5L21.5 20.5" stroke="#FBF8F3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M11 16.5H19" stroke="#0F6E6E" stroke-width="2" stroke-linecap="round" />
+            <circle cx="15" cy="9" r="2" fill="#D97706" />
+          </svg>
+        </span>
+        <span>
+          <strong class="brand-name">SevaPath</strong>
+          <span class="brand-tagline" data-i18n="brandTagline">Public-Service Navigator</span>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link is-active" data-nav="home" data-i18n="navHome">Overview</button>
+        <button type="button" class="nav-link" data-nav="intake" data-i18n="navFind">Guided Finder</button>
+        <button type="button" class="nav-link" data-nav="directory" data-i18n="navDirectory">Service Directory</button>
+        <button type="button" class="nav-link" data-nav="checklist" id="navChecklistBtn">
+          <span data-i18n="navChecklist">Checklist</span>
+          <span class="count-badge" id="checklistCountBadge" aria-label="Saved items">0</span>
+        </button>
+      </nav>
+
+      <div class="header-controls">
+        <label class="sr-only" for="jurisdictionSelect" data-i18n="jurisdictionLabel">Region</label>
+        <select id="jurisdictionSelect" class="control-select" aria-label="Select jurisdiction"></select>
+
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-container" tabindex="-1">
+    <div id="globalAlert" class="alert-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- VIEW 1: EDITORIAL HOME -->
+    <section id="view-home" class="view-section" aria-labelledby="homeHeroTitle">
+      <div class="hero-split">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span id="heroJurisdictionLabel">Karnataka + Central India (Pilot)</span>
+          </div>
+          <h1 id="homeHeroTitle" class="hero-title" data-i18n="heroTitle">
+            Public services explained clearly, across every stage of life.
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            From infant immunization and teen IDs to defence &amp; civil service age cutoffs, family welfare, and senior pensions — get plain-language steps backed by official portals, with zero accounts or sensitive data stored.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="startGuidedBtn">
+              <span data-i18n="ctaFindServices">Find services for me</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-lg" id="browseDirectoryBtn" data-i18n="ctaBrowseDirectory">
+              Explore all 20 services
+            </button>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="/images/hero-civic.jpg"
+            alt="Editorial illustration of citizens of different ages consulting an advisor at a sunlit community help desk"
+            class="hero-img"
+            width="800"
+            height="450"
+          />
+          <figcaption class="figure-caption" data-i18n="heroImgCaption">
+            Original editorial illustration • Guidance for every generation
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="trust-strip" aria-label="Trust commitments">
+        <div class="trust-cell">
+          <h2 class="pillar-title" data-i18n="pillar1Title">Every claim cited</h2>
+          <p class="pillar-desc" data-i18n="pillar1Desc">Official portal URL, department, and verification date beside every rule — or marked “Needs verification”.</p>
+        </div>
+        <div class="trust-cell">
+          <h2 class="pillar-title" data-i18n="pillar2Title">Zero sensitive IDs</h2>
+          <p class="pillar-desc" data-i18n="pillar2Desc">Never asks for Aadhaar numbers, PAN, or bank accounts. Checklist stays in this browser tab only.</p>
+        </div>
+        <div class="trust-cell">
+          <h2 class="pillar-title" data-i18n="pillar3Title">Honest boundaries</h2>
+          <p class="pillar-desc" data-i18n="pillar3Desc">Prepares you for official portals and citizen centres; never guarantees approval or submits forms.</p>
+        </div>
+      </div>
+
+      <!-- Life-Stage Pathways with Original Editorial Artwork -->
+      <section class="lifestage-section" aria-labelledby="lifeStageHeading">
+        <div class="lifestage-header">
+          <div>
+            <h2 id="lifeStageHeading" class="section-heading" data-i18n="lifeStageHeading">Navigate by life stage &amp; age milestone</h2>
+            <p class="muted-text" data-i18n="lifeStageSub">Select an age group to see relevant Central &amp; State schemes immediately.</p>
+          </div>
+          <img
+            src="/images/civic-milestones.jpg"
+            alt="Minimalist pathway illustration connecting childhood, education, mobility, and elder support milestones"
+            class="milestones-banner-img"
+            width="420"
+            height="140"
+          />
+        </div>
+
+        <div class="lifestage-grid">
+          <button type="button" class="stage-card" data-stage="0_5">
+            <span class="stage-age">0–5</span>
+            <strong class="stage-title" data-i18n="ls0_5Title">0–5 yrs • Early Childhood</strong>
+            <span class="stage-desc" data-i18n="ls0_5Desc">Pulse Polio, U-WIN immunization, Baal Aadhaar &amp; Sukanya Samriddhi.</span>
+          </button>
+
+          <button type="button" class="stage-card" data-stage="6_17">
+            <span class="stage-age">6–17</span>
+            <strong class="stage-title" data-i18n="ls6_17Title">6–17 yrs • School &amp; Teen</strong>
+            <span class="stage-desc" data-i18n="ls6_17Desc">Age 5 &amp; 15 biometric updates, SSP scholarships &amp; 16+ learner rules.</span>
+          </button>
+
+          <button type="button" class="stage-card" data-stage="18_25">
+            <span class="stage-age">18–25</span>
+            <strong class="stage-title" data-i18n="ls18_25Title">18–25 yrs • Adult IDs &amp; Careers</strong>
+            <span class="stage-desc" data-i18n="ls18_25Desc">Driving Licence, Voter ID, PAN, UPSC CDS (19–25) &amp; SSC/UPSC.</span>
+          </button>
+
+          <button type="button" class="stage-card" data-stage="26_59">
+            <span class="stage-age">26–59</span>
+            <strong class="stage-title" data-i18n="ls26_59Title">26–59 yrs • Jobs &amp; Household</strong>
+            <span class="stage-desc" data-i18n="ls26_59Desc">UPSC CSE (21–32+), SSC CGL, Atal Pension (18–40), Gruha Lakshmi &amp; Jyothi.</span>
+          </button>
+
+          <button type="button" class="stage-card" data-stage="60_plus">
+            <span class="stage-age">60+</span>
+            <strong class="stage-title" data-i18n="ls60Title">60+ yrs • Senior Citizens</strong>
+            <span class="stage-desc" data-i18n="ls60Desc">Sandhya Suraksha pension (65+), AB-ArK hospital care &amp; disability support.</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="how-it-works">
+        <h2 class="section-heading" data-i18n="howTitle">How SevaPath works</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="how1Title">Describe or select</h3>
+            <p data-i18n="how1Desc">Use plain words or quick filters. If details are missing, SevaPath asks a short follow-up instead of guessing.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="how2Title">Verify every rule</h3>
+            <p data-i18n="how2Desc">Inspect source links, fees, age cutoffs, and gaps before visiting a portal or citizen centre.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="how3Title">Save &amp; print</h3>
+            <p data-i18n="how3Desc">Build a session-only document checklist, print a clean copy, or start over with one click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: GUIDED INTAKE + RECOMMENDATIONS -->
+    <section id="view-intake" class="view-section hidden" aria-labelledby="intakeHeading">
+      <nav class="progress-bar-wrap" aria-label="Guided flow progress">
+        <ol class="progress-steps">
+          <li class="progress-step is-active" id="progStep1">
+            <span class="prog-circle">1</span>
+            <span class="prog-label" data-i18n="prog1">Situation</span>
+          </li>
+          <li class="progress-step" id="progStep2">
+            <span class="prog-circle">2</span>
+            <span class="prog-label" data-i18n="prog2">Clarify</span>
+          </li>
+          <li class="progress-step" id="progStep3">
+            <span class="prog-circle">3</span>
+            <span class="prog-label" data-i18n="prog3">Guidance &amp; Checklist</span>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="intake-layout">
+        <div class="intake-panel card">
+          <div class="panel-header-row">
+            <div>
+              <h1 id="intakeHeading" class="page-title" data-i18n="intakeTitle">Tell us about your situation</h1>
+              <p class="muted-text" data-i18n="intakeSubtitle">
+                Write naturally, select an age group or area below, or combine both. Never enter Aadhaar numbers, PAN, or bank details.
+              </p>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" id="resetIntakeBtn" data-i18n="btnStartOver">Start over</button>
+          </div>
+
+          <form id="intakeForm" novalidate>
+            <div class="form-group">
+              <label for="situationQuery" class="field-label" data-i18n="queryLabel">
+                Describe who needs help and what you are looking for
+              </label>
+              <textarea
+                id="situationQuery"
+                rows="3"
+                class="text-input"
+                placeholder="Example: I am 22 looking for central defence jobs like CDS, or my baby needs polio drops."
+                data-i18n-placeholder="queryPlaceholder"
+              ></textarea>
+              <div class="example-prompts" aria-label="Sample situations">
+                <span class="example-caption" data-i18n="tryExample">Try an example:</span>
+                <button type="button" class="chip-btn sample-prompt" data-sample="child">0–5 yr Polio &amp; Sukanya</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="teen">Age 18 Driving Licence &amp; PAN</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="jobs">Age 22 CDS &amp; UPSC/SSC Jobs</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="senior">68-yr Senior Pension &amp; Health</button>
+                <button type="button" class="chip-btn sample-prompt" data-sample="vague">Unclear (“I need help”)</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="field-label" id="quickSelectLabel" data-i18n="quickSelectLabel">Focus areas (optional)</span>
+              <div class="quick-grid" role="group" aria-labelledby="quickSelectLabel" id="quickSituationGroup"></div>
+            </div>
+
+            <div class="context-grid">
+              <div class="form-group">
+                <label for="profileAge" class="field-label" data-i18n="ageLabel">Age bracket</label>
+                <select id="profileAge" class="select-input">
+                  <option value="" data-i18n="optAny">Unsure / Any</option>
+                  <option value="0_5" data-i18n="age0_5">0 – 5 years (Early childhood)</option>
+                  <option value="6_17" data-i18n="age6_17">6 – 17 years (School / Teen)</option>
+                  <option value="18_25" data-i18n="age18_25">18 – 25 years (Young adult)</option>
+                  <option value="26_59" data-i18n="age26_59">26 – 59 years (Working age)</option>
+                  <option value="60_64" data-i18n="age60Plus">60 – 64 years</option>
+                  <option value="65_plus" data-i18n="age65Plus">65 years or older</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="profileRole" class="field-label" data-i18n="roleLabel">Who needs support?</label>
+                <select id="profileRole" class="select-input">
+                  <option value="" data-i18n="optAny">Unsure / Any</option>
+                  <option value="parent_child" data-i18n="roleParent">Parent / Young child (0–5 yrs)</option>
+                  <option value="student" data-i18n="roleStudent">Student (School / College)</option>
+                  <option value="job_seeker" data-i18n="roleJobSeeker">Job seeker / Exam aspirant</option>
+                  <option value="woman_head" data-i18n="roleWomanHead">Woman head of household</option>
+                  <option value="senior" data-i18n="roleSenior">Senior citizen</option>
+                  <option value="person_with_disability" data-i18n="roleDisability">Person with disability</option>
+                  <option value="tenant" data-i18n="roleTenant">Homeowner / Tenant (utilities)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="profileHousehold" class="field-label" data-i18n="householdLabel">Ration / household context</label>
+                <select id="profileHousehold" class="select-input">
+                  <option value="" data-i18n="optAny">Unsure / Any</option>
+                  <option value="bpl_aay" data-i18n="hhBpl">BPL / Antyodaya (AAY) card</option>
+                  <option value="apl" data-i18n="hhApl">APL ration card</option>
+                  <option value="low_income" data-i18n="hhLow">Low income (no card yet)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="privacy-inline-note" role="note">
+              <strong data-i18n="privacyTitle">Privacy boundary:</strong>
+              <span data-i18n="privacyDesc">Do not enter Aadhaar numbers, bank accounts, PAN, or passwords. Sensitive numbers are redacted automatically and never stored.</span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submitIntakeBtn">
+                <span data-i18n="btnGetGuidance">Find matching services</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div id="intakeResultsArea" class="results-area" aria-live="polite">
+          <div class="empty-placeholder card">
+            <h2 class="card-title" data-i18n="resultsPlaceholderTitle">Guidance appears here</h2>
+            <p class="muted-text" data-i18n="resultsPlaceholderDesc">
+              Enter a situation on the left or try one of the sample prompts to see cited Central &amp; Karnataka services with eligibility reasoning.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SERVICE DETAIL -->
+    <section id="view-detail" class="view-section hidden" aria-labelledby="detailTitle">
+      <div id="detailContent"></div>
+    </section>
+
+    <!-- VIEW 4: SERVICE DIRECTORY -->
+    <section id="view-directory" class="view-section hidden" aria-labelledby="directoryTitle">
+      <div class="directory-header card">
+        <div class="panel-header-row">
+          <div>
+            <h1 id="directoryTitle" class="page-title" data-i18n="dirTitle">Service Directory</h1>
+            <p class="muted-text" data-i18n="dirSubtitle">
+              Browse and filter verified Central India &amp; Karnataka services by age stage, category, or verification status.
+            </p>
+          </div>
+          <span class="scope-tag" id="directoryCountTag">20 services</span>
+        </div>
+
+        <div class="directory-filters">
+          <div class="search-input-wrap">
+            <label for="directorySearch" class="sr-only" data-i18n="dirSearchLabel">Search services</label>
+            <input
+              type="search"
+              id="directorySearch"
+              class="text-input"
+              placeholder="Search by scheme, ID, exam, or age (e.g., polio, driving, cds, upsc, pension)..."
+              data-i18n-placeholder="dirSearchPlaceholder"
+            />
+          </div>
+          <div class="filter-row-3">
+            <label for="directoryStage" class="sr-only">Age stage</label>
+            <select id="directoryStage" class="select-input">
+              <option value="all" data-i18n="stageAll">All age stages</option>
+              <option value="0_5" data-i18n="stage0_5">0–5 yrs (Early Childhood)</option>
+              <option value="6_17" data-i18n="stage6_17">6–17 yrs (School &amp; Teen)</option>
+              <option value="18_25" data-i18n="stage18_25">18–25 yrs (Young Adult)</option>
+              <option value="26_59" data-i18n="stage26_59">26–59 yrs (Working Age)</option>
+              <option value="60_plus" data-i18n="stage60_plus">60+ yrs (Senior)</option>
+            </select>
+
+            <label for="directoryCategory" class="sr-only">Category</label>
+            <select id="directoryCategory" class="select-input">
+              <option value="all" data-i18n="catAll">All categories</option>
+              <option value="early_childhood" data-i18n="catEarly">Early Childhood &amp; Child Savings</option>
+              <option value="civic_documents" data-i18n="catDocs">Civic IDs &amp; Certificates</option>
+              <option value="youth_employment" data-i18n="catYouth">Jobs, Youth &amp; Competitive Exams</option>
+              <option value="education" data-i18n="catEducation">Education &amp; Scholarships</option>
+              <option value="women_family" data-i18n="catWomen">Women &amp; Family</option>
+              <option value="senior_pension" data-i18n="catSenior">Pensions &amp; Retirement</option>
+              <option value="healthcare" data-i18n="catHealth">Healthcare</option>
+              <option value="utilities" data-i18n="catUtilities">Electricity &amp; Utilities</option>
+              <option value="food_security" data-i18n="catFood">Food Security &amp; Ration Card</option>
+              <option value="disability" data-i18n="catDisability">Disability Support</option>
+            </select>
+
+            <label for="directoryVerification" class="sr-only">Verification status</label>
+            <select id="directoryVerification" class="select-input">
+              <option value="all" data-i18n="verAll">All verification statuses</option>
+              <option value="verified" data-i18n="verVerified">Verified</option>
+              <option value="partially_verified" data-i18n="verPartial">Partially Verified</option>
+              <option value="needs_verification" data-i18n="verNeeds">Needs Verification</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="directoryGrid" class="directory-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- VIEW 5: SESSION CHECKLIST -->
+    <section id="view-checklist" class="view-section hidden" aria-labelledby="checklistTitle">
+      <div class="checklist-header card no-print">
+        <div class="panel-header-row">
+          <div>
+            <h1 id="checklistTitle" class="page-title" data-i18n="chkTitle">Session Checklist</h1>
+            <p class="muted-text" data-i18n="chkSubtitle">
+              Stored only in this browser session (no login required). Print a clean copy or clear everything anytime.
+            </p>
+          </div>
+          <div class="checklist-actions">
+            <button type="button" class="btn btn-primary" id="printChecklistBtn" data-i18n="btnPrint">Print checklist</button>
+            <button type="button" class="btn btn-secondary" id="clearChecklistBtn" data-i18n="btnStartOver">Start over</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="checklistBody"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <strong>SevaPath</strong> — <span data-i18n="footerTag">Independent civic navigation assistant. Not affiliated with any government agency.</span>
+      </div>
+      <div class="footer-meta">
+        <span id="footerModeBadge">Mode: Deterministic Demo</span>
+        <span>•</span>
+        <span data-i18n="footerPrivacy">Session-only data • No personal identifiers stored</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2429 @@
+{
+  "datasetNotice": {
+    "isDemoData": true,
+    "lastUpdated": "2026-12-04",
+    "note": "Demo pilot dataset for Karnataka, India. Verify live portals, deadlines, and current circulars on official government websites before submitting applications."
+  },
+  "services": [
+    {
+      "id": "gruha-lakshmi",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "women_family",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Gruha Lakshmi Monthly Assistance",
+        "kn": "ಗೃಹ ಲಕ್ಷ್ಮಿ ಮಾಸಿಕ ಸಹಾಯಧನ",
+        "hi": "गृह लक्ष्मी मासिक सहायता योजना"
+      },
+      "summary": {
+        "en": "Monthly financial assistance of ₹2,000 for the woman head of eligible households listed on a Karnataka ration card.",
+        "kn": "ಕರ್ನಾಟಕ ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥೆಯಾಗಿರುವ ಅರ್ಹ ಮಹಿಳೆಯರಿಗೆ ತಿಂಗಳಿಗೆ ₹2,000 ಆರ್ಥಿಕ ನೆರವು.",
+        "hi": "कर्नाटक राशन कार्ड में परिवार की महिला मुखिया के रूप में दर्ज पात्र महिलाओं को ₹2,000 प्रति माह वित्तीय सहायता।"
+      },
+      "benefitHighlight": {
+        "en": "₹2,000 per month via Direct Benefit Transfer (DBT)",
+        "kn": "ನೇರ ನಗದು ವರ್ಗಾವಣೆ (DBT) ಮೂಲಕ ತಿಂಗಳಿಗೆ ₹2,000",
+        "hi": "डायरेक्ट बेनिफिट ट्रांसफर (DBT) द्वारा ₹2,000 प्रति माह"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "gl-1",
+          "claim": {
+            "en": "Applicant must be a woman residing in Karnataka and listed as the head of the family on an Antyodaya, BPL, or APL ration card (one woman per household).",
+            "kn": "ಅರ್ಜಿದಾರರು ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು ಅಂತ್ಯೋದಯ, ಬಿಪಿಎಲ್ ಅಥವಾ ಎಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ದಾಖಲಾಗಿರಬೇಕು (ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ಒಬ್ಬ ಮಹಿಳೆ).",
+            "hi": "आवेदक कर्नाटक की निवासी महिला होनी चाहिए और अंत्योदय, बीपीएल या एपीएल राशन कार्ड में परिवार की मुखिया के रूप में दर्ज होनी चाहिए (प्रति परिवार एक महिला)।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu Guarantee Schemes Portal — Gruha Lakshmi",
+            "organization": "Department of Women and Child Development, Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "gl-2",
+          "claim": {
+            "en": "Women who are government employees, or whose household/spouse pays Income Tax or files GST returns, are excluded.",
+            "kn": "ಸರ್ಕಾರಿ ನೌಕರರಾಗಿರುವ ಮಹಿಳೆಯರು ಅಥವಾ ಕುಟುಂಬದ ಸದಸ್ಯರು/ಪತಿ ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿಸುವ ಅಥವಾ ಜಿಎಸ್‌ಟಿ (GST) ಪಾವತಿಸುವ ಕುಟುಂಬಗಳು ಅರ್ಹರಲ್ಲ.",
+            "hi": "सरकारी कर्मचारी महिलाएं, या जिनके परिवार/पति आयकर (Income Tax) या जीएसटी (GST) रिटर्न भरते हैं, वे पात्र नहीं हैं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Gruha Lakshmi Scheme Guidelines",
+            "organization": "Department of Women and Child Development, Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "gl-doc-1",
+          "name": {
+            "en": "Karnataka Ration Card (AAY / BPL / APL)",
+            "kn": "ಕರ್ನಾಟಕ ಪಡಿತರ ಚೀಟಿ (AAY / BPL / APL)",
+            "hi": "कर्नाटक राशन कार्ड (AAY / BPL / APL)"
+          },
+          "notes": {
+            "en": "Must display the applicant's name as head of the household.",
+            "kn": "ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ಅರ್ಜಿದಾರರ ಹೆಸರು ಇರಬೇಕು.",
+            "hi": "आवेदक का नाम परिवार की मुखिया के रूप में दर्ज होना चाहिए।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi Checklist",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "gl-doc-2",
+          "name": {
+            "en": "Aadhaar Card of Applicant (and Spouse, if applicable)",
+            "kn": "ಅರ್ಜಿದಾರರ ಆಧಾರ್ ಕಾರ್ಡ್ (ಮತ್ತು ಪತಿಯ ಆಧಾರ್, ಅನ್ವಯವಾದಲ್ಲಿ)",
+            "hi": "आवेदक का आधार कार्ड (और पति का आधार, यदि लागू हो)"
+          },
+          "notes": {
+            "en": "Used at the official portal/centre for e-KYC. Do not enter your Aadhaar number into SevaPath.",
+            "kn": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಅಥವಾ ಕೇಂದ್ರದಲ್ಲಿ e-KYC ಗಾಗಿ ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಸೇವಾಪಥ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಬೇಡಿ.",
+            "hi": "अधिकृत पोर्टल/केंद्र पर ई-केवाईसी के लिए। सेवापथ में आधार नंबर न डालें।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi Checklist",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "gl-doc-3",
+          "name": {
+            "en": "Aadhaar-seeded Bank Account Passbook & Active Mobile Number",
+            "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ ಪಾಸ್‌ಬುಕ್ ಮತ್ತು ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+            "hi": "आधार-सीडेड बैंक पासबुक व सक्रिय मोबाइल नंबर"
+          },
+          "notes": {
+            "en": "Bank account should be NPCI/Aadhaar-mapped to receive DBT transfers.",
+            "kn": "DBT ಹಣ ಪಡೆಯಲು ಬ್ಯಾಂಕ್ ಖಾತೆ ಆಧಾರ್/NPCI ಲಿಂಕ್ ಆಗಿರಬೇಕು.",
+            "hi": "DBT भुगतान प्राप्त करने के लिए बैंक खाता आधार/NPCI से लिंक होना चाहिए।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi DBT Note",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Free at Grama One, Karnataka One, Bangalore One, and Bapuji Seva Kendra centres (verify any local receipt rules on-site).",
+          "kn": "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಮತ್ತು ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರಗಳಲ್ಲಿ ಉಚಿತ.",
+          "hi": "ग्राम वन, कर्नाटक वन, बेंगलुरु वन और बापूजी सेवा केंद्रों पर निःशुल्क।"
+        },
+        "verificationStatus": "partially_verified",
+        "source": {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhuservices.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Needs verification — check Seva Sindhu for current intake slot schedules or status updates.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿದೆ — ಪ್ರಸ್ತುತ ಅರ್ಜಿ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಸ್ಥಿತಿಗಾಗಿ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ ನೋಡಿ.",
+          "hi": "सत्यापन आवश्यक — वर्तमान पंजीकरण स्लॉट व स्थिति के लिए सेवा सिंधु पोर्टल देखें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhuservices.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Confirm that your Karnataka Ration Card lists the eligible woman as head of household and that your bank account is Aadhaar-seeded.",
+            "kn": "ನಿಮ್ಮ ಕರ್ನಾಟಕ ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಮಹಿಳೆಯ ಹೆಸರು ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥೆಯಾಗಿರುವುದನ್ನು ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "सुनिश्चित करें कि राशन कार्ड में महिला परिवार की मुखिया है और बैंक खाता आधार-लिंक्ड है।"
+          },
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Apply online via the official Seva Sindhu Guarantee Services portal using mobile OTP, or visit your nearest Grama One / Karnataka One / Bangalore One / Bapuji Seva Kendra.",
+            "kn": "ಮೊಬೈಲ್ OTP ಬಳಸಿ ಅಧಿಕೃತ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ ಮೂಲಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ, ಅಥವಾ ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್ / ಕರ್ನಾಟಕ ಒನ್ / ಬೆಂಗಳೂರು ಒನ್ / ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+            "hi": "मोबाइल OTP से आधिकारिक सेवा सिंधु पोर्टल पर ऑनलाइन आवेदन करें या नजदीकी ग्राम वन / कर्नाटक वन केंद्र जाएं।"
+          },
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "Save your acknowledgement receipt and track approval or DBT payment status on Seva Sindhu.",
+            "kn": "ಅರ್ಜಿ ಸ್ವೀಕೃತಿ ರಸೀದಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "पावती रसीद सुरक्षित रखें और सेवा सिंधु पर स्थिति व DBT भुगतान ट्रैक करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu — Gruha Lakshmi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhuservices.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Check your ration card to verify who is listed as head of family, then open Seva Sindhu or visit a nearby Grama One / Karnataka One centre.",
+        "kn": "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಹೆಸರನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ ಅಥವಾ ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್ / ಕರ್ನಾಟಕ ಒನ್ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "अपने राशन कार्ड में परिवार की मुखिया की जांच करें, फिर सेवा सिंधु खोलें या नजदीकी ग्राम वन केंद्र जाएं।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Seva Sindhu Guarantee Services Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಗ್ಯಾರಂಟಿ ಸೇವೆಗಳ ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु गारंटी सेवा पोर्टल"
+          },
+          "url": "https://sevasindhuservices.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": true
+        },
+        {
+          "label": {
+            "en": "Ahara Portal (Verify Ration Card Details)",
+            "kn": "ಆಹಾರ ಪೋರ್ಟಲ್ (ಪಡಿತರ ಚೀಟಿ ವಿವರ ಪರಿಶೀಲನೆ)",
+            "hi": "आहार पोर्टल (राशन कार्ड जांच)"
+          },
+          "url": "https://ahara.karnataka.gov.in",
+          "organization": "Dept. of Food, Civil Supplies & Consumer Affairs",
+          "isPrimary": false
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Current registration slot rules or ration card head-of-family change windows must be confirmed on Ahara / Seva Sindhu.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಪ್ರಸ್ತುತ ನೋಂದಣಿ ನಿಯಮಗಳು ಅಥವಾ ಪಡಿತರ ಚೀಟಿ ಮುಖ್ಯಸ್ಥರ ಬದಲಾವಣೆ ಅವಕಾಶವನ್ನು ಆಹಾರ / ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "सत्यापन आवश्यक: राशन कार्ड मुखिया अपडेट और वर्तमान पंजीकरण स्लॉट नियमों की पुष्टि आहार / सेवा सिंधु पोर्टल पर करें।"
+        }
+      ],
+      "prerequisiteServiceIds": [
+        "anna-bhagya-ahara"
+      ],
+      "matchingRules": {
+        "tags": [
+          "women",
+          "woman",
+          "mother",
+          "wife",
+          "homemaker",
+          "female",
+          "household",
+          "family",
+          "ration card",
+          "monthly support",
+          "financial help",
+          "gruha lakshmi",
+          "dbt"
+        ],
+        "targetGroups": [
+          "women_household_head",
+          "low_income",
+          "family"
+        ],
+        "genderHint": "women",
+        "ageMin": 18,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "shakti-bus-travel",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "women_family",
+      "verificationStatus": "verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Shakti Free Bus Travel Scheme",
+        "kn": "ಶಕ್ತಿ ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣ ಯೋಜನೆ",
+        "hi": "शक्ति निःशुल्क बस यात्रा योजना"
+      },
+      "summary": {
+        "en": "Zero-ticket free bus travel for women and transgender residents of Karnataka on non-luxury state road transport buses within Karnataka.",
+        "kn": "ಕರ್ನಾಟಕದ ಮಹಿಳೆಯರು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತ ನಿವಾಸಿಗಳಿಗೆ ರಾಜ್ಯ ಸಾರಿಗೆ ನಿಗಮಗಳ ಸಾಮಾನ್ಯ ಮತ್ತು ವೇಗದೂತ ಬಸ್‌ಗಳಲ್ಲಿ ರಾಜ್ಯದೊಳಗೆ ಉಚಿತ ಪ್ರಯಾಣ.",
+        "hi": "कर्नाटक की निवासी महिलाओं और ट्रांसजेंडर व्यक्तियों के लिए राज्य की गैर-लक्जरी सरकारी बसों में कर्नाटक के भीतर शून्य-टिकट मुफ्त यात्रा।"
+      },
+      "benefitHighlight": {
+        "en": "Free travel on KSRTC, BMTC, NWKRTC & KKRTC ordinary/express buses",
+        "kn": "KSRTC, BMTC, NWKRTC ಮತ್ತು KKRTC ಸಾಮಾನ್ಯ/ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಬಸ್‌ಗಳಲ್ಲಿ ಉಚಿತ ಪ್ರಯಾಣ",
+        "hi": "KSRTC, BMTC, NWKRTC व KKRTC की साधारण/एक्सप्रेस बसों में निःशुल्क यात्रा"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "sh-1",
+          "claim": {
+            "en": "Available to women (including girl students aged 6+) and transgender persons domiciled in Karnataka; no income limit applies.",
+            "kn": "ಕರ್ನಾಟಕದ ನಿವಾಸಿ ಮಹಿಳೆಯರು (6+ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿನಿಯರು ಸೇರಿ) ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೆ ಲಭ್ಯ; ಯಾವುದೇ ಆದಾಯ ಮಿತಿ ಇಲ್ಲ.",
+            "hi": "कर्नाटक की निवासी महिलाओं (6+ वर्ष की छात्राओं सहित) और ट्रांसजेंडर व्यक्तियों के लिए उपलब्ध; कोई आय सीमा नहीं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu — Shakti Scheme Guidelines",
+            "organization": "Transport Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "sh-2",
+          "claim": {
+            "en": "Valid only within Karnataka borders on ordinary and express non-AC/non-luxury state transport buses (KSRTC, BMTC, NWKRTC, KKRTC). Inter-state and AC/luxury services are excluded.",
+            "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಗಡಿಯೊಳಗೆ ಸಾಮಾನ್ಯ ಮತ್ತು ಎಕ್ಸ್‌ಪ್ರೆಸ್ ನಾನ್-ಎಸಿ ಬಸ್‌ಗಳಲ್ಲಿ (KSRTC, BMTC, NWKRTC, KKRTC) ಮಾತ್ರ ಮಾನ್ಯ. ಅಂತರರಾಜ್ಯ ಮತ್ತು ಎಸಿ/ಲಕ್ಸುರಿ ಬಸ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+            "hi": "केवल कर्नाटक राज्य की सीमा के भीतर साधारण व एक्सप्रेस नॉन-एसी बसों में मान्य। अंतरराज्यीय और एसी/लक्जरी बसें शामिल नहीं हैं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu — Shakti Scheme Guidelines",
+            "organization": "Transport Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "sh-doc-1",
+          "name": {
+            "en": "Valid Government Photo ID showing Karnataka address (e.g., Aadhaar, Voter ID, Driving License, or Shakti Smart Card)",
+            "kn": "ಕರ್ನಾಟಕ ವಿಳಾಸವಿರುವ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಫೋಟೋ ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್, ಮತದಾರರ ಚೀಟಿ, ಡಿಎಲ್ ಅಥವಾ ಶಕ್ತಿ ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್)",
+            "hi": "कर्नाटक पते वाला वैध सरकारी फोटो पहचान पत्र (आधार, वोटर आईडी, डीएल या शक्ति स्मार्ट कार्ड)"
+          },
+          "notes": {
+            "en": "Carry original physical ID or verified DigiLocker copy while boarding to receive a zero-value ticket.",
+            "kn": "ಬಸ್‌ನಲ್ಲಿ ಶೂನ್ಯ-ಮೌಲ್ಯದ ಟಿಕೆಟ್ ಪಡೆಯಲು ಮೂಲ ಗುರುತಿನ ಚೀಟಿ ಅಥವಾ ಡಿಜಿಲಾಕರ್ ಪ್ರತಿ ತೋರಿಸಿ.",
+            "hi": "यात्रा करते समय शून्य-मूल्य टिकट पाने के लिए मूल आईडी या डिजिलॉकर प्रति दिखाएं।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Karnataka State Road Transport / Seva Sindhu Travel Advisory",
+            "organization": "Transport Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Zero-fare ticket (no ticket fee for eligible travel within Karnataka).",
+          "kn": "ಶೂನ್ಯ ದರದ ಟಿಕೆಟ್ (ರಾಜ್ಯದೊಳಗಿನ ಅರ್ಹ ಪ್ರಯಾಣಕ್ಕೆ ಶುಲ್ಕವಿಲ್ಲ).",
+          "hi": "शून्य किराया टिकट (कर्नाटक के भीतर पात्र यात्रा निःशुल्क)।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Transport Department Circular via Seva Sindhu",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Ongoing service — no annual deadline to use valid Karnataka ID for zero-ticket boarding; smart card rollout details should be checked on Seva Sindhu.",
+          "kn": "ನಿರಂತರ ಸೇವೆ — ಶೂನ್ಯ-ಟಿಕೆಟ್ ಪ್ರಯಾಣಕ್ಕೆ ವಾರ್ಷಿಕ ಕೊನೆಯ ದಿನಾಂಕವಿಲ್ಲ; ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಮಾಹಿತಿಗಾಗಿ ಸೇವಾ ಸಿಂಧು ಪರಿಶೀಲಿಸಿ.",
+          "hi": "निरंतर सेवा — वैध कर्नाटक आईडी से यात्रा के लिए कोई वार्षिक अंतिम तिथि नहीं।"
+        },
+        "verificationStatus": "partially_verified",
+        "source": {
+          "title": "Seva Sindhu Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Keep a valid government-issued photo ID with a Karnataka residential address ready before boarding.",
+            "kn": "ಬಸ್ ಹತ್ತುವ ಮೊದಲು ಕರ್ನಾಟಕದ ವಿಳಾಸವಿರುವ ಮಾನ್ಯ ಸರ್ಕಾರಿ ಫೋಟೋ ಗುರುತಿನ ಚೀಟಿಯನ್ನು ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+            "hi": "बस में चढ़ने से पहले कर्नाटक पते वाला वैध सरकारी फोटो आईडी साथ रखें।"
+          },
+          "source": {
+            "title": "Seva Sindhu — Shakti",
+            "organization": "Transport Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Board an eligible KSRTC, BMTC, NWKRTC, or KKRTC ordinary/express non-luxury bus and present your ID to the conductor for a zero-fare Shakti ticket.",
+            "kn": "ಅರ್ಹ KSRTC, BMTC, NWKRTC ಅಥವಾ KKRTC ಸಾಮಾನ್ಯ/ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಬಸ್ ಹತ್ತಿ ಕಂಡಕ್ಟರ್‌ಗೆ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಿ ಶೂನ್ಯ ದರದ ಟಿಕೆಟ್ ಪಡೆಯಿರಿ.",
+            "hi": "पात्र KSRTC, BMTC, NWKRTC या KKRTC नॉन-लक्जरी बस में कंडक्टर को आईडी दिखाकर शून्य-किराया शक्ति टिकट प्राप्त करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu — Shakti",
+            "organization": "Transport Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Ensure your photo ID reflects a Karnataka address, or check Seva Sindhu if you wish to check Shakti Smart Card availability.",
+        "kn": "ನಿಮ್ಮ ಫೋಟೋ ಗುರುತಿನ ಚೀಟಿಯಲ್ಲಿ ಕರ್ನಾಟಕ ವಿಳಾಸ ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಅಥವಾ ಶಕ್ತಿ ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಮಾಹಿತಿಗಾಗಿ ಸೇವಾ ಸಿಂಧು ನೋಡಿ.",
+        "hi": "सुनिश्चित करें कि आपके फोटो आईडी पर कर्नाटक का पता है, या स्मार्ट कार्ड अपडेट के लिए सेवा सिंधु देखें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Seva Sindhu Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु पोर्टल"
+          },
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Check whether your specific route is an inter-state or AC/luxury service, as those are excluded.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ನಿಮ್ಮ ಮಾರ್ಗವು ಅಂತರರಾಜ್ಯ ಅಥವಾ ಎಸಿ/ಲಕ್ಸುರಿ ಸೇವೆಯೇ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸಿ, ಏಕೆಂದರೆ ಅವುಗಳಿಗೆ ಈ ಯೋಜನೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+          "hi": "सत्यापन आवश्यक: जांचें कि आपका रूट अंतरराज्यीय या एसी/लक्जरी सेवा तो नहीं है, क्योंकि वे इसमें शामिल नहीं हैं।"
+        }
+      ],
+      "prerequisiteServiceIds": [],
+      "matchingRules": {
+        "tags": [
+          "bus",
+          "travel",
+          "commute",
+          "transport",
+          "women",
+          "woman",
+          "girl",
+          "student",
+          "transgender",
+          "shakti",
+          "ksrtc",
+          "bmtc"
+        ],
+        "targetGroups": [
+          "women_all",
+          "student",
+          "transgender"
+        ],
+        "genderHint": "women",
+        "ageMin": 6,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "6_17",
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "sandhya-suraksha",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "senior_pension",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Sandhya Suraksha Senior Citizen Pension",
+        "kn": "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಹಿರಿಯ ನಾಗರಿಕರ ಪಿಂಚಣಿ ಯೋಜನೆ",
+        "hi": "संध्या सुरक्षा वरिष्ठ नागरिक पेंशन"
+      },
+      "summary": {
+        "en": "Monthly social security pension for economically vulnerable senior citizens aged 65+ in Karnataka.",
+        "kn": "ಕರ್ನಾಟಕದ 65 ವರ್ಷ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ವಯಸ್ಸಿನ ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾಸಿಕ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಪಿಂಚಣಿ.",
+        "hi": "कर्नाटक में 65 वर्ष और उससे अधिक आयु के आर्थिक रूप से कमजोर वरिष्ठ नागरिकों के लिए मासिक सामाजिक सुरक्षा पेंशन।"
+      },
+      "benefitHighlight": {
+        "en": "Monthly pension (typically ₹1,200/month — confirm current rate at Nadakacheri) via DBT",
+        "kn": "DBT ಮೂಲಕ ಮಾಸಿಕ ಪಿಂಚಣಿ (ಪ್ರಸ್ತುತ ದರವನ್ನು ನಾಡಕಚೇರಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ)",
+        "hi": "DBT द्वारा मासिक पेंशन (वर्तमान दर की पुष्टि नाडकचेरी पर करें)"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "ss-1",
+          "claim": {
+            "en": "Applicant must be 65 years of age or older and a permanent resident of Karnataka.",
+            "kn": "ಅರ್ಜಿದಾರರು 65 ವರ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ವಯಸ್ಸಿನವರಾಗಿರಬೇಕು ಮತ್ತು ಕರ್ನಾಟಕದ ಶಾಶ್ವತ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
+            "hi": "आवेदक की आयु 65 वर्ष या अधिक होनी चाहिए और वह कर्नाटक का स्थायी निवासी होना चाहिए।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Sandhya Suraksha Yojane — Social Security Pensions",
+            "organization": "Directorate of Social Security and Pensions, Revenue Dept., Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ss-2",
+          "claim": {
+            "en": "Targeted at economically weaker senior citizens (including small/marginal farmers, agricultural workers, weavers, fishermen, and unorganized workers) meeting prescribed low-income and deposit limits (Needs verification for current district/state threshold).",
+            "kn": "ಸಣ್ಣ/ಅತಿ ಸಣ್ಣ ರೈತರು, ಕೃಷಿ ಕಾರ್ಮಿಕರು, ನೇಕಾರರು, ಮೀನುಗಾರರು ಮತ್ತು ಅಸಂಘಟಿತ ವಲಯದ ಕಾರ್ಮಿಕರು ಸೇರಿದಂತೆ ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ (ಪ್ರಸ್ತುತ ಆದಾಯ ಮತ್ತು ಠೇವಣಿ ಮಿತಿಗಳ ಪರಿಶೀಲನೆ ಅಗತ್ಯ).",
+            "hi": "छोटे किसान, कृषि श्रमिक, बुनकर, मछुआरे व असंगठित क्षेत्र के कमजोर वरिष्ठ नागरिकों हेतु निर्धारित कम आय व जमा सीमा के साथ (वर्तमान सीमा नाडकचेरी पर सत्यापित करें)।"
+          },
+          "verificationStatus": "needs_verification",
+          "source": {
+            "title": "Directorate of Social Security and Pensions — Seva Sindhu / Nadakacheri",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          },
+          "officialChannelNote": "Confirm exact current annual income ceiling and bank deposit cap at your Taluk Nadakacheri or Revenue Inspector office."
+        }
+      ],
+      "documents": [
+        {
+          "id": "ss-doc-1",
+          "name": {
+            "en": "Age Proof (Birth Certificate, Voter ID, School Record, or Medical Age Certificate)",
+            "kn": "ವಯಸ್ಸಿನ ದೃಢೀಕರಣ (ಜನನ ಪ್ರಮಾಣಪತ್ರ, ಮತದಾರರ ಚೀಟಿ, ಶಾಲಾ ದಾಖಲೆ ಅಥವಾ ವೈದ್ಯಕೀಯ ವಯಸ್ಸಿನ ಪ್ರಮಾಣಪತ್ರ)",
+            "hi": "आयु प्रमाण (जन्म प्रमाणपत्र, वोटर आईडी, स्कूल रिकॉर्ड या मेडिकल प्रमाणपत्र)"
+          },
+          "notes": {
+            "en": "Must confirm age 65 years or above.",
+            "kn": "65 ವರ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಮೇಲ್ಪಟ್ಟ ವಯಸ್ಸನ್ನು ದೃಢಪಡಿಸಬೇಕು.",
+            "hi": "65 वर्ष या अधिक आयु प्रमाणित होनी चाहिए।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Pension Document List",
+            "organization": "Atalji Janasnehi Kendra, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ss-doc-2",
+          "name": {
+            "en": "Income Certificate & Karnataka Residence Proof",
+            "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ನಿವಾಸ ದೃಢೀಕರಣ",
+            "hi": "आय प्रमाणपत्र व कर्नाटक निवास प्रमाण"
+          },
+          "notes": {
+            "en": "Revenue-issued income certificate (RD number) or BPL Ration Card as directed by Nadakacheri.",
+            "kn": "ಕಂದಾಯ ಇಲಾಖೆಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ) ಅಥವಾ ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ.",
+            "hi": "नाडकचेरी द्वारा जारी RD नंबर वाला आय प्रमाणपत्र या BPL राशन कार्ड।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Pension Document List",
+            "organization": "Atalji Janasnehi Kendra, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ss-doc-3",
+          "name": {
+            "en": "Aadhaar Card & Aadhaar-linked Bank Passbook",
+            "kn": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "hi": "आधार कार्ड व आधार-लिंक्ड बैंक पासबुक"
+          },
+          "notes": {
+            "en": "Used at the official centre/portal for DBT setup.",
+            "kn": "DBT ಪಿಂಚಣಿ ಪಡೆಯಲು ಅಧಿಕೃತ ಕೇಂದ್ರದಲ್ಲಿ ಸಲ್ಲಿಸಬೇಕು.",
+            "hi": "DBT पेंशन सेटअप के लिए आधिकारिक केंद्र पर प्रस्तुत करें।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu Social Security Pensions",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Needs verification — nominal citizen centre user charges may apply at Nadakacheri / Grama One.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳಲ್ಲಿ ನಾಮಮಾತ್ರ ಸೇವಾ ಶುಲ್ಕ ಅನ್ವಯಿಸಬಹುದು.",
+          "hi": "सत्यापन आवश्यक — नाडकचेरी / ग्राम वन केंद्र पर मामूली सेवा शुल्क लागू हो सकता है।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "Atalji Janasnehi Kendra (Nadakacheri)",
+          "organization": "Revenue Department, Government of Karnataka",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Rolling / open throughout the year via Nadakacheri and Seva Sindhu.",
+          "kn": "ವರ್ಷಪೂರ್ತಿ ನಾಡಕಚೇರಿ ಮತ್ತು ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+          "hi": "वर्ष भर आवेदन खुला है।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Directorate of Social Security and Pensions",
+          "organization": "Government of Karnataka",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Gather age proof (65+), Karnataka residence proof, and an updated Income Certificate (obtainable via Nadakacheri if needed).",
+            "kn": "ವಯಸ್ಸಿನ ದೃಢೀಕರಣ (65+), ಕರ್ನಾಟಕ ನಿವಾಸ ಪುರಾವೆ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಸಂಗ್ರಹಿಸಿ.",
+            "hi": "65+ आयु प्रमाण, निवास प्रमाण और अद्यतन आय प्रमाणपत्र एकत्र करें।"
+          },
+          "source": {
+            "title": "Nadakacheri Pension Services",
+            "organization": "Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Submit the Sandhya Suraksha application online on Seva Sindhu or in person at your nearest Nadakacheri (Atalji Janasnehi Kendra) / Grama One centre.",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಮೂಲಕ ಅಥವಾ ಹತ್ತಿರದ ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+            "hi": "सेवा सिंधु पर ऑनलाइन या नजदीकी नाडकचेरी / ग्राम वन केंद्र में संध्या सुरक्षा आवेदन जमा करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "Track field verification by the Revenue Inspector / Tahsildar using your acknowledgement number.",
+            "kn": "ನಿಮ್ಮ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ಬಳಸಿ ಕಂದಾಯ ನಿರೀಕ್ಷಕರು / ತಹಶೀಲ್ದಾರ್ ಪರಿಶೀಲನೆಯ ಸ್ಥಿತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.",
+            "hi": "पावती संख्या से राजस्व निरीक्षक / तहसीलदार सत्यापन की स्थिति ट्रैक करें।"
+          },
+          "source": {
+            "title": "Nadakacheri Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Verify that the senior citizen has a valid age proof (65+) and an Income Certificate, then visit the nearest Nadakacheri or apply on Seva Sindhu.",
+        "kn": "ಹಿರಿಯ ನಾಗರಿಕರ ಬಳಿ 65+ ವಯಸ್ಸಿನ ದೃಢೀಕರಣ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಂಡು ಹತ್ತಿರದ ನಾಡಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "hi": "65+ आयु प्रमाण और आय प्रमाणपत्र तैयार कर नजदीकी नाडकचेरी या सेवा सिंधु पर आवेदन करें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Nadakacheri (Atalji Janasnehi Kendra)",
+            "kn": "ನಾಡಕಚೇರಿ (ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ)",
+            "hi": "नाडकचेरी (अटलजी जनस्नेही केंद्र)"
+          },
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "organization": "Revenue Department, Government of Karnataka",
+          "isPrimary": true
+        },
+        {
+          "label": {
+            "en": "Seva Sindhu Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु पोर्टल"
+          },
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": false
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Exact current monthly pension amount and updated annual income/asset ceilings should be confirmed at Nadakacheri before applying.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಪ್ರಸ್ತುತ ಮಾಸಿಕ ಪಿಂಚಣಿ ಮೊತ್ತ ಮತ್ತು ವಾರ್ಷಿಕ ಆದಾಯ/ಆಸ್ತಿ ಮಿತಿಗಳನ್ನು ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ನಾಡಕಚೇರಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "सत्यापन आवश्यक: वर्तमान मासिक पेंशन राशि और आय/बैंक जमा सीमा की पुष्टि आवेदन से पहले नाडकचेरी पर करें।"
+        }
+      ],
+      "prerequisiteServiceIds": [
+        "nadakacheri-certificates"
+      ],
+      "matchingRules": {
+        "tags": [
+          "senior",
+          "elderly",
+          "old age",
+          "pension",
+          "grandmother",
+          "grandfather",
+          "retired",
+          "65",
+          "sandhya suraksha",
+          "monthly pension"
+        ],
+        "targetGroups": [
+          "senior_citizen",
+          "low_income"
+        ],
+        "genderHint": "any",
+        "ageMin": 65,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "60_plus"
+      ]
+    },
+    {
+      "id": "ssp-scholarship",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "education",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Karnataka State Scholarship Portal (SSP)",
+        "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP)",
+        "hi": "कर्नाटक राज्य छात्रवृत्ति पोर्टल (SSP)"
+      },
+      "summary": {
+        "en": "Unified state scholarship portal for Pre-Matric (Classes 1–10) and Post-Matric (Class 11, ITI, Diploma, UG, PG, PhD) students from eligible Karnataka categories.",
+        "kn": "ಕರ್ನಾಟಕದ ಅರ್ಹ ವರ್ಗಗಳ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ (1–10ನೇ ತರಗತಿ) ಮತ್ತು ಮೆಟ್ರಿಕ್ ನಂತರದ (ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಸ್ನಾತಕೋತ್ತರ) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಏಕೀಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್.",
+        "hi": "कर्नाटक के पात्र वर्गों के प्री-मैट्रिक (कक्षा 1–10) और पोस्ट-मैट्रिक (11वीं, ITI, डिप्लोमा, स्नातक, पीजी) छात्रों के लिए एकीकृत छात्रवृत्ति पोर्टल।"
+      },
+      "benefitHighlight": {
+        "en": "Tuition fee reimbursement and/or maintenance allowance across welfare departments via DBT",
+        "kn": "ವಿವಿಧ ಕಲ್ಯಾಣ ಇಲಾಖೆಗಳ ಮೂಲಕ DBT ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ / ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "hi": "विभिन्न कल्याण विभागों द्वारा DBT से ट्यूशन शुल्क प्रतिपूर्ति व भत्ता"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "ssp-1",
+          "claim": {
+            "en": "Student must be domiciled in Karnataka and enrolled in a recognized school, college, ITI, diploma, or university programme.",
+            "kn": "ವಿದ್ಯಾರ್ಥಿಗಳು ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆ, ಕಾಲೇಜು, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+            "hi": "छात्र कर्नाटक का निवासी होना चाहिए और मान्यता प्राप्त स्कूल, कॉलेज, ITI, डिप्लोमा या विश्वविद्यालय में अध्ययनरत होना चाहिए।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Karnataka State Scholarship Portal (SSP)",
+            "organization": "Centre for e-Governance, Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ssp-2",
+          "claim": {
+            "en": "Specific schemes target SC, ST, OBC, Minority, and eligible EWS/special categories with department-specific family income caps (commonly ₹1 Lakh to ₹2.5 Lakh/year; verify your specific department scheme on SSP).",
+            "kn": "SC, ST, OBC, ಅಲ್ಪಸಂಖ್ಯಾತ ಮತ್ತು ಅರ್ಹ EWS ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಇಲಾಖಾವಾರು ಆದಾಯ ಮಿತಿಗಳು ಅನ್ವಯಿಸುತ್ತವೆ (ಸಾಮಾನ್ಯವಾಗಿ ₹1 ಲಕ್ಷದಿಂದ ₹2.5 ಲಕ್ಷ; SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ).",
+            "hi": "SC, ST, OBC, अल्पसंख्यक व पात्र EWS योजनाओं के लिए विभागीय वार्षिक आय सीमा (आमतौर पर ₹1 से ₹2.5 लाख) लागू होती है।"
+          },
+          "verificationStatus": "partially_verified",
+          "source": {
+            "title": "SSP Department Scheme Eligibility Matrix",
+            "organization": "Social Welfare / Backward Classes / Minorities Welfare Depts., Govt. of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ssp-3",
+          "claim": {
+            "en": "Several post-matric categories require completing National Scholarship Portal One-Time Registration (NSP OTR) before applying on SSP.",
+            "kn": "ಹಲವು ಮೆಟ್ರಿಕ್ ನಂತರದ ವರ್ಗಗಳಿಗೆ SSP ಯಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು NSP OTR (One-Time Registration) ಪೂರ್ಣಗೊಳಿಸುವುದು ಕಡ್ಡಾಯ.",
+            "hi": "कई पोस्ट-मैट्रिक श्रेणियों के लिए SSP से पहले राष्ट्रीय छात्रवृत्ति पोर्टल (NSP OTR) पूरा करना अनिवार्य है।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "SSP Student Instructions",
+            "organization": "Centre for e-Governance, Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "ssp-doc-1",
+          "name": {
+            "en": "15-digit Caste & Income Certificate RD Number (issued via Nadakacheri)",
+            "kn": "ನಾಡಕಚೇರಿ ನೀಡಿರುವ 15-ಅಂಕಿಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ",
+            "hi": "नाडकचेरी द्वारा जारी 15-अंकीय जाति व आय प्रमाणपत्र RD संख्या"
+          },
+          "notes": {
+            "en": "SSP auto-fetches verified details from Revenue/Kutumba records using the RD number.",
+            "kn": "RD ಸಂಖ್ಯೆಯ ಮೂಲಕ SSP ಪೋರ್ಟಲ್ ಕಂದಾಯ/ಕುಟುಂಬ ದತ್ತಾಂಶದಿಂದ ವಿವರಗಳನ್ನು ಪಡೆಯುತ್ತದೆ.",
+            "hi": "SSP पोर्टल RD नंबर से राजस्व/कुटुम्ब डेटा स्वतः प्राप्त करता है।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "SSP Required Documents Guide",
+            "organization": "Centre for e-Governance, Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ssp-doc-2",
+          "name": {
+            "en": "Student Academic Registration / SATS ID & College Fee Receipt",
+            "kn": "ವಿದ್ಯಾರ್ಥಿ SATS / ಕಾಲೇಜು ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಪ್ರಸಕ್ತ ಸಾಲಿನ ಶುಲ್ಕ ರಸೀದಿ",
+            "hi": "छात्र पंजीकरण / SATS ID व कॉलेज शुल्क रसीद"
+          },
+          "notes": {
+            "en": "Includes previous year/semester marks cards and e-Attestation ID where required for higher education.",
+            "kn": "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿಗಳು ಮತ್ತು ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣದ e-Attestation ID.",
+            "hi": "पिछले वर्ष की अंकतालिका और उच्च शिक्षा हेतु ई-सत्यापन (e-Attestation) ID।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "SSP Post-Matric Checklist",
+            "organization": "Centre for e-Governance, Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ssp-doc-3",
+          "name": {
+            "en": "Kutumba Family ID / Ration Card & Aadhaar-seeded Student Bank Account",
+            "kn": "ಕುಟುಂಬ ಐಡಿ / ಪಡಿತರ ಚೀಟಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+            "hi": "कुटुम्ब परिवार ID / राशन कार्ड व आधार-सीडेड छात्र बैंक खाता"
+          },
+          "notes": {
+            "en": "Optional UDID card number if applying under student disability scholarship.",
+            "kn": "ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯವಾದಲ್ಲಿ UDID ಕಾರ್ಡ್ ಸಂಖ್ಯೆ.",
+            "hi": "दिव्यांग छात्रों के लिए UDID नंबर (यदि लागू हो)।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "SSP Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "No portal application fee on SSP.",
+          "kn": "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಶುಲ್ಕವಿಲ್ಲ.",
+          "hi": "SSP पोर्टल पर कोई आवेदन शुल्क नहीं।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "SSP Portal",
+          "organization": "Centre for e-Governance, Government of Karnataka",
+          "url": "https://ssp.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Needs verification — each welfare department sets separate academic-year deadlines on ssp.karnataka.gov.in.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಪ್ರತಿ ಇಲಾಖೆಯ ಶೈಕ್ಷಣಿಕ ವರ್ಷದ ಕೊನೆಯ ದಿನಾಂಕಗಳನ್ನು ssp.karnataka.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन आवश्यक — प्रत्येक विभाग की शैक्षणिक वर्ष की अंतिम तिथि ssp.karnataka.gov.in पर देखें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "SSP Notifications & Deadlines",
+          "organization": "Centre for e-Governance, Government of Karnataka",
+          "url": "https://ssp.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Obtain valid Caste & Income Certificate RD numbers from Nadakacheri if you do not already have them.",
+            "kn": "ನಿಮ್ಮ ಬಳಿ ಇಲ್ಲದಿದ್ದರೆ ನಾಡಕಚೇರಿಯಿಂದ ಮಾನ್ಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ ಪಡೆಯಿರಿ.",
+            "hi": "यदि आपके पास नहीं है, तो पहले नाडकचेरी से जाति व आय प्रमाणपत्र RD संख्या प्राप्त करें।"
+          },
+          "source": {
+            "title": "SSP Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Create or log into your SSP student account on ssp.karnataka.gov.in (and complete NSP OTR first if required for your department).",
+            "kn": "ssp.karnataka.gov.in ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ತೆರೆಯಿರಿ ಅಥವಾ ಲಾಗಿನ್ ಆಗಿ (ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಮೊದಲು NSP OTR ಪೂರ್ಣಗೊಳಿಸಿ).",
+            "hi": "ssp.karnataka.gov.in पर छात्र खाता बनाएं या लॉगिन करें (आवश्यक होने पर पहले NSP OTR पूरा करें)।"
+          },
+          "source": {
+            "title": "SSP Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "Link your RD number, academic details, fee receipt, and complete e-Attestation (if prompted), then submit before your department's academic deadline.",
+            "kn": "RD ಸಂಖ್ಯೆ, ಶೈಕ್ಷಣಿಕ ವಿವರಗಳು, ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು ಅಗತ್ಯವಿದ್ದಲ್ಲಿ e-Attestation ಪೂರ್ಣಗೊಳಿಸಿ ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ಸಲ್ಲಿಸಿ.",
+            "hi": "RD नंबर, शैक्षणिक विवरण, शुल्क रसीद लिंक कर समय सीमा से पहले जमा करें।"
+          },
+          "source": {
+            "title": "SSP Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://ssp.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Check whether you have an active Caste/Income RD number and confirm your department's current academic-year window on ssp.karnataka.gov.in.",
+        "kn": "ನಿಮ್ಮ ಬಳಿ ಮಾನ್ಯ ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆ ಇದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ssp.karnataka.gov.in ನಲ್ಲಿ ಪ್ರಸಕ್ತ ಸಾಲಿನ ಅರ್ಜಿ ದಿನಾಂಕಗಳನ್ನು ನೋಡಿ.",
+        "hi": "अपना जाति/आय RD नंबर जांचें और ssp.karnataka.gov.in पर अपने विभाग की अंतिम तिथि देखें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Karnataka State Scholarship Portal (SSP)",
+            "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP)",
+            "hi": "कर्नाटक राज्य छात्रवृत्ति पोर्टल (SSP)"
+          },
+          "url": "https://ssp.karnataka.gov.in",
+          "organization": "Centre for e-Governance, Government of Karnataka",
+          "isPrimary": true
+        },
+        {
+          "label": {
+            "en": "Nadakacheri (Obtain Caste/Income RD Number)",
+            "kn": "ನಾಡಕಚೇರಿ (ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆಗಾಗಿ)",
+            "hi": "नाडकचेरी (RD नंबर हेतु)"
+          },
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "organization": "Revenue Department, Government of Karnataka",
+          "isPrimary": false
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Department-specific income thresholds, hostel eligibility, and current academic-year closing dates vary by welfare department and must be checked directly on SSP.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಇಲಾಖಾವಾರು ಆದಾಯ ಮಿತಿಗಳು, ಹಾಸ್ಟೆಲ್ ಅರ್ಹತೆ ಮತ್ತು ಪ್ರಸಕ್ತ ವರ್ಷದ ಕೊನೆಯ ದಿನಾಂಕಗಳು ಬದಲಾಗುತ್ತವೆ; SSP ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "सत्यापन आवश्यक: विभागीय आय सीमा, छात्रावास पात्रता और अंतिम तिथियां विभाग अनुसार बदलती हैं; SSP पर जांचें।"
+        }
+      ],
+      "prerequisiteServiceIds": [
+        "nadakacheri-certificates"
+      ],
+      "matchingRules": {
+        "tags": [
+          "student",
+          "college",
+          "school",
+          "scholarship",
+          "tuition",
+          "fees",
+          "degree",
+          "diploma",
+          "engineering",
+          "post-matric",
+          "pre-matric",
+          "ssp",
+          "education",
+          "study"
+        ],
+        "targetGroups": [
+          "student",
+          "low_income",
+          "youth"
+        ],
+        "genderHint": "any",
+        "ageMin": 6,
+        "ageMax": 35
+      },
+      "lifeStages": [
+        "6_17",
+        "18_25"
+      ]
+    },
+    {
+      "id": "ab-ark-health",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "healthcare",
+      "verificationStatus": "verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Ayushman Bharat – Arogya Karnataka (AB-ArK)",
+        "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ – ಆರೋಗ್ಯ ಕರ್ನಾಟಕ (AB-ArK)",
+        "hi": "आयुष्मान भारत – आरोग्य कर्नाटक (AB-ArK)"
+      },
+      "summary": {
+        "en": "Cashless secondary and tertiary hospital care coverage up to ₹5 lakh/year for eligible BPL/AAY households, and co-payment tertiary support for APL residents of Karnataka.",
+        "kn": "ಕರ್ನಾಟಕದ ಅರ್ಹ ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಎಪಿಎಲ್ ನಿವಾಸಿಗಳಿಗೆ ಸಹ-ಪಾವತಿ ಆಧಾರಿತ ಚಿಕಿತ್ಸಾ ನೆರವು.",
+        "hi": "कर्नाटक के पात्र BPL/AAY परिवारों के लिए ₹5 लाख/वर्ष तक कैशलेस अस्पताल उपचार और APL निवासियों के लिए सह-भुगतान सहायता।"
+      },
+      "benefitHighlight": {
+        "en": "Up to ₹5,00,000/family/year cashless care (BPL/AAY) or ~30% co-payment coverage (APL)",
+        "kn": "ಬಿಪಿಎಲ್/ಎಎವೈ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ (ಎಪಿಎಲ್‌ಗೆ ಸಹ-ಪಾವತಿ)",
+        "hi": "₹5,00,000/परिवार/वर्ष तक कैशलेस उपचार (BPL/AAY) या ~30% सह-भुगतान (APL)"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "ab-1",
+          "claim": {
+            "en": "BPL and Antyodaya (AAY) ration card families in Karnataka qualify for cashless secondary and tertiary treatment up to ₹5 lakh per family per year at empanelled hospitals.",
+            "kn": "ಕರ್ನಾಟಕದ ಬಿಪಿಎಲ್ ಮತ್ತು ಅಂತ್ಯೋದಯ (AAY) ಪಡಿತರ ಚೀಟಿ ಕುಟುಂಬಗಳು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆಗೆ ಅರ್ಹರಾಗಿದ್ದಾರೆ.",
+            "hi": "कर्नाटक के BPL व अंत्योदय (AAY) राशन कार्ड परिवार सूचीबद्ध अस्पतालों में ₹5 लाख/वर्ष तक कैशलेस उपचार के पात्र हैं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Suvarna Arogya Suraksha Trust (SAST) — AB-ArK Portal",
+            "organization": "Dept. of Health & Family Welfare, Government of Karnataka",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ab-2",
+          "claim": {
+            "en": "APL (Above Poverty Line) Karnataka residents are eligible on a co-payment basis for specified tertiary procedures (verify exact co-pay percentage and referral rules with SAST).",
+            "kn": "ಎಪಿಎಲ್ (APL) ವರ್ಗದ ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳು ನಿರ್ದಿಷ್ಟ ತೃತೀಯ ಹಂತದ ಚಿಕಿತ್ಸೆಗಳಿಗೆ ಸಹ-ಪಾವತಿ ಆಧಾರದಲ್ಲಿ ಅರ್ಹರಾಗಿದ್ದಾರೆ (ವಿವರಗಳಿಗೆ SAST ಪರಿಶೀಲಿಸಿ).",
+            "hi": "APL निवासी निर्दिष्ट तृतीयक (tertiary) उपचारों के लिए सह-भुगतान आधार पर पात्र हैं (SAST के साथ नियम जांचें)।"
+          },
+          "verificationStatus": "partially_verified",
+          "source": {
+            "title": "AB-ArK Scheme Guidelines",
+            "organization": "Suvarna Arogya Suraksha Trust (SAST)",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "ab-doc-1",
+          "name": {
+            "en": "Karnataka Ration Card (BPL / AAY / APL)",
+            "kn": "ಕರ್ನಾಟಕ ಪಡಿತರ ಚೀಟಿ (BPL / AAY / APL)",
+            "hi": "कर्नाटक राशन कार्ड (BPL / AAY / APL)"
+          },
+          "notes": {
+            "en": "Used to determine BPL cashless vs APL co-payment category.",
+            "kn": "ಬಿಪಿಎಲ್ ನಗದುರಹಿತ ಅಥವಾ ಎಪಿಎಲ್ ಸಹ-ಪಾವತಿ ವರ್ಗವನ್ನು ನಿರ್ಧರಿಸಲು ಅಗತ್ಯ.",
+            "hi": "BPL कैशलेस या APL सह-भुगतान श्रेणी तय करने के लिए।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "SAST AB-ArK Beneficiary Guide",
+            "organization": "Suvarna Arogya Suraksha Trust (SAST)",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "ab-doc-2",
+          "name": {
+            "en": "Aadhaar Card & Active Mobile Number (for AB-ArK / Ayushman Card e-KYC)",
+            "kn": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ e-KYC ಗಾಗಿ)",
+            "hi": "आधार कार्ड व सक्रिय मोबाइल नंबर (आयुष्मान कार्ड e-KYC हेतु)"
+          },
+          "notes": {
+            "en": "Available via beneficiary.nha.gov.in or Karnataka One / Grama One / public hospital Arogya Mitra desks.",
+            "kn": "beneficiary.nha.gov.in ಅಥವಾ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ಆರೋಗ್ಯ ಮಿತ್ರ ಕೇಂದ್ರದಲ್ಲಿ ಕಾರ್ಡ್ ಪಡೆಯಬಹುದು.",
+            "hi": "beneficiary.nha.gov.in या अस्पताल के आरोग्य मित्र डेस्क पर उपलब्ध।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "National Health Authority Beneficiary Portal",
+            "organization": "National Health Authority (NHA)",
+            "url": "https://beneficiary.nha.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en"
+          }
+        },
+        {
+          "id": "ab-doc-3",
+          "name": {
+            "en": "Public Hospital Referral Letter (where required for non-emergency private care)",
+            "kn": "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ರೆಫರಲ್ ಪತ್ರ (ತುರ್ತು ಅಲ್ಲದ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆಗೆ ಅನ್ವಯವಾದಲ್ಲಿ)",
+            "hi": "सरकारी अस्पताल रेफरल पत्र (गैर-आपातकालीन निजी उपचार हेतु यदि लागू हो)"
+          },
+          "notes": {
+            "en": "Confirm referral requirements at the Arogya Mitra helpdesk.",
+            "kn": "ಆರೋಗ್ಯ ಮಿತ್ರ ಸಹಾಯ ಕೇಂದ್ರದಲ್ಲಿ ರೆಫರಲ್ ನಿಯಮಗಳನ್ನು ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "आरोग्य मित्र हेल्पडेस्क पर रेफरल नियम पुष्टि करें।"
+          },
+          "required": false,
+          "verificationStatus": "partially_verified",
+          "source": {
+            "title": "SAST Referral Policy",
+            "organization": "Suvarna Arogya Suraksha Trust (SAST)",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Needs verification — card registration via official NHA portal is free; check Grama One/CSC service charge if assisted.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಅಧಿಕೃತ NHA ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಣಿ ಉಚಿತ; ಸಹಾಯ ಕೇಂದ್ರಗಳಲ್ಲಿ ನಾಮಮಾತ್ರ ಶುಲ್ಕವಿರಬಹುದು.",
+          "hi": "सत्यापन आवश्यक — आधिकारिक NHA पोर्टल पर कार्ड निःशुल्क है; CSC/ग्राम वन शुल्क जांचें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "SAST & NHA Beneficiary Portal",
+          "organization": "SAST / National Health Authority",
+          "url": "https://arogya.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Ongoing — cards can be generated and used year-round.",
+          "kn": "ನಿರಂತರ ಸೇವೆ — ವರ್ಷದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಕಾರ್ಡ್ ಪಡೆಯಬಹುದು ಮತ್ತು ಬಳಸಬಹುದು.",
+          "hi": "निरंतर सेवा — वर्ष भर कार्ड बनवाया और उपयोग किया जा सकता है।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "SAST AB-ArK Portal",
+          "organization": "Suvarna Arogya Suraksha Trust",
+          "url": "https://arogya.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Check your family's eligibility and empanelled hospitals on arogya.karnataka.gov.in or beneficiary.nha.gov.in.",
+            "kn": "arogya.karnataka.gov.in ಅಥವಾ beneficiary.nha.gov.in ನಲ್ಲಿ ಕುಟುಂಬದ ಅರ್ಹತೆ ಮತ್ತು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "arogya.karnataka.gov.in या beneficiary.nha.gov.in पर पात्रता व सूचीबद्ध अस्पताल देखें।"
+          },
+          "source": {
+            "title": "SAST & NHA Portals",
+            "organization": "SAST / National Health Authority",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Generate your AB-ArK / Ayushman health card at beneficiary.nha.gov.in or at an Arogya Mitra / Karnataka One / Grama One counter.",
+            "kn": "beneficiary.nha.gov.in ನಲ್ಲಿ ಅಥವಾ ಆಸ್ಪತ್ರೆಯ ಆರೋಗ್ಯ ಮಿತ್ರ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ AB-ArK ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
+            "hi": "beneficiary.nha.gov.in या आरोग्य मित्र / ग्राम वन काउंटर पर अपना AB-ArK कार्ड जनरेट करें।"
+          },
+          "source": {
+            "title": "NHA Beneficiary Portal",
+            "organization": "National Health Authority",
+            "url": "https://beneficiary.nha.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "For treatment, visit a government hospital first (or an empanelled hospital in emergencies) and speak with the Arogya Mitra coordinator.",
+            "kn": "ಚಿಕಿತ್ಸೆಗಾಗಿ ಮೊದಲು ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಗೆ (ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗೆ) ಭೇಟಿ ನೀಡಿ ಆರೋಗ್ಯ ಮಿತ್ರರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+            "hi": "उपचार के लिए पहले सरकारी अस्पताल (आपातकाल में सूचीबद्ध अस्पताल) जाकर आरोग्य मित्र समन्वयक से मिलें।"
+          },
+          "source": {
+            "title": "SAST Hospital Protocol",
+            "organization": "Suvarna Arogya Suraksha Trust",
+            "url": "https://arogya.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Verify your ration card status and check empanelled hospitals near you on arogya.karnataka.gov.in.",
+        "kn": "ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ವಿವರವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು arogya.karnataka.gov.in ನಲ್ಲಿ ಹತ್ತಿರದ ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳನ್ನು ಹುಡುಕಿ.",
+        "hi": "अपने राशन कार्ड की स्थिति जांचें और arogya.karnataka.gov.in पर नजदीकी सूचीबद्ध अस्पताल देखें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Arogya Karnataka (SAST Official Portal)",
+            "kn": "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ (SAST ಅಧಿಕೃತ ಪೋರ್ಟಲ್)",
+            "hi": "आरोग्य कर्नाटक (SAST आधिकारिक पोर्टल)"
+          },
+          "url": "https://arogya.karnataka.gov.in",
+          "organization": "Suvarna Arogya Suraksha Trust (SAST)",
+          "isPrimary": true
+        },
+        {
+          "label": {
+            "en": "NHA Beneficiary Portal (Ayushman Card)",
+            "kn": "NHA ಫಲಾನುಭವಿ ಪೋರ್ಟಲ್ (ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್)",
+            "hi": "NHA लाभार्थी पोर्टल (आयुष्मान कार्ड)"
+          },
+          "url": "https://beneficiary.nha.gov.in",
+          "organization": "National Health Authority",
+          "isPrimary": false
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Covered procedure packages and referral requirements for private empanelled hospitals depend on whether the case is emergency or planned.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಚಿಕಿತ್ಸೆಯು ತುರ್ತು ಅಥವಾ ಸಾಮಾನ್ಯ ಎಂಬುದರ ಆಧಾರದ ಮೇಲೆ ರೆಫರಲ್ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.",
+          "hi": "सत्यापन आवश्यक: निजी अस्पतालों में पैकेज कवरेज और रेफरल नियम उपचार की प्रकृति पर निर्भर करते हैं।"
+        }
+      ],
+      "prerequisiteServiceIds": [
+        "anna-bhagya-ahara"
+      ],
+      "matchingRules": {
+        "tags": [
+          "health",
+          "hospital",
+          "medical",
+          "surgery",
+          "treatment",
+          "insurance",
+          "ayushman",
+          "arogya karnataka",
+          "doctor",
+          "illness",
+          "bpl",
+          "apl"
+        ],
+        "targetGroups": [
+          "low_income",
+          "family",
+          "senior_citizen",
+          "general_resident"
+        ],
+        "genderHint": "any",
+        "ageMin": 0,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "0_5",
+        "6_17",
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "gruha-jyothi",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "utilities",
+      "verificationStatus": "verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Gruha Jyothi Domestic Electricity Subsidy",
+        "kn": "ಗೃಹ ಜ್ಯೋತಿ ಗೃಹ ಬಳಕೆ ವಿದ್ಯುತ್ ಸಹಾಯಧನ",
+        "hi": "गृह ज्योति घरेलू बिजली सब्सिडी"
+      },
+      "summary": {
+        "en": "Subsidized/free domestic electricity up to 200 units per month (subject to average historical consumption rules) for Karnataka households, including tenants.",
+        "kn": "ಕರ್ನಾಟಕದ ಮನೆಗಳಿಗೆ (ಬಾಡಿಗೆದಾರರು ಸೇರಿ) ತಿಂಗಳಿಗೆ 200 ಯೂನಿಟ್‌ಗಳವರೆಗೆ ಗೃಹ ಬಳಕೆ ವಿದ್ಯುತ್‌ಗೆ ಸಹಾಯಧನ (ಹಿಂದಿನ ಸರಾಸರಿ ಬಳಕೆ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ).",
+        "hi": "कर्नाटक के घरों (किरायेदारों सहित) के लिए प्रति माह 200 यूनिट तक सब्सिडी/निःशुल्क घरेलू बिजली (पिछले औसत उपयोग नियमों के अधीन)।"
+      },
+      "benefitHighlight": {
+        "en": "Up to 200 units/month domestic electricity subsidy via ESCOM billing",
+        "kn": "ವಿದ್ಯುತ್ ಕಂಪನಿ (ESCOM) ಬಿಲ್‌ನಲ್ಲಿ ತಿಂಗಳಿಗೆ 200 ಯೂನಿಟ್‌ಗಳವರೆಗೆ ಸಹಾಯಧನ",
+        "hi": "ESCOM बिल के माध्यम से 200 यूनिट/माह तक घरेलू बिजली सब्सिडी"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "gj-1",
+          "claim": {
+            "en": "Available to residential households in Karnataka with an active domestic electricity meter (commercial/industrial meters are excluded). Both owners and tenants are eligible.",
+            "kn": "ಸಕ್ರಿಯ ಗೃಹ ಬಳಕೆ ವಿದ್ಯುತ್ ಮೀಟರ್ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ನಿವಾಸಿಗಳಿಗೆ ಲಭ್ಯ (ವಾಣಿಜ್ಯ/ಕೈಗಾರಿಕಾ ಮೀಟರ್‌ಗಳು ಅರ್ಹವಲ್ಲ). ಮನೆ ಮಾಲೀಕರು ಮತ್ತು ಬಾಡಿಗೆದಾರರು ಇಬ್ಬರೂ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+            "hi": "सक्रिय घरेलू बिजली मीटर वाले कर्नाटक के घर पात्र हैं (वाणिज्यिक/औद्योगिक मीटर नहीं)। मकान मालिक व किरायेदार दोनों आवेदन कर सकते हैं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu Guarantee Schemes — Gruha Jyothi",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "gj-2",
+          "claim": {
+            "en": "Subsidy entitlement is capped at 200 units per month and calculated based on historical average consumption plus state tolerance rules (check your ESCOM bill for exact entitlement).",
+            "kn": "ಸಹಾಯಧನವು ತಿಂಗಳಿಗೆ ಗರಿಷ್ಠ 200 ಯೂನಿಟ್‌ಗಳಿಗೆ ಸೀಮಿತವಾಗಿದ್ದು, ಹಿಂದಿನ ಸರಾಸರಿ ಬಳಕೆಯ ಆಧಾರದಲ್ಲಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.",
+            "hi": "सब्सिडी की अधिकतम सीमा 200 यूनिट/माह है, जिसकी गणना ऐतिहासिक औसत खपत के अनुसार होती है।"
+          },
+          "verificationStatus": "partially_verified",
+          "source": {
+            "title": "Gruha Jyothi Guidelines",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "gj-doc-1",
+          "name": {
+            "en": "Electricity Bill Account ID / Consumer ID / RR Number & ESCOM Name",
+            "kn": "ವಿದ್ಯುತ್ ಬಿಲ್ ಖಾತೆ ಸಂಖ್ಯೆ (Account ID / RR Number) ಮತ್ತು ESCOM ಹೆಸರು",
+            "hi": "बिजली बिल Account ID / RR नंबर व ESCOM नाम"
+          },
+          "notes": {
+            "en": "BESCOM, MESCOM, CESC, HESCOM, or GESCOM.",
+            "kn": "BESCOM, MESCOM, CESC, HESCOM ಅಥವಾ GESCOM ವಿವರಗಳು.",
+            "hi": "BESCOM, MESCOM, CESC, HESCOM, या GESCOM।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu GS — Gruha Jyothi",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "gj-doc-2",
+          "name": {
+            "en": "Aadhaar Card & Active Mobile Number (plus Rental/Tenancy Proof if renting)",
+            "kn": "ಆಧಾರ್ ಕಾರ್ಡ್, ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (ಮತ್ತು ಬಾಡಿಗೆದಾರರಾಗಿದ್ದರೆ ಬಾಡಿಗೆ ಕರಾರು)",
+            "hi": "आधार कार्ड, सक्रिय मोबाइल नंबर (किरायेदार होने पर किराया प्रमाण)"
+          },
+          "notes": {
+            "en": "Tenants can link their Aadhaar to the rented home's domestic Account ID.",
+            "kn": "ಬಾಡಿಗೆದಾರರು ತಮ್ಮ ಆಧಾರ್ ಅನ್ನು ಬಾಡಿಗೆ ಮನೆಯ ವಿದ್ಯುತ್ ಖಾತೆಗೆ ಲಿಂಕ್ ಮಾಡಬಹುದು.",
+            "hi": "किरायेदार अपने आधार को किराए के घर के घरेलू Account ID से लिंक कर सकते हैं।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu GS — Gruha Jyothi",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "No registration fee on the official Seva Sindhu Guarantee Schemes portal.",
+          "kn": "ಅಧಿಕೃತ ಸೇವಾ ಸಿಂಧು ಗ್ಯಾರಂಟಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಣಿ ಶುಲ್ಕವಿಲ್ಲ.",
+          "hi": "आधिकारिक सेवा सिंधु गारंटी पोर्टल पर कोई पंजीकरण शुल्क नहीं।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Ongoing enrollment for domestic consumers on sevasindhugs.karnataka.gov.in.",
+          "kn": "sevasindhugs.karnataka.gov.in ನಲ್ಲಿ ನಿರಂತರ ನೋಂದಣಿ ಲಭ್ಯವಿದೆ.",
+          "hi": "घरेलू उपभोक्ताओं के लिए निरंतर नामांकन खुला है।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Keep your latest domestic electricity bill handy to note your ESCOM and Account ID.",
+            "kn": "ನಿಮ್ಮ ESCOM ಮತ್ತು ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ತಿಳಿಯಲು ಇತ್ತೀಚಿನ ಗೃಹ ಬಳಕೆ ವಿದ್ಯುತ್ ಬಿಲ್ ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+            "hi": "अपने नवीनतम घरेलू बिजली बिल से ESCOM और Account ID नोट करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu GS — Gruha Jyothi",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Register on sevasindhugs.karnataka.gov.in (or visit Bangalore One / Karnataka One / Grama One) and link your Aadhaar to the domestic Account ID.",
+            "kn": "sevasindhugs.karnataka.gov.in ನಲ್ಲಿ (ಅಥವಾ ಬೆಂಗಳೂರು ಒನ್ / ಕರ್ನಾಟಕ ಒನ್ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ) ನಿಮ್ಮ ಆಧಾರ್ ಅನ್ನು ಮೀಟರ್ ಖಾತೆಗೆ ಲಿಂಕ್ ಮಾಡಿ.",
+            "hi": "sevasindhugs.karnataka.gov.in (या बेंगलुरु वन / ग्राम वन) पर आधार को घरेलू Account ID से लिंक करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu GS — Gruha Jyothi",
+            "organization": "Energy Department, Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Check your latest electricity bill for your Account ID and confirm whether your meter is already linked on sevasindhugs.karnataka.gov.in.",
+        "kn": "ನಿಮ್ಮ ಇತ್ತೀಚಿನ ವಿದ್ಯುತ್ ಬಿಲ್‌ನಲ್ಲಿರುವ Account ID ಯನ್ನು ನೋಡಿ sevasindhugs.karnataka.gov.in ನಲ್ಲಿ ಲಿಂಕ್ ಆಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "नवीनतम बिजली बिल पर Account ID देखें और sevasindhugs.karnataka.gov.in पर लिंकिंग स्थिति जांचें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Seva Sindhu Guarantee Schemes Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳ ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु गारंटी योजना पोर्टल"
+          },
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: If you recently moved into a rented home, check ESCOM de-linking rules for the previous tenant before applying.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ನೀವು ಹೊಸದಾಗಿ ಬಾಡಿಗೆ ಮನೆಗೆ ಬಂದಿದ್ದರೆ, ಹಿಂದಿನ ಬಾಡಿಗೆದಾರರ ಲಿಂಕ್ ರದ್ದತಿ ನಿಯಮಗಳನ್ನು ESCOM ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन आवश्यक: नए किराए के घर में जाने पर पिछले किरायेदार की डी-लिंकिंग के नियम ESCOM पर जांचें।"
+        }
+      ],
+      "prerequisiteServiceIds": [],
+      "matchingRules": {
+        "tags": [
+          "electricity",
+          "power",
+          "bill",
+          "tenant",
+          "rent",
+          "home",
+          "household",
+          "bescom",
+          "mescom",
+          "cesc",
+          "hescom",
+          "gescom",
+          "gruha jyothi",
+          "200 units"
+        ],
+        "targetGroups": [
+          "general_resident",
+          "family",
+          "low_income",
+          "tenant"
+        ],
+        "genderHint": "any",
+        "ageMin": 18,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "yuva-nidhi",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "youth_employment",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Yuva Nidhi Unemployment Assistance",
+        "kn": "ಯುವ ನಿಧಿ ನಿರುದ್ಯೋಗ ಸಹಾಯಧನ",
+        "hi": "युवा निधि बेरोजगारी सहायता"
+      },
+      "summary": {
+        "en": "Monthly financial support for recent unemployed Karnataka graduates and diploma holders who are not pursuing higher education.",
+        "kn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಮುಂದುವರಿಸದ ಮತ್ತು ಉದ್ಯೋಗ ಪಡೆಯದ ಕರ್ನಾಟಕದ ಅರ್ಹ ಪದವೀಧರರು ಹಾಗೂ ಡಿಪ್ಲೊಮಾ ಪದವೀಧರರಿಗೆ ಮಾಸಿಕ ಆರ್ಥಿಕ ನೆರವು.",
+        "hi": "कर्नाटक के हालिया बेरोजगार स्नातक और डिप्लोमा धारकों के लिए मासिक वित्तीय सहायता (जो उच्च शिक्षा नहीं कर रहे हैं)।"
+      },
+      "benefitHighlight": {
+        "en": "Monthly allowance for eligible unemployed graduates & diploma holders (verify current cohort cutoff on Seva Sindhu)",
+        "kn": "ಅರ್ಹ ನಿರುದ್ಯೋಗಿ ಪದವೀಧರರು ಮತ್ತು ಡಿಪ್ಲೊಮಾ ಪದವೀಧರರಿಗೆ ಮಾಸಿಕ ಭತ್ಯೆ (ಪ್ರಸ್ತುತ ಬ್ಯಾಚ್ ನಿಯಮಗಳನ್ನು ಸೇವಾ ಸಿಂಧುನಲ್ಲಿ ನೋಡಿ)",
+        "hi": "पात्र बेरोजगार स्नातक व डिप्लोमा धारकों के लिए मासिक भत्ता"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "yn-1",
+          "claim": {
+            "en": "Applicant must be a domicile/resident of Karnataka who has passed a recognized Degree (UG/PG) or Diploma course and remains unemployed.",
+            "kn": "ಅರ್ಜಿದಾರರು ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು, ಮಾನ್ಯತೆ ಪಡೆದ ಪದವಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣರಾಗಿರಬೇಕು ಮತ್ತು ಪ್ರಸ್ತುತ ನಿರುದ್ಯೋಗಿಯಾಗಿರಬೇಕು.",
+            "hi": "आवेदक कर्नाटक का निवासी होना चाहिए, मान्यता प्राप्त डिग्री या डिप्लोमा उत्तीर्ण हो और वर्तमान में बेरोजगार हो।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu Guarantee Schemes — Yuva Nidhi",
+            "organization": "Dept. of Skill Development, Entrepreneurship & Livelihood, Govt. of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "yn-2",
+          "claim": {
+            "en": "Applicants pursuing higher education, self-employed persons, or employed individuals are ineligible; specific passing-year cutoff and waiting period apply (Needs verification for current year cohorts).",
+            "kn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವವರು, ಸ್ವಯಂ ಉದ್ಯೋಗಿಗಳು ಅಥವಾ ಉದ್ಯೋಗಸ್ಥರು ಅರ್ಹರಲ್ಲ; ಉತ್ತೀರ್ಣ ವರ್ಷದ ಮಿತಿ ಅನ್ವಯಿಸುತ್ತದೆ (ಪ್ರಸಕ್ತ ವರ್ಷದ ನಿಯಮಗಳ ಪರಿಶೀಲನೆ ಅಗತ್ಯ).",
+            "hi": "उच्च शिक्षा प्राप्त करने वाले, स्व-रोजगार या कार्यरत व्यक्ति अपात्र हैं; उत्तीर्ण वर्ष सीमा लागू होती है (वर्तमान बैच नियम जांचें)।"
+          },
+          "verificationStatus": "needs_verification",
+          "source": {
+            "title": "Yuva Nidhi Portal Guidelines",
+            "organization": "Dept. of Skill Development, Entrepreneurship & Livelihood",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          },
+          "officialChannelNote": "Verify which graduation years and waiting periods are currently active on sevasindhugs.karnataka.gov.in."
+        }
+      ],
+      "documents": [
+        {
+          "id": "yn-doc-1",
+          "name": {
+            "en": "Degree / Diploma Passing Certificate & Marks Cards (plus SSLC/PUC marks cards)",
+            "kn": "ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಅಂಕಪಟ್ಟಿಗಳು (SSLC/PUC ಸೇರಿ)",
+            "hi": "डिग्री / डिप्लोमा उत्तीर्ण प्रमाणपत्र व अंकतालिकाएं (SSLC/PUC सहित)"
+          },
+          "notes": {
+            "en": "Must be from a recognized Karnataka/approved institution as per scheme rules.",
+            "kn": "ಯೋಜನೆಯ ನಿಯಮಗಳ ಪ್ರಕಾರ ಮಾನ್ಯತೆ ಪಡೆದ ಸಂಸ್ಥೆಯ ಪ್ರಮಾಣಪತ್ರ.",
+            "hi": "योजना के नियमों के अनुसार मान्यता प्राप्त संस्थान से।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu GS — Yuva Nidhi Checklist",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "yn-doc-2",
+          "name": {
+            "en": "Karnataka Domicile Proof, Aadhaar Card & Aadhaar-seeded Bank Passbook",
+            "kn": "ಕರ್ನಾಟಕ ನಿವಾಸ ಪ್ರಮಾಣಪತ್ರ, ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "hi": "कर्नाटक निवास प्रमाण, आधार कार्ड व आधार-सीडेड बैंक पासबुक"
+          },
+          "notes": {
+            "en": "Periodic self-declaration of ongoing unemployment status is required on the portal.",
+            "kn": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನಿರುದ್ಯೋಗ ಸ್ಥಿತಿಯ ಸ್ವಯಂ ಘೋಷಣೆ ಸಲ್ಲಿಸಬೇಕು.",
+            "hi": "पोर्टल पर समय-समय पर बेरोजगारी की स्व-घोषणा आवश्यक है।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu GS — Yuva Nidhi Checklist",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "No application fee on Seva Sindhu Guarantee Schemes portal.",
+          "kn": "ಸೇವಾ ಸಿಂಧು ಗ್ಯಾರಂಟಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಶುಲ್ಕವಿಲ್ಲ.",
+          "hi": "सेवा सिंधु गारंटी पोर्टल पर कोई आवेदन शुल्क नहीं।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Seva Sindhu Guarantee Schemes Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Needs verification — check eligible graduation cohort dates and monthly self-declaration deadlines on sevasindhugs.karnataka.gov.in.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಅರ್ಹ ಪದವಿ ಉತ್ತೀರ್ಣ ವರ್ಷಗಳು ಮತ್ತು ಮಾಸಿಕ ಸ್ವಯಂ ಘೋಷಣೆ ದಿನಾಂಕಗಳನ್ನು sevasindhugs.karnataka.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन आवश्यक — पात्र उत्तीर्ण वर्ष और मासिक स्व-घोषणा तिथियां sevasindhugs.karnataka.gov.in पर देखें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "Seva Sindhu GS — Yuva Nidhi",
+          "organization": "Government of Karnataka",
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Verify on sevasindhugs.karnataka.gov.in that your graduation/diploma passing year matches the active Yuva Nidhi cohort rules.",
+            "kn": "sevasindhugs.karnataka.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಪದವಿ/ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣ ವರ್ಷವು ಪ್ರಸ್ತುತ ಯುವ ನಿಧಿ ನಿಯಮಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "sevasindhugs.karnataka.gov.in पर पुष्टि करें कि आपका उत्तीर्ण वर्ष सक्रिय युवा निधि नियमों में आता है।"
+          },
+          "source": {
+            "title": "Seva Sindhu GS — Yuva Nidhi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Apply online via Seva Sindhu (or Grama One / Karnataka One / Bangalore One) with your academic records and Aadhaar-seeded bank account.",
+            "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆಯೊಂದಿಗೆ ಸೇವಾ ಸಿಂಧು (ಅಥವಾ ಗ್ರಾಮ ಒನ್ / ಕರ್ನಾಟಕ ಒನ್) ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+            "hi": "शैक्षणिक रिकॉर्ड व आधार-सीडेड बैंक खाते के साथ सेवा सिंधु या ग्राम वन के माध्यम से आवेदन करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu GS — Yuva Nidhi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "Submit periodic employment-status self-declarations on the portal as required to continue receiving benefits.",
+            "kn": "ಸಹಾಯಧನ ಮುಂದುವರಿಸಲು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ಉದ್ಯೋಗ ಸ್ಥಿತಿಯ ಸ್ವಯಂ ಘೋಷಣೆ ಸಲ್ಲಿಸಿ.",
+            "hi": "लाभ जारी रखने के लिए पोर्टल पर नियमित रूप से रोजगार स्थिति की स्व-घोषणा सबमिट करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu GS — Yuva Nidhi",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhugs.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Confirm your graduation/diploma passing year eligibility on sevasindhugs.karnataka.gov.in before starting the application.",
+        "kn": "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು sevasindhugs.karnataka.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಪದವಿ/ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣ ವರ್ಷದ ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "आवेदन से पहले sevasindhugs.karnataka.gov.in पर अपने उत्तीर्ण वर्ष की पात्रता पुष्टि करें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Seva Sindhu Guarantee Schemes Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳ ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु गारंटी योजना पोर्टल"
+          },
+          "url": "https://sevasindhugs.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Cohort passing-year rules, duration limits (e.g., up to 24 months or until employment), and monthly stipend rates must be confirmed on the official portal.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಉತ್ತೀರ್ಣ ವರ್ಷದ ನಿಯಮಗಳು, ಅವಧಿ ಮಿತಿ ಮತ್ತು ಮಾಸಿಕ ಭತ್ಯೆ ದರಗಳನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "सत्यापन आवश्यक: पात्र बैच वर्ष, अधिकतम अवधि (जैसे 24 माह) और भत्ता दरें आधिकारिक पोर्टल पर जांचें।"
+        }
+      ],
+      "prerequisiteServiceIds": [],
+      "matchingRules": {
+        "tags": [
+          "unemployed",
+          "job",
+          "graduate",
+          "degree",
+          "diploma",
+          "youth",
+          "jobless",
+          "fresher",
+          "yuva nidhi",
+          "employment",
+          "allowance"
+        ],
+        "targetGroups": [
+          "youth",
+          "unemployed_graduate"
+        ],
+        "genderHint": "any",
+        "ageMin": 18,
+        "ageMax": 40
+      },
+      "lifeStages": [
+        "18_25",
+        "26_59"
+      ]
+    },
+    {
+      "id": "anna-bhagya-ahara",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "food_security",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Anna Bhagya & Ration Card Services (Ahara)",
+        "kn": "ಅನ್ನ ಭಾಗ್ಯ ಮತ್ತು ಪಡಿತರ ಚೀಟಿ ಸೇವೆಗಳು (ಆಹಾರ)",
+        "hi": "अन्न भाग्य व राशन कार्ड सेवाएं (आहार)"
+      },
+      "summary": {
+        "en": "Food security entitlements under Anna Bhagya for eligible BPL/Antyodaya ration card holders, plus ration card status & e-KYC services on Karnataka's Ahara portal.",
+        "kn": "ಅರ್ಹ ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಪಡಿತರ ಚೀಟಿದಾರರಿಗೆ ಅನ್ನ ಭಾಗ್ಯ ಆಹಾರ ಭದ್ರತೆ ಸೌಲಭ್ಯ ಹಾಗೂ ಆಹಾರ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪಡಿತರ ಚೀಟಿ ಸ್ಥಿತಿ ಮತ್ತು e-KYC ಸೇವೆಗಳು.",
+        "hi": "पात्र BPL/अंत्योदय राशन कार्ड धारकों के लिए अन्न भाग्य खाद्य सुरक्षा लाभ, तथा कर्नाटक आहार पोर्टल पर राशन कार्ड व e-KYC सेवाएं।"
+      },
+      "benefitHighlight": {
+        "en": "Monthly food-grain entitlement (no separate Anna Bhagya application needed for valid BPL/AAY cards)",
+        "kn": "ತಿಂಗಳ ಆಹಾರ ಧಾನ್ಯ ಸೌಲಭ್ಯ (ಮಾನ್ಯ ಬಿಪಿಎಲ್/AAY ಕಾರ್ಡ್ ಇದ್ದರೆ ಪ್ರತ್ಯೇಕ ಅರ್ಜಿ ಅಗತ್ಯವಿಲ್ಲ)",
+        "hi": "मासिक खाद्यान्न अधिकार (वैध BPL/AAY कार्ड पर अलग आवेदन की आवश्यकता नहीं)"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "abg-1",
+          "claim": {
+            "en": "Karnataka residents holding a valid Priority Household (BPL) or Antyodaya Anna Yojana (AAY) ration card automatically qualify for Anna Bhagya food security benefits; no separate application is required.",
+            "kn": "ಮಾನ್ಯ ಬಿಪಿಎಲ್ (PHH) ಅಥವಾ ಅಂತ್ಯೋದಯ (AAY) ಪಡಿತರ ಚೀಟಿ ಹೊಂದಿರುವ ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅನ್ನ ಭಾಗ್ಯಕ್ಕೆ ಅರ್ಹರಾಗುತ್ತಾರೆ; ಪ್ರತ್ಯೇಕ ಅರ್ಜಿ ಬೇಕಿಲ್ಲ.",
+            "hi": "वैध BPL (PHH) या अंत्योदय (AAY) राशन कार्ड वाले कर्नाटक निवासी स्वतः अन्न भाग्य के पात्र हैं; अलग आवेदन आवश्यक नहीं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Ahara Karnataka — Food & Civil Supplies Portal",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs, Govt. of Karnataka",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "abg-2",
+          "claim": {
+            "en": "Aadhaar biometric e-KYC for listed family members is mandatory to keep ration card entitlements active.",
+            "kn": "ಪಡಿತರ ಚೀಟಿ ಸೌಲಭ್ಯ ಮುಂದುವರಿಯಲು ಕುಟುಂಬದ ಎಲ್ಲಾ ಸದಸ್ಯರ ಆಧಾರ್ e-KYC ಕಡ್ಡಾಯವಾಗಿದೆ.",
+            "hi": "राशन कार्ड लाभ सक्रिय रखने के लिए परिवार के सभी सदस्यों का आधार बायोमेट्रिक e-KYC अनिवार्य है।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Ahara Karnataka e-KYC Advisory",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs, Govt. of Karnataka",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "abg-doc-1",
+          "name": {
+            "en": "Existing Ration Card (or Acknowledgement if pending)",
+            "kn": "ಪ್ರಸ್ತುತ ಪಡಿತರ ಚೀಟಿ (ಅಥವಾ ಬಾಕಿ ಇರುವ ಅರ್ಜಿ ಸ್ವೀಕೃತಿ)",
+            "hi": "मौजूदा राशन कार्ड (या लंबित होने पर पावती)"
+          },
+          "notes": {
+            "en": "Verify active status and member list on ahara.karnataka.gov.in.",
+            "kn": "ahara.karnataka.gov.in ನಲ್ಲಿ ಸಕ್ರಿಯ ಸ್ಥಿತಿ ಮತ್ತು ಸದಸ್ಯರ ಹೆಸರು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "ahara.karnataka.gov.in पर सक्रिय स्थिति व सदस्य सूची जांचें।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Ahara Portal E-Services",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "abg-doc-2",
+          "name": {
+            "en": "Aadhaar Cards of Household Members (for e-KYC at Fair Price Shop)",
+            "kn": "ಕುಟುಂಬ ಸದಸ್ಯರ ಆಧಾರ್ ಕಾರ್ಡ್‌ಗಳು (ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ e-KYC ಗಾಗಿ)",
+            "hi": "परिवार के सदस्यों के आधार कार्ड (उचित मूल्य दुकान पर e-KYC हेतु)"
+          },
+          "notes": {
+            "en": "For new card requests (when windows open), address proof and income certificate are also required.",
+            "kn": "ಹೊಸ ಕಾರ್ಡ್ ಅರ್ಜಿ ಅವಕಾಶ ತೆರೆದಾಗ ವಿಳಾಸ ಪುರಾವೆ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಅಗತ್ಯ.",
+            "hi": "नए कार्ड आवेदन (विंडो खुलने पर) के लिए पता व आय प्रमाणपत्र भी आवश्यक।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Ahara Portal E-Services",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Status lookup and e-KYC at authorized Fair Price Shops are free; check Ahara portal for card modification fees.",
+          "kn": "ಸ್ಥಿತಿ ಪರಿಶೀಲನೆ ಮತ್ತು ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ e-KYC ಉಚಿತ; ಕಾರ್ಡ್ ತಿದ್ದುಪಡಿ ಶುಲ್ಕವನ್ನು ಆಹಾರ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "उचित मूल्य की दुकानों पर स्थिति जांच और e-KYC निःशुल्क है।"
+        },
+        "verificationStatus": "partially_verified",
+        "source": {
+          "title": "Ahara Karnataka Portal",
+          "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+          "url": "https://ahara.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Needs verification — new BPL ration card application windows open selectively (e.g., special categories/medical emergencies); check ahara.karnataka.gov.in.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಹೊಸ ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ ಅರ್ಜಿಗಳು ನಿರ್ದಿಷ್ಟ ಸಂದರ್ಭಗಳಲ್ಲಿ ಮಾತ್ರ ತೆರೆಯುತ್ತವೆ; ahara.karnataka.gov.in ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन आवश्यक — नए BPL राशन कार्ड आवेदन विंडो चुनिंदा रूप से खुलते हैं; ahara.karnataka.gov.in देखें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "Ahara Karnataka Announcements",
+          "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+          "url": "https://ahara.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Visit ahara.karnataka.gov.in -> E-Services -> Ration Card to check your active card status, BPL/APL classification, and member e-KYC status.",
+            "kn": "ahara.karnataka.gov.in -> E-Services -> Ration Card ಗೆ ಭೇಟಿ ನೀಡಿ ನಿಮ್ಮ ಕಾರ್ಡ್ ಸ್ಥಿತಿ ಮತ್ತು e-KYC ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "ahara.karnataka.gov.in -> E-Services -> Ration Card पर जाकर कार्ड व e-KYC स्थिति जांचें।"
+          },
+          "source": {
+            "title": "Ahara Karnataka Portal",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "If any member's e-KYC is pending, visit your local Fair Price Shop (PDS) or authorized centre to complete biometric verification.",
+            "kn": "ಯಾವುದೇ ಸದಸ್ಯರ e-KYC ಬಾಕಿ ಇದ್ದರೆ, ಹತ್ತಿರದ ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿ (PDS) ಅಥವಾ ಸೇವಾ ಕೇಂದ್ರದಲ್ಲಿ ಬಯೋಮೆಟ್ರಿಕ್ ಪೂರ್ಣಗೊಳಿಸಿ.",
+            "hi": "यदि किसी सदस्य का e-KYC लंबित है, तो स्थानीय राशन दुकान (PDS) पर बायोमेट्रिक पूरा करें।"
+          },
+          "source": {
+            "title": "Ahara Karnataka Portal",
+            "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+            "url": "https://ahara.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Check your ration card status and member e-KYC status on ahara.karnataka.gov.in or visit your assigned Fair Price Shop.",
+        "kn": "ahara.karnataka.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ಮತ್ತು e-KYC ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿಮ್ಮ ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "ahara.karnataka.gov.in पर राशन कार्ड व e-KYC स्थिति जांचें या अपनी राशन दुकान पर जाएं।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Ahara Karnataka Official Portal",
+            "kn": "ಆಹಾರ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+            "hi": "आहार कर्नाटक आधिकारिक पोर्टल"
+          },
+          "url": "https://ahara.karnataka.gov.in",
+          "organization": "Dept. of Food, Civil Supplies and Consumer Affairs",
+          "isPrimary": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Availability of routine new BPL card applications and exact monthly grain vs DBT split rules change via state circulars; confirm on Ahara.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಹೊಸ ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಅರ್ಜಿ ಅವಕಾಶ ಮತ್ತು ಧಾನ್ಯ/DBT ವಿತರಣಾ ನಿಯಮಗಳು ರಾಜ್ಯದ ಸುತ್ತೋಲೆಗಳ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು; ಆಹಾರ ಪೋರ್ಟಲ್ ನೋಡಿ.",
+          "hi": "सत्यापन आवश्यक: नए BPL कार्ड आवेदन और खाद्यान्न/DBT वितरण नियम राज्य के परिपत्रों के अनुसार बदल सकते हैं।"
+        }
+      ],
+      "prerequisiteServiceIds": [],
+      "matchingRules": {
+        "tags": [
+          "ration",
+          "ration card",
+          "food",
+          "rice",
+          "grains",
+          "anna bhagya",
+          "bpl",
+          "aay",
+          "apl",
+          "ahara",
+          "ekyc",
+          "family"
+        ],
+        "targetGroups": [
+          "low_income",
+          "family",
+          "general_resident"
+        ],
+        "genderHint": "any",
+        "ageMin": 0,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "0_5",
+        "6_17",
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "disability-pension",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "disability",
+      "verificationStatus": "partially_verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Disability Pension Scheme (Physically Handicapped Pension)",
+        "kn": "ವಿಕಲಚೇತನರ ಮಾಸಿಕ ಪಿಂಚಣಿ ಯೋಜನೆ",
+        "hi": "दिव्यांगजन पेंशन योजना (शारीरिक रूप से दिव्यांग पेंशन)"
+      },
+      "summary": {
+        "en": "Monthly social security pension for eligible Karnataka residents with certified disabilities meeting state disability-percentage and income criteria.",
+        "kn": "ಪ್ರಮಾಣೀಕೃತ ಅಂಗವೈಕಲ್ಯ ಮತ್ತು ಆದಾಯ ಮಿತಿ ಅರ್ಹತೆಗಳನ್ನು ಪೂರೈಸುವ ಕರ್ನಾಟಕದ ಅರ್ಹ ವಿಕಲಚೇತನ ನಿವಾಸಿಗಳಿಗೆ ಮಾಸಿಕ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಪಿಂಚಣಿ.",
+        "hi": "राज्य के दिव्यांगता-प्रतिशत और आय मानदंडों को पूरा करने वाले कर्नाटक के प्रमाणित दिव्यांग निवासियों के लिए मासिक सामाजिक सुरक्षा पेंशन।"
+      },
+      "benefitHighlight": {
+        "en": "Monthly DBT pension based on certified disability percentage and BPL/income eligibility",
+        "kn": "ಪ್ರಮಾಣೀಕೃತ ಅಂಗವೈಕಲ್ಯ ಶೇಕಡಾವಾರು ಮತ್ತು ಆದಾಯ ಅರ್ಹತೆ ಆಧಾರದಲ್ಲಿ ಮಾಸಿಕ DBT ಪಿಂಚಣಿ",
+        "hi": "प्रमाणित दिव्यांगता प्रतिशत व आय पात्रता के आधार पर मासिक DBT पेंशन"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "dp-1",
+          "claim": {
+            "en": "Applicant must be a permanent resident of Karnataka holding a valid Disability Certificate / UDID card issued by a competent Medical Authority.",
+            "kn": "ಅರ್ಜಿದಾರರು ಕರ್ನಾಟಕದ ಶಾಶ್ವತ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು ಸಕ್ಷಮ ವೈದ್ಯಕೀಯ ಮಂಡಳಿಯಿಂದ ಪಡೆದ ಮಾನ್ಯ ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ / UDID ಕಾರ್ಡ್ ಹೊಂದಿರಬೇಕು.",
+            "hi": "आवेदक कर्नाटक का स्थायी निवासी होना चाहिए और सक्षम चिकित्सा प्राधिकारी द्वारा जारी वैध दिव्यांगता प्रमाणपत्र / UDID कार्ड होना चाहिए।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Social Security Pensions — Seva Sindhu / Nadakacheri",
+            "organization": "Directorate of Social Security and Pensions, Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "dp-2",
+          "claim": {
+            "en": "Disability percentage thresholds differ across sub-schemes (e.g., 40%–75% vs 75%+ / 80%+ under state and NSAP schemes) alongside BPL/low-income limits (Needs verification for exact tier).",
+            "kn": "ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ (NSAP) ಯೋಜನೆಗಳ ಪ್ರಕಾರ ಅಂಗವೈಕಲ್ಯ ಶೇಕಡಾವಾರು ಮಿತಿಗಳು (40%–75% ಅಥವಾ 75%+/80%+) ಮತ್ತು ಆದಾಯ ಮಿತಿಗಳು ಅನ್ವಯಿಸುತ್ತವೆ (ನಿಖರ ಹಂತದ ಪರಿಶೀಲನೆ ಅಗತ್ಯ).",
+            "hi": "राज्य व NSAP उप-योजनाओं में दिव्यांगता प्रतिशत सीमाएं (जैसे 40%–75% बनाम 75%+/80%+) व BPL/आय सीमा भिन्न हैं (सटीक स्तर सत्यापित करें)।"
+          },
+          "verificationStatus": "needs_verification",
+          "source": {
+            "title": "Nadakacheri / Social Security Pension Guidelines",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          },
+          "officialChannelNote": "Confirm your exact disability percentage tier (40%+, 75%+, or 80%+) and current pension rate at Nadakacheri or District Disabled Welfare Office."
+        }
+      ],
+      "documents": [
+        {
+          "id": "dp-doc-1",
+          "name": {
+            "en": "Disability Certificate / UDID Card showing disability percentage",
+            "kn": "ಅಂಗವೈಕಲ್ಯ ಶೇಕಡಾವಾರು ತೋರಿಸುವ ವೈದ್ಯಕೀಯ ಪ್ರಮಾಣಪತ್ರ / UDID ಕಾರ್ಡ್",
+            "hi": "दिव्यांगता प्रतिशत दर्शाने वाला दिव्यांगता प्रमाणपत्र / UDID कार्ड"
+          },
+          "notes": {
+            "en": "Issued by a competent Government Medical Board / UDID portal.",
+            "kn": "ಸರ್ಕಾರಿ ವೈದ್ಯಕೀಯ ಮಂಡಳಿ / UDID ಪೋರ್ಟಲ್‌ನಿಂದ ನೀಡಲ್ಪಟ್ಟಿರಬೇಕು.",
+            "hi": "सक्षम सरकारी मेडिकल बोर्ड / UDID पोर्टल द्वारा जारी।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Seva Sindhu / Nadakacheri Disability Pension",
+            "organization": "Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "dp-doc-2",
+          "name": {
+            "en": "Income Certificate, Residence Proof, Aadhaar Card & Aadhaar-seeded Bank Passbook",
+            "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, ನಿವಾಸ ಪುರಾವೆ, ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "hi": "आय प्रमाणपत्र, निवास प्रमाण, आधार कार्ड व आधार-सीडेड बैंक पासबुक"
+          },
+          "notes": {
+            "en": "Include age proof and passport-size photographs as requested by Nadakacheri.",
+            "kn": "ನಾಡಕಚೇರಿ ಸೂಚನೆಯಂತೆ ವಯಸ್ಸಿನ ಪುರಾವೆ ಮತ್ತು ಭಾವಚಿತ್ರಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+            "hi": "नाडकचेरी निर्देशानुसार आयु प्रमाण व फोटो साथ रखें।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Pension Document List",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Needs verification — check nominal citizen centre charges at Nadakacheri / Grama One.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳಲ್ಲಿ ನಾಮಮಾತ್ರ ಸೇವಾ ಶುಲ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन आवश्यक — नाडकचेरी / ग्राम वन केंद्र पर मामूली सेवा शुल्क जांचें।"
+        },
+        "verificationStatus": "needs_verification",
+        "source": {
+          "title": "Nadakacheri Portal",
+          "organization": "Government of Karnataka",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Rolling / open year-round via Seva Sindhu and Nadakacheri.",
+          "kn": "ವರ್ಷಪೂರ್ತಿ ಸೇವಾ ಸಿಂಧು ಮತ್ತು ನಾಡಕಚೇರಿ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+          "hi": "सेवा सिंधु और नाडकचेरी पर वर्ष भर आवेदन खुला है।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Directorate of Social Security and Pensions",
+          "organization": "Government of Karnataka",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Ensure you have an official UDID / Medical Board Disability Certificate and a valid Income Certificate.",
+            "kn": "ಅಧಿಕೃತ UDID / ವೈದ್ಯಕೀಯ ಮಂಡಳಿಯ ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "सुनिश्चित करें कि आपके पास आधिकारिक UDID / मेडिकल बोर्ड दिव्यांगता प्रमाणपत्र और वैध आय प्रमाणपत्र है।"
+          },
+          "source": {
+            "title": "Nadakacheri Pension Services",
+            "organization": "Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Apply via Seva Sindhu (Directorate of Social Security and Pensions) or submit in person at Nadakacheri / Grama One.",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅಥವಾ ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+            "hi": "सेवा सिंधु (सामाजिक सुरक्षा व पेंशन निदेशालय) के माध्यम से या नाडकचेरी / ग्राम वन में आवेदन करें।"
+          },
+          "source": {
+            "title": "Seva Sindhu Portal",
+            "organization": "Government of Karnataka",
+            "url": "https://sevasindhu.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Confirm your UDID / Disability Certificate percentage and submit your application at Nadakacheri or via Seva Sindhu.",
+        "kn": "ನಿಮ್ಮ UDID / ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರದ ಶೇಕಡಾವಾರು ಪರಿಶೀಲಿಸಿ ನಾಡಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "hi": "अपने UDID / दिव्यांगता प्रमाणपत्र प्रतिशत की पुष्टि करें और नाडकचेरी या सेवा सिंधु पर आवेदन करें।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Seva Sindhu Portal",
+            "kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್",
+            "hi": "सेवा सिंधु पोर्टल"
+          },
+          "url": "https://sevasindhu.karnataka.gov.in",
+          "organization": "Government of Karnataka",
+          "isPrimary": true
+        },
+        {
+          "label": {
+            "en": "Nadakacheri (Atalji Janasnehi Kendra)",
+            "kn": "ನಾಡಕಚೇರಿ (ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ)",
+            "hi": "नाडकचेरी (अटलजी जनस्नेही केंद्र)"
+          },
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "organization": "Revenue Department, Government of Karnataka",
+          "isPrimary": false
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Needs verification: Monthly pension amount and age/residency-duration rules differ between state-funded and NSAP-integrated tiers; confirm at Nadakacheri.",
+          "kn": "ಪರಿಶೀಲನೆ ಅಗತ್ಯ: ಮಾಸಿಕ ಪಿಂಚಣಿ ಮೊತ್ತ ಮತ್ತು ವಯಸ್ಸು/ನಿವಾಸ ಅವಧಿಯ ನಿಯಮಗಳು ಯೋಜನೆಯ ಹಂತದ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತವೆ; ನಾಡಕಚೇರಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "सत्यापन आवश्यक: मासिक पेंशन राशि और निवास-अवधि नियम राज्य व NSAP स्तरों के बीच भिन्न हैं।"
+        }
+      ],
+      "prerequisiteServiceIds": [
+        "nadakacheri-certificates"
+      ],
+      "matchingRules": {
+        "tags": [
+          "disability",
+          "handicapped",
+          "udid",
+          "pwd",
+          "disabled",
+          "pension",
+          "differently abled",
+          "special needs"
+        ],
+        "targetGroups": [
+          "person_with_disability",
+          "low_income"
+        ],
+        "genderHint": "any",
+        "ageMin": 0,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "0_5",
+        "6_17",
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    },
+    {
+      "id": "nadakacheri-certificates",
+      "jurisdictionId": "karnataka-in",
+      "isDemoData": true,
+      "category": "civic_documents",
+      "verificationStatus": "verified",
+      "lastVerified": "2026-12-04",
+      "translatedFrom": "en",
+      "title": {
+        "en": "Caste & Income Certificates (Nadakacheri)",
+        "kn": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (ನಾಡಕಚೇರಿ)",
+        "hi": "जाति और आय प्रमाणपत्र (नाडकचेरी)"
+      },
+      "summary": {
+        "en": "Official revenue certificates with a 15-digit RD number issued through Karnataka's Atalji Janasnehi Kendra (Nadakacheri) — required for SSP scholarships, pensions, and several welfare schemes.",
+        "kn": "ಕರ್ನಾಟಕದ ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ (ನಾಡಕಚೇರಿ) ಮೂಲಕ ನೀಡಲಾಗುವ 15-ಅಂಕಿಯ RD ಸಂಖ್ಯೆಯ ಅಧಿಕೃತ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು.",
+        "hi": "कर्नाटक के अटलजी जनस्नेही केंद्र (नाडकचेरी) से जारी 15-अंकीय RD नंबर वाले आधिकारिक राजस्व प्रमाणपत्र — छात्रवृत्ति, पेंशन व कल्याण योजनाओं के लिए आवश्यक।"
+      },
+      "benefitHighlight": {
+        "en": "Digitally signed certificate with verifiable RD Number for scholarships and welfare schemes",
+        "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ಡಿಜಿಟಲ್ ಸಹಿಯ RD ಸಂಖ್ಯೆಯ ಪ್ರಮಾಣಪತ್ರ",
+        "hi": "छात्रवृत्ति व योजनाओं के लिए सत्यापन योग्य RD नंबर वाला डिजिटल हस्ताक्षरित प्रमाणपत्र"
+      },
+      "eligibilityClaims": [
+        {
+          "id": "nk-1",
+          "claim": {
+            "en": "Karnataka residents seeking official Income, Caste, or Residence certification for state scholarships, pensions, or government benefits can apply via Nadakacheri.",
+            "kn": "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ, ಪಿಂಚಣಿ ಅಥವಾ ಸರ್ಕಾರಿ ಸೌಲಭ್ಯಗಳಿಗಾಗಿ ಅಧಿಕೃತ ಆದಾಯ, ಜಾತಿ ಅಥವಾ ನಿವಾಸ ಪ್ರಮಾಣಪತ್ರ ಬಯಸುವ ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳು ನಾಡಕಚೇರಿ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+            "hi": "राज्य छात्रवृत्ति, पेंशन या सरकारी लाभ के लिए आय, जाति या निवास प्रमाण चाहने वाले कर्नाटक निवासी नाडकचेरी से आवेदन कर सकते हैं।"
+          },
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Official Portal — Online Services",
+            "organization": "Atalji Janasnehi Kendra, Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "nk-doc-1",
+          "name": {
+            "en": "Identity & Address Proof (Aadhaar, Voter ID, Ration Card)",
+            "kn": "ಗುರುತು ಮತ್ತು ವಿಳಾಸ ಪುರಾವೆ (ಆಧಾರ್, ಮತದಾರರ ಚೀಟಿ, ಪಡಿತರ ಚೀಟಿ)",
+            "hi": "पहचान व पता प्रमाण (आधार, वोटर आईडी, राशन कार्ड)"
+          },
+          "notes": {
+            "en": "Active Aadhaar-linked mobile number is used for OTP login on nadakacheri.karnataka.gov.in.",
+            "kn": "nadakacheri.karnataka.gov.in ನಲ್ಲಿ OTP ಲಾಗಿನ್‌ಗೆ ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಅಗತ್ಯ.",
+            "hi": "nadakacheri.karnataka.gov.in पर OTP लॉगिन हेतु सक्रिय मोबाइल नंबर आवश्यक।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Online Application Guide",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "id": "nk-doc-2",
+          "name": {
+            "en": "Income Proof (Self-declaration / Salary Certificate / Bank Statement) or School TC & Parent Caste Record (for Caste Certificate)",
+            "kn": "ಆದಾಯ ಪುರಾವೆ (ಸ್ವಯಂ ಘೋಷಣೆ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ) ಅಥವಾ ಶಾಲಾ TC / ಪೋಷಕರ ಜಾತಿ ದಾಖಲೆ",
+            "hi": "आय प्रमाण (स्व-घोषणा / वेतन प्रमाणपत्र) या स्कूल TC व माता-पिता का जाति रिकॉर्ड"
+          },
+          "notes": {
+            "en": "Village Accountant / Revenue Inspector field verification may apply.",
+            "kn": "ಗ್ರಾಮ ಲೆಕ್ಕಿಗರು / ಕಂದಾಯ ನಿರೀಕ್ಷಕರ ಸ್ಥಳ ಪರಿಶೀಲನೆ ಅನ್ವಯಿಸಬಹುದು.",
+            "hi": "ग्राम लेखाकार / राजस्व निरीक्षक द्वारा क्षेत्रीय सत्यापन लागू हो सकता है।"
+          },
+          "required": true,
+          "verificationStatus": "verified",
+          "source": {
+            "title": "Nadakacheri Certificate Checklist",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "feeInfo": {
+        "text": {
+          "en": "Typically ₹15–₹25 online on Nadakacheri (around ₹25–₹40 including centre charges offline; verify exact current fee on portal).",
+          "kn": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ₹15–₹25 (ಕೇಂದ್ರಗಳಲ್ಲಿ ಸೇವಾ ಶುಲ್ಕ ಸೇರಿ ₹25–₹40; ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ).",
+          "hi": "ऑनलाइन आमतौर पर ₹15–₹25 (ऑफलाइन केंद्र शुल्क सहित ~₹25–₹40; पोर्टल पर वर्तमान शुल्क जांचें)।"
+        },
+        "verificationStatus": "partially_verified",
+        "source": {
+          "title": "Nadakacheri Fee Structure",
+          "organization": "Atalji Janasnehi Kendra, Revenue Department",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "deadlineInfo": {
+        "text": {
+          "en": "Available year-round; apply early before scholarship or admission deadlines.",
+          "kn": "ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ; ವಿದ್ಯಾರ್ಥಿವೇತನ ಅಥವಾ ಪ್ರವೇಶಾತಿ ದಿನಾಂಕಗಳಿಗಿಂತ ಮುಂಚಿತವಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+          "hi": "वर्ष भर उपलब्ध; छात्रवृत्ति या प्रवेश समय-सीमा से पहले आवेदन करें।"
+        },
+        "verificationStatus": "verified",
+        "source": {
+          "title": "Nadakacheri Official Portal",
+          "organization": "Revenue Department, Government of Karnataka",
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "lastVerified": "2026-12-04",
+          "sourceLanguage": "en/kn"
+        }
+      },
+      "applicationSteps": [
+        {
+          "stepNumber": 1,
+          "instruction": {
+            "en": "Visit nadakacheri.karnataka.gov.in, click 'Online Application', and log in via mobile OTP (or visit your local Nadakacheri / Grama One centre).",
+            "kn": "nadakacheri.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ 'Online Application' ಮೂಲಕ ಮೊಬೈಲ್ OTP ಯೊಂದಿಗೆ ಲಾಗಿನ್ ಆಗಿ (ಅಥವಾ ಹತ್ತಿರದ ನಾಡಕಚೇರಿಗೆ ತೆರಳಿ).",
+            "hi": "nadakacheri.karnataka.gov.in पर जाएं, 'Online Application' चुनें और मोबाइल OTP से लॉगिन करें (या नाडकचेरी केंद्र जाएं)।"
+          },
+          "source": {
+            "title": "Nadakacheri Official Portal",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "instruction": {
+            "en": "Select Caste or Income Certificate, upload supporting proofs, pay the processing fee, and save your acknowledgement number.",
+            "kn": "ಜಾತಿ ಅಥವಾ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಶುಲ್ಕ ಪಾವತಿಸಿ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "जाति या आय प्रमाणपत्र चुनें, दस्तावेज अपलोड करें, शुल्क भरें और पावती संख्या सहेजें।"
+          },
+          "source": {
+            "title": "Nadakacheri Official Portal",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "instruction": {
+            "en": "Once approved by the Tahsildar / Deputy Tahsildar, download the digitally signed certificate with its RD number under 'Print Certificate'.",
+            "kn": "ತಹಶೀಲ್ದಾರ್ / ಉಪ ತಹಶೀಲ್ದಾರ್ ಅನುಮೋದನೆಯ ನಂತರ 'Print Certificate' ಮೂಲಕ RD ಸಂಖ್ಯೆಯುಳ್ಳ ಡಿಜಿಟಲ್ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+            "hi": "तहसीलदार / उप तहसीलदार के अनुमोदन के बाद 'Print Certificate' से RD नंबर वाला डिजिटल प्रमाणपत्र डाउनलोड करें।"
+          },
+          "source": {
+            "title": "Nadakacheri Official Portal",
+            "organization": "Revenue Department, Government of Karnataka",
+            "url": "https://nadakacheri.karnataka.gov.in",
+            "lastVerified": "2026-12-04",
+            "sourceLanguage": "en/kn"
+          }
+        }
+      ],
+      "nextAction": {
+        "en": "Visit nadakacheri.karnataka.gov.in or your Taluk Nadakacheri centre to apply for or renew your Caste/Income Certificate RD number.",
+        "kn": "ನಿಮ್ಮ ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ ಪಡೆಯಲು ಅಥವಾ ನವೀಕರಿಸಲು nadakacheri.karnataka.gov.in ಅಥವಾ ತಾಲೂಕು ನಾಡಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "अपना जाति/आय प्रमाणपत्र RD नंबर बनवाने या नवीनीकृत करने के लिए nadakacheri.karnataka.gov.in या तालुका नाडकचेरी केंद्र जाएं।"
+      },
+      "officialLinks": [
+        {
+          "label": {
+            "en": "Nadakacheri Online Portal",
+            "kn": "ನಾಡಕಚೇರಿ ಆನ್‌ಲೈನ್ ಪೋರ್ಟಲ್",
+            "hi": "नाडकचेरी ऑनलाइन पोर्टल"
+          },
+          "url": "https://nadakacheri.karnataka.gov.in",
+          "organization": "Revenue Department, Government of Karnataka",
+          "isPrimary": true
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Processing times vary by taluk depending on Village Accountant / Revenue Inspector verification; confirm validity period printed on your certificate.",
+          "kn": "ಗ್ರಾಮ ಲೆಕ್ಕಿಗರು / ಕಂದಾಯ ನಿರೀಕ್ಷಕರ ಪರಿಶೀಲನೆಯ ಪ್ರಕಾರ ಸಮಯ ಬದಲಾಗಬಹುದು; ಪ್ರಮಾಣಪತ್ರದ ಮಾನ್ಯತೆ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सत्यापन समय क्षेत्रीय राजस्व जांच के आधार पर तालुका अनुसार भिन्न हो सकता है; प्रमाणपत्र की वैधता अवधि देखें।"
+        }
+      ],
+      "prerequisiteServiceIds": [],
+      "matchingRules": {
+        "tags": [
+          "certificate",
+          "income certificate",
+          "caste certificate",
+          "rd number",
+          "nadakacheri",
+          "domicile",
+          "revenue",
+          "tahsildar",
+          "document"
+        ],
+        "targetGroups": [
+          "student",
+          "low_income",
+          "senior_citizen",
+          "person_with_disability",
+          "general_resident"
+        ],
+        "genderHint": "any",
+        "ageMin": 0,
+        "ageMax": 120
+      },
+      "lifeStages": [
+        "0_5",
+        "6_17",
+        "18_25",
+        "26_59",
+        "60_plus"
+      ]
+    }
+  ]
+}

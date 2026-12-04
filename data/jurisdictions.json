@@ -1,0 +1,67 @@
+{
+  "jurisdictions": [
+    {
+      "id": "india-central",
+      "name": {
+        "en": "All India — Central Government Services",
+        "hi": "अखिल भारतीय — केंद्र सरकार की सेवाएं",
+        "kn": "ಅಖಿಲ ಭಾರತ — ಕೇಂದ್ರ ಸರ್ಕಾರಿ ಸೇವೆಗಳು"
+      },
+      "status": "pilot_active",
+      "includeJurisdictions": ["india-central"],
+      "coverageNote": {
+        "en": "Covers national schemes, civic IDs (Baal Aadhaar, PAN, Driving Licence, Voter ID), child immunization/savings, and central recruitment exams across India. State-specific schemes are excluded here.",
+        "hi": "इसमें पूरे भारत में लागू राष्ट्रीय योजनाएं, नागरिक पहचान पत्र (बाल आधार, पैन, ड्राइविंग लाइसेंस, वोटर आईडी), बाल टीकाकरण/बचत और केंद्रीय भर्ती परीक्षाएं शामिल हैं।",
+        "kn": "ಭಾರತದಾದ್ಯಂತ ಅನ್ವಯಿಸುವ ರಾಷ್ಟ್ರೀಯ ಯೋಜನೆಗಳು, ನಾಗರಿಕ ಗುರುತಿನ ಚೀಟಿಗಳು, ಮಕ್ಕಳ ಲಸಿಕೆ/ಉಳಿತಾಯ ಮತ್ತು ಕೇಂದ್ರ ನೇಮಕಾತಿ ಪರೀಕ್ಷೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ."
+      },
+      "helplineChannel": {
+        "title": "myScheme & National Portal of India",
+        "organization": "National e-Governance Division (NeGD), MeitY",
+        "url": "https://www.myscheme.gov.in",
+        "note": "Official national scheme discovery portal and Common Service Centres (CSC) across India."
+      }
+    },
+    {
+      "id": "karnataka-in",
+      "name": {
+        "en": "Karnataka + Central India (Pilot)",
+        "hi": "कर्नाटक + केंद्रीय भारत (पायलट)",
+        "kn": "ಕರ್ನಾಟಕ + ಕೇಂದ್ರ ಭಾರತ (ಪ್ರಾಯೋಗಿಕ)"
+      },
+      "status": "pilot_active",
+      "includeJurisdictions": ["karnataka-in", "india-central"],
+      "coverageNote": {
+        "en": "Includes Karnataka state welfare services plus All-India Central Government schemes applicable to Karnataka residents. Karnataka state schemes do not apply outside Karnataka.",
+        "hi": "इसमें कर्नाटक राज्य की कल्याणकारी सेवाओं के साथ-साथ कर्नाटक के निवासियों पर लागू होने वाली केंद्र सरकार की योजनाएं शामिल हैं।",
+        "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಕಲ್ಯಾಣ ಸೇವೆಗಳು ಮತ್ತು ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳಿಗೆ ಅನ್ವಯಿಸುವ ಕೇಂದ್ರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ."
+      },
+      "helplineChannel": {
+        "title": "Karnataka Seva Sindhu / Grama One / Nadakacheri",
+        "organization": "Government of Karnataka (e-Governance)",
+        "url": "https://sevasindhu.karnataka.gov.in",
+        "note": "Check your district Grama One, Karnataka One, Bangalore One, or Nadakacheri centre for local assistance."
+      }
+    },
+    {
+      "id": "other-region",
+      "name": {
+        "en": "Other State-Specific Services (Outside Karnataka)",
+        "hi": "अन्य राज्य-विशिष्ट सेवाएं (कर्नाटक के बाहर)",
+        "kn": "ಇತರ ರಾಜ್ಯ-ನಿರ್ದಿಷ್ಟ ಸೇವೆಗಳು (ಕರ್ನಾಟಕದ ಹೊರಗೆ)"
+      },
+      "status": "unsupported_demo",
+      "includeJurisdictions": [],
+      "coverageNote": {
+        "en": "SevaPath currently covers All-India Central schemes and Karnataka State schemes. For state-specific schemes in other states, switch to 'All India — Central Government Services' or check myScheme.",
+        "hi": "सेवापथ अभी अखिल भारतीय केंद्रीय योजनाओं और कर्नाटक राज्य की सेवाओं को कवर करता है। अन्य राज्यों की योजनाओं के लिए 'अखिल भारतीय' चुनें या myScheme देखें।",
+        "kn": "ಸೇವಾಪಥ್ ಪ್ರಸ್ತುತ ಅಖಿಲ ಭಾರತ ಕೇಂದ್ರ ಯೋಜನೆಗಳು ಮತ್ತು ಕರ್ನಾಟಕ ರಾಜ್ಯ ಸೇವೆಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿದೆ. ಇತರ ರಾಜ್ಯಗಳಿಗಾಗಿ 'ಅಖಿಲ ಭಾರತ' ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ myScheme ನೋಡಿ."
+      },
+      "helplineChannel": {
+        "title": "myScheme National Portal",
+        "organization": "National e-Governance Division (NeGD), MeitY",
+        "url": "https://www.myscheme.gov.in",
+        "note": "Official Government of India discovery portal for central and state-level schemes across India."
+      }
+    }
+  ]
+}
